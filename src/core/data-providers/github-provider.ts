@@ -2,6 +2,8 @@ import { PullRequestMergeMethod } from "gql/github/codegen/graphql";
 import MutationAddGitHubComment from "gql/github/mutations/add-comment";
 import MutationAddGitHubPullRequestReviewThreadReply from "gql/github/mutations/add-pull-request-review-thread-reply";
 import MutationMergeGitHubPullRequest from "gql/github/mutations/merge-pull-request";
+import MutationResolveGitHubReviewThread from "gql/github/mutations/resolve-review-thread";
+import MutationUnresolveGitHubReviewThread from "gql/github/mutations/unresolve-review-thread";
 import QueryGetGithubIssues from "gql/github/queries/issues";
 import QueryGetGitHubPullRequestComments from "gql/github/queries/pull-request-comments";
 import QueryGetGithubPullRequests from "gql/github/queries/pull-requests";
@@ -10,7 +12,7 @@ import { AccountType } from "models/account";
 import { GitHubAuth } from "models/auth";
 import { AccountState } from "models/profile";
 import { MergeRef } from "models/pull-request";
-import { CommentsRef, ReplyRef } from "models/pull-request-comment";
+import { CommentsRef, ReplyRef, ResolveRef } from "models/pull-request-comment";
 import transformGitHubCommentThreads from "transformers/github/github-comment-threads";
 import transformGithubIssue from "transformers/github/github-issue";
 import transformGithubPullRequest from "transformers/github/github-pull-request";
@@ -109,6 +111,21 @@ class GitHubProvider extends BaseProvider {
     await this.mutate(MutationAddGitHubComment, {
       input: { subjectId: ref.pullRequestId, body },
     });
+  }
+
+  async setCommentThreadResolved(ref: ResolveRef, resolved: boolean) {
+    if (ref.provider !== AccountType.GitHub) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot resolve threads on this pull request with this account`,
+      );
+    }
+
+    const input = { threadId: ref.threadId };
+    if (resolved) {
+      await this.mutate(MutationResolveGitHubReviewThread, { input });
+    } else {
+      await this.mutate(MutationUnresolveGitHubReviewThread, { input });
+    }
   }
 
   async getIssues() {

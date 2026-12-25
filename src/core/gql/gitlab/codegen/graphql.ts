@@ -26203,6 +26203,23 @@ export type CreateGitLabNoteMutation = {
   } | null;
 };
 
+export type ToggleGitLabDiscussionResolveMutationVariables = Exact<{
+  input: DiscussionToggleResolveInput;
+}>;
+
+export type ToggleGitLabDiscussionResolveMutation = {
+  __typename?: "Mutation";
+  discussionToggleResolve?: {
+    __typename?: "DiscussionToggleResolvePayload";
+    errors: Array<string>;
+    discussion?: {
+      __typename?: "Discussion";
+      id: any;
+      resolved: boolean;
+    } | null;
+  } | null;
+};
+
 export type AcceptGitLabMergeRequestMutationVariables = Exact<{
   input: MergeRequestAcceptInput;
 }>;
@@ -26271,6 +26288,10 @@ export type GetGitLabMergeRequestDiscussionsQuery = {
                 avatarUrl?: string | null;
                 bot: boolean;
               } | null;
+              userPermissions: {
+                __typename?: "NotePermissions";
+                resolveNote: boolean;
+              };
               position?: {
                 __typename?: "DiffPosition";
                 filePath: string;
@@ -26577,6 +26598,74 @@ export const CreateGitLabNoteDocument = {
 } as unknown as DocumentNode<
   CreateGitLabNoteMutation,
   CreateGitLabNoteMutationVariables
+>;
+export const ToggleGitLabDiscussionResolveDocument = {
+  kind: "Document",
+  definitions: [
+    {
+      kind: "OperationDefinition",
+      operation: "mutation",
+      name: { kind: "Name", value: "ToggleGitLabDiscussionResolve" },
+      variableDefinitions: [
+        {
+          kind: "VariableDefinition",
+          variable: {
+            kind: "Variable",
+            name: { kind: "Name", value: "input" },
+          },
+          type: {
+            kind: "NonNullType",
+            type: {
+              kind: "NamedType",
+              name: { kind: "Name", value: "DiscussionToggleResolveInput" },
+            },
+          },
+        },
+      ],
+      selectionSet: {
+        kind: "SelectionSet",
+        selections: [
+          {
+            kind: "Field",
+            name: { kind: "Name", value: "discussionToggleResolve" },
+            arguments: [
+              {
+                kind: "Argument",
+                name: { kind: "Name", value: "input" },
+                value: {
+                  kind: "Variable",
+                  name: { kind: "Name", value: "input" },
+                },
+              },
+            ],
+            selectionSet: {
+              kind: "SelectionSet",
+              selections: [
+                { kind: "Field", name: { kind: "Name", value: "errors" } },
+                {
+                  kind: "Field",
+                  name: { kind: "Name", value: "discussion" },
+                  selectionSet: {
+                    kind: "SelectionSet",
+                    selections: [
+                      { kind: "Field", name: { kind: "Name", value: "id" } },
+                      {
+                        kind: "Field",
+                        name: { kind: "Name", value: "resolved" },
+                      },
+                    ],
+                  },
+                },
+              ],
+            },
+          },
+        ],
+      },
+    },
+  ],
+} as unknown as DocumentNode<
+  ToggleGitLabDiscussionResolveMutation,
+  ToggleGitLabDiscussionResolveMutationVariables
 >;
 export const AcceptGitLabMergeRequestDocument = {
   kind: "Document",
@@ -26903,6 +26992,25 @@ export const GetGitLabMergeRequestDiscussionsDocument = {
                                                       name: {
                                                         kind: "Name",
                                                         value: "bot",
+                                                      },
+                                                    },
+                                                  ],
+                                                },
+                                              },
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "userPermissions",
+                                                },
+                                                selectionSet: {
+                                                  kind: "SelectionSet",
+                                                  selections: [
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "resolveNote",
                                                       },
                                                     },
                                                   ],

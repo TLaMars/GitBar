@@ -5,6 +5,7 @@ import {
   CommentsRef,
   PullRequestComments,
   ReplyRef,
+  ResolveRef,
 } from "models/pull-request-comment";
 
 interface Provider {
@@ -19,6 +20,7 @@ interface Provider {
   getPullRequestComments(ref: CommentsRef): Promise<PullRequestComments>;
   replyToCommentThread(ref: ReplyRef, body: string): Promise<void>;
   addPullRequestComment(ref: CommentsRef, body: string): Promise<void>;
+  setCommentThreadResolved(ref: ResolveRef, resolved: boolean): Promise<void>;
 }
 
 export default Provider;

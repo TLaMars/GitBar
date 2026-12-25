@@ -30,6 +30,9 @@ const QueryGetGitLabMergeRequestDiscussions = graphql(`
                   avatarUrl
                   bot
                 }
+                userPermissions {
+                  resolveNote
+                }
                 position {
                   filePath
                   newPath

@@ -20,6 +20,7 @@ type AzureGetApiRequest = {
 
 type AzurePatchApiRequest = {
   "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId": AzurePullRequest;
+  "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId": Thread;
 };
 
 type AzurePostApiRequest = {
@@ -41,6 +42,8 @@ export const azurePatchApiEndpoints: Record<
   string
 > = {
   "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId":
+    DOMAINS.devAzure,
+  "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId":
     DOMAINS.devAzure,
 };
 

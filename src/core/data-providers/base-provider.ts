@@ -9,6 +9,7 @@ import {
   CommentsRef,
   PullRequestComments,
   ReplyRef,
+  ResolveRef,
 } from "models/pull-request-comment";
 
 import Provider from "./provider";
@@ -132,6 +133,10 @@ abstract class BaseProvider implements Provider {
   ): Promise<PullRequestComments>;
   abstract replyToCommentThread(ref: ReplyRef, body: string): Promise<void>;
   abstract addPullRequestComment(ref: CommentsRef, body: string): Promise<void>;
+  abstract setCommentThreadResolved(
+    ref: ResolveRef,
+    resolved: boolean,
+  ): Promise<void>;
 
   async getValidatedProfile(): Promise<Profile> {
     try {

@@ -27,6 +27,7 @@ const makeNote = (overrides: Record<string, unknown> = {}) => ({
     avatarUrl: "https://example.com/alice.png",
     bot: false,
   },
+  userPermissions: { resolveNote: true },
   position: null,
   ...overrides,
 });
@@ -102,8 +103,46 @@ describe("transformGitLabCommentThreads", () => {
         noteableId: "gid://gitlab/MergeRequest/1",
         discussionId: "gid://gitlab/Discussion/abc",
       },
+      resolveRef: {
+        provider: AccountType.GitLab,
+        discussionId: "gid://gitlab/Discussion/abc",
+      },
       lastActivityAt: "2026-01-02T00:00:00Z",
     });
+  });
+
+  it("resolves by discussion id, not the reply id", () => {
+    const { threads } = transform(
+      makeData([makeDiscussion({ replyId: "gid://gitlab/Discussion/reply" })]),
+    );
+
+    expect(threads[0].resolveRef).toEqual({
+      provider: AccountType.GitLab,
+      discussionId: "gid://gitlab/Discussion/abc",
+    });
+  });
+
+  it("offers no resolve ref for non-resolvable discussions", () => {
+    const { threads } = transform(
+      makeData([makeDiscussion({ resolvable: false })]),
+    );
+
+    expect(threads[0].resolveRef).toBeUndefined();
+  });
+
+  it("offers no resolve ref without the resolve permission", () => {
+    const { threads } = transform(
+      makeData([
+        makeDiscussion({
+          notes: {
+            pageInfo: { hasNextPage: false },
+            nodes: [makeNote({ userPermissions: { resolveNote: false } })],
+          },
+        }),
+      ]),
+    );
+
+    expect(threads[0].resolveRef).toBeUndefined();
   });
 
   it("builds an inline location from the first note's position", () => {

@@ -9320,6 +9320,38 @@ export type MergeGitHubPullRequestMutation = {
   } | null;
 };
 
+export type ResolveGitHubReviewThreadMutationVariables = Exact<{
+  input: ResolveReviewThreadInput;
+}>;
+
+export type ResolveGitHubReviewThreadMutation = {
+  __typename?: "Mutation";
+  resolveReviewThread?: {
+    __typename?: "ResolveReviewThreadPayload";
+    thread?: {
+      __typename?: "PullRequestReviewThread";
+      id: string;
+      isResolved: boolean;
+    } | null;
+  } | null;
+};
+
+export type UnresolveGitHubReviewThreadMutationVariables = Exact<{
+  input: UnresolveReviewThreadInput;
+}>;
+
+export type UnresolveGitHubReviewThreadMutation = {
+  __typename?: "Mutation";
+  unresolveReviewThread?: {
+    __typename?: "UnresolveReviewThreadPayload";
+    thread?: {
+      __typename?: "PullRequestReviewThread";
+      id: string;
+      isResolved: boolean;
+    } | null;
+  } | null;
+};
+
 export type GetGithubIssuesQueryVariables = Exact<{ [key: string]: never }>;
 
 export type GetGithubIssuesQuery = {
@@ -9566,6 +9598,8 @@ export type GetGitHubPullRequestCommentsQuery = {
             line?: number | null;
             originalLine?: number | null;
             viewerCanReply: boolean;
+            viewerCanResolve: boolean;
+            viewerCanUnresolve: boolean;
             comments: {
               __typename?: "PullRequestReviewCommentConnection";
               totalCount: number;
@@ -10344,6 +10378,140 @@ export const MergeGitHubPullRequestDocument = {
   MergeGitHubPullRequestMutation,
   MergeGitHubPullRequestMutationVariables
 >;
+export const ResolveGitHubReviewThreadDocument = {
+  kind: "Document",
+  definitions: [
+    {
+      kind: "OperationDefinition",
+      operation: "mutation",
+      name: { kind: "Name", value: "ResolveGitHubReviewThread" },
+      variableDefinitions: [
+        {
+          kind: "VariableDefinition",
+          variable: {
+            kind: "Variable",
+            name: { kind: "Name", value: "input" },
+          },
+          type: {
+            kind: "NonNullType",
+            type: {
+              kind: "NamedType",
+              name: { kind: "Name", value: "ResolveReviewThreadInput" },
+            },
+          },
+        },
+      ],
+      selectionSet: {
+        kind: "SelectionSet",
+        selections: [
+          {
+            kind: "Field",
+            name: { kind: "Name", value: "resolveReviewThread" },
+            arguments: [
+              {
+                kind: "Argument",
+                name: { kind: "Name", value: "input" },
+                value: {
+                  kind: "Variable",
+                  name: { kind: "Name", value: "input" },
+                },
+              },
+            ],
+            selectionSet: {
+              kind: "SelectionSet",
+              selections: [
+                {
+                  kind: "Field",
+                  name: { kind: "Name", value: "thread" },
+                  selectionSet: {
+                    kind: "SelectionSet",
+                    selections: [
+                      { kind: "Field", name: { kind: "Name", value: "id" } },
+                      {
+                        kind: "Field",
+                        name: { kind: "Name", value: "isResolved" },
+                      },
+                    ],
+                  },
+                },
+              ],
+            },
+          },
+        ],
+      },
+    },
+  ],
+} as unknown as DocumentNode<
+  ResolveGitHubReviewThreadMutation,
+  ResolveGitHubReviewThreadMutationVariables
+>;
+export const UnresolveGitHubReviewThreadDocument = {
+  kind: "Document",
+  definitions: [
+    {
+      kind: "OperationDefinition",
+      operation: "mutation",
+      name: { kind: "Name", value: "UnresolveGitHubReviewThread" },
+      variableDefinitions: [
+        {
+          kind: "VariableDefinition",
+          variable: {
+            kind: "Variable",
+            name: { kind: "Name", value: "input" },
+          },
+          type: {
+            kind: "NonNullType",
+            type: {
+              kind: "NamedType",
+              name: { kind: "Name", value: "UnresolveReviewThreadInput" },
+            },
+          },
+        },
+      ],
+      selectionSet: {
+        kind: "SelectionSet",
+        selections: [
+          {
+            kind: "Field",
+            name: { kind: "Name", value: "unresolveReviewThread" },
+            arguments: [
+              {
+                kind: "Argument",
+                name: { kind: "Name", value: "input" },
+                value: {
+                  kind: "Variable",
+                  name: { kind: "Name", value: "input" },
+                },
+              },
+            ],
+            selectionSet: {
+              kind: "SelectionSet",
+              selections: [
+                {
+                  kind: "Field",
+                  name: { kind: "Name", value: "thread" },
+                  selectionSet: {
+                    kind: "SelectionSet",
+                    selections: [
+                      { kind: "Field", name: { kind: "Name", value: "id" } },
+                      {
+                        kind: "Field",
+                        name: { kind: "Name", value: "isResolved" },
+                      },
+                    ],
+                  },
+                },
+              ],
+            },
+          },
+        ],
+      },
+    },
+  ],
+} as unknown as DocumentNode<
+  UnresolveGitHubReviewThreadMutation,
+  UnresolveGitHubReviewThreadMutationVariables
+>;
 export const GetGithubIssuesDocument = {
   kind: "Document",
   definitions: [
@@ -10609,6 +10777,20 @@ export const GetGitHubPullRequestCommentsDocument = {
                                     name: {
                                       kind: "Name",
                                       value: "viewerCanReply",
+                                    },
+                                  },
+                                  {
+                                    kind: "Field",
+                                    name: {
+                                      kind: "Name",
+                                      value: "viewerCanResolve",
+                                    },
+                                  },
+                                  {
+                                    kind: "Field",
+                                    name: {
+                                      kind: "Name",
+                                      value: "viewerCanUnresolve",
                                     },
                                   },
                                   {

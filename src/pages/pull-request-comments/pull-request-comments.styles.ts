@@ -29,9 +29,10 @@ const styles = createStyleSheet(({ spacing }) => ({
     gap: spacing(1),
     paddingTop: spacing(2),
   },
-  replyRow: {
+  threadActions: {
     flexDirection: "row",
     justifyContent: "flex-end",
+    gap: spacing(2),
   },
   footer: {
     paddingBottom: spacing(2.5),

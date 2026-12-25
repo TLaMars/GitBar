@@ -110,6 +110,13 @@ const transformGitHubCommentThreads = (
           replyRef: thread.viewerCanReply
             ? { provider: AccountType.GitHub, threadId: thread.id }
             : undefined,
+          resolveRef: (
+            thread.isResolved
+              ? thread.viewerCanUnresolve
+              : thread.viewerCanResolve
+          )
+            ? { provider: AccountType.GitHub, threadId: thread.id }
+            : undefined,
           lastActivityAt: lastActivity(comments),
         },
       ];

@@ -65,12 +65,13 @@ const transformGitLabCommentThreads = ({
     }));
 
     const { position } = notes[0];
+    const status = getStatus(discussion);
 
     return [
       ...acc,
       {
         id: String(discussion.id),
-        status: getStatus(discussion),
+        status,
         location: position
           ? {
               path: position.newPath ?? position.filePath,
@@ -85,6 +86,15 @@ const transformGitLabCommentThreads = ({
           noteableId: mr.id,
           discussionId: String(discussion.replyId),
         },
+        // GitLab grants resolve per note; the first note stands for the thread.
+        resolveRef:
+          status !== CommentThreadStatus.None &&
+          notes[0].userPermissions.resolveNote
+            ? {
+                provider: AccountType.GitLab,
+                discussionId: String(discussion.id),
+              }
+            : undefined,
         lastActivityAt: comments[comments.length - 1].createdAt,
       },
     ];

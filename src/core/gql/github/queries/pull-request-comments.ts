@@ -15,6 +15,8 @@ const QueryGetGitHubPullRequestComments = graphql(`
             line
             originalLine
             viewerCanReply
+            viewerCanResolve
+            viewerCanUnresolve
             comments(first: 50) {
               totalCount
               nodes {

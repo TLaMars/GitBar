@@ -1,7 +1,10 @@
 import MutationAddGitHubComment from "gql/github/mutations/add-comment";
 import MutationAddGitHubPullRequestReviewThreadReply from "gql/github/mutations/add-pull-request-review-thread-reply";
+import MutationResolveGitHubReviewThread from "gql/github/mutations/resolve-review-thread";
+import MutationUnresolveGitHubReviewThread from "gql/github/mutations/unresolve-review-thread";
 import QueryGetGitHubPullRequestComments from "gql/github/queries/pull-request-comments";
 import MutationCreateGitLabNote from "gql/gitlab/mutations/create-note";
+import MutationToggleGitLabDiscussionResolve from "gql/gitlab/mutations/discussion-toggle-resolve";
 import QueryGetGitLabMergeRequestDiscussions from "gql/gitlab/queries/merge-request-discussions";
 import { AccountType } from "models/account";
 import {
@@ -9,6 +12,7 @@ import {
   CommentsRef,
   CommentThreadStatus,
   ReplyRef,
+  ResolveRef,
 } from "models/pull-request-comment";
 import azureApi from "services/api/azure/api";
 import {
@@ -67,6 +71,24 @@ const azureReplyRef: ReplyRef = {
   pullRequestId: 7,
   threadId: 11,
   parentCommentId: 1,
+};
+
+const githubResolveRef: ResolveRef = {
+  provider: AccountType.GitHub,
+  threadId: "THREAD_1",
+};
+
+const gitlabResolveRef: ResolveRef = {
+  provider: AccountType.GitLab,
+  discussionId: "gid://gitlab/Discussion/abc",
+};
+
+const azureResolveRef: ResolveRef = {
+  provider: AccountType.Azure,
+  projectId: "project-guid-1",
+  repositoryId: "repo-guid-1",
+  pullRequestId: 7,
+  threadId: 11,
 };
 
 describe("GitHubProvider comments", () => {
@@ -159,9 +181,28 @@ describe("GitHubProvider comments", () => {
     );
   });
 
+  it.each([
+    [true, MutationResolveGitHubReviewThread],
+    [false, MutationUnresolveGitHubReviewThread],
+  ])("sets the thread resolved=%s", async (resolved, mutation) => {
+    mockClient.mutate.mockResolvedValue({ data: {} });
+
+    await makeProvider().setCommentThreadResolved(githubResolveRef, resolved);
+
+    expect(mockClient.mutate).toHaveBeenCalledWith(
+      expect.objectContaining({
+        mutation,
+        variables: { input: { threadId: "THREAD_1" } },
+      }),
+    );
+  });
+
   it("rejects refs from another provider without making a request", async () => {
     const provider = makeProvider();
 
+    await expect(
+      provider.setCommentThreadResolved(gitlabResolveRef, true),
+    ).rejects.toThrow("cannot resolve threads on this pull request");
     await expect(
       provider.getPullRequestComments(gitlabCommentsRef),
     ).rejects.toThrow("pull request comments cannot be loaded");
@@ -291,9 +332,47 @@ describe("GitLabProvider comments", () => {
     ).rejects.toThrow("Note can't be blank");
   });
 
+  it.each([true, false])(
+    "toggles the discussion resolved=%s",
+    async (resolved) => {
+      mockClient.mutate.mockResolvedValue({
+        data: { discussionToggleResolve: { errors: [], discussion: null } },
+      });
+
+      await makeProvider().setCommentThreadResolved(gitlabResolveRef, resolved);
+
+      expect(mockClient.mutate).toHaveBeenCalledWith(
+        expect.objectContaining({
+          mutation: MutationToggleGitLabDiscussionResolve,
+          variables: {
+            input: { id: "gid://gitlab/Discussion/abc", resolve: resolved },
+          },
+        }),
+      );
+    },
+  );
+
+  it("surfaces resolve payload errors as thrown errors", async () => {
+    mockClient.mutate.mockResolvedValue({
+      data: {
+        discussionToggleResolve: {
+          errors: ["Discussion can't be resolved"],
+          discussion: null,
+        },
+      },
+    });
+
+    await expect(
+      makeProvider().setCommentThreadResolved(gitlabResolveRef, true),
+    ).rejects.toThrow("Discussion can't be resolved");
+  });
+
   it("rejects refs from another provider without making a request", async () => {
     const provider = makeProvider();
 
+    await expect(
+      provider.setCommentThreadResolved(azureResolveRef, true),
+    ).rejects.toThrow("cannot resolve threads on this merge request");
     await expect(
       provider.getPullRequestComments(azureCommentsRef),
     ).rejects.toThrow("pull request comments cannot be loaded");
@@ -415,9 +494,43 @@ describe("AzureProvider comments", () => {
     ).rejects.toThrow("failed with a 500");
   });
 
+  it.each([
+    [true, 2],
+    [false, 1],
+  ])(
+    "patches the thread resolved=%s to status %d",
+    async (resolved, status) => {
+      (azureApi.patch as jest.Mock).mockResolvedValue({
+        data: {},
+        status: 200,
+        redirected: false,
+      });
+
+      await makeProvider().setCommentThreadResolved(azureResolveRef, resolved);
+
+      expect(azureApi.patch).toHaveBeenCalledWith(
+        "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId",
+        { status },
+        expect.objectContaining({
+          params: expect.objectContaining({
+            organization: "org",
+            projectId: "project-guid-1",
+            repositoryId: "repo-guid-1",
+            pullRequestId: "7",
+            threadId: "11",
+            "api-version": "7.1",
+          }),
+        }),
+      );
+    },
+  );
+
   it("rejects refs from another provider without making a request", async () => {
     const provider = makeProvider();
 
+    await expect(
+      provider.setCommentThreadResolved(githubResolveRef, true),
+    ).rejects.toThrow("cannot resolve threads on this pull request");
     await expect(
       provider.getPullRequestComments(githubCommentsRef),
     ).rejects.toThrow("pull request comments cannot be loaded");
@@ -429,5 +542,6 @@ describe("AzureProvider comments", () => {
     ).rejects.toThrow("cannot comment on this pull request");
     expect(azureApi.get).not.toHaveBeenCalled();
     expect(azureApi.post).not.toHaveBeenCalled();
+    expect(azureApi.patch).not.toHaveBeenCalled();
   });
 });

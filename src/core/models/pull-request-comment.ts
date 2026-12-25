@@ -49,6 +49,27 @@ export type AzureReplyRef = {
 
 export type ReplyRef = GitHubReplyRef | GitLabReplyRef | AzureReplyRef;
 
+// --- Everything needed to resolve / un-resolve one existing thread (C12).
+export type GitHubResolveRef = {
+  provider: AccountType.GitHub;
+  threadId: string; // PullRequestReviewThread node id
+};
+
+export type GitLabResolveRef = {
+  provider: AccountType.GitLab;
+  discussionId: string; // Discussion.id
+};
+
+export type AzureResolveRef = {
+  provider: AccountType.Azure;
+  projectId: string;
+  repositoryId: string;
+  pullRequestId: number;
+  threadId: number;
+};
+
+export type ResolveRef = GitHubResolveRef | GitLabResolveRef | AzureResolveRef;
+
 export enum CommentThreadStatus {
   Unresolved = "unresolved",
   Resolved = "resolved",
@@ -74,6 +95,8 @@ export type CommentThread = {
   url?: string;
   // Undefined = this thread cannot be replied to (C11).
   replyRef?: ReplyRef;
+  // Undefined = the viewer cannot resolve / un-resolve this thread (C12).
+  resolveRef?: ResolveRef;
   lastActivityAt: string; // ISO, createdAt of the newest comment
 };
 

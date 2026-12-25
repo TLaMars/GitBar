@@ -17,7 +17,9 @@ import CommentThread from "components/comment-thread/comment-thread";
 import ErrorContainer from "components/error-container/error-container";
 import Link from "components/link/link";
 import PageHeader from "components/page-header/page-header";
+import { TranslationKey } from "contexts/intl";
 import usePostPullRequestComment from "hooks/mutations/use-post-pull-request-comment";
+import useResolveCommentThread from "hooks/mutations/use-resolve-comment-thread";
 import usePullRequestCommentsQuery from "hooks/queries/use-pull-request-comments-query";
 import useTranslation from "hooks/use-translation";
 import DefaultLayout from "layouts/default-layout/default-layout";
@@ -32,6 +34,20 @@ import groupCommentThreads from "utils/group-comment-threads";
 import styles from "./pull-request-comments.styles";
 
 const NEW_COMMENT = "new";
+
+const resolveLabelKey = (
+  isResolved: boolean,
+  isPending: boolean,
+): TranslationKey => {
+  if (isResolved) {
+    return isPending
+      ? "PullRequestComments/Action/Unresolving"
+      : "PullRequestComments/Action/Unresolve";
+  }
+  return isPending
+    ? "PullRequestComments/Action/Resolving"
+    : "PullRequestComments/Action/Resolve";
+};
 
 const PullRequestComments: React.FC = () => {
   const { styles: $ } = useStyles(styles);
@@ -51,6 +67,11 @@ const PullRequestComments: React.FC = () => {
     });
 
   const { isPosting, post } = usePostPullRequestComment({
+    accountId: params.accountId,
+    pullRequestId: params.pullRequestId,
+  });
+
+  const { pendingThreadId, setResolved } = useResolveCommentThread({
     accountId: params.accountId,
     pullRequestId: params.pullRequestId,
   });
@@ -97,7 +118,9 @@ const PullRequestComments: React.FC = () => {
       CommentThreadType,
       Section<CommentThreadType>
     >) => {
-      const { replyRef } = item;
+      const { replyRef, resolveRef } = item;
+      const isResolved = item.status === CommentThreadStatus.Resolved;
+      const isToggling = pendingThreadId === item.id;
       let footer: React.ReactNode;
 
       if (replyRef && composerTarget === item.id) {
@@ -111,17 +134,40 @@ const PullRequestComments: React.FC = () => {
             onCancel={closeComposer}
           />
         );
-      } else if (replyRef) {
+      } else if (replyRef || resolveRef) {
         footer = (
-          <View style={$.replyRow}>
-            <Button
-              analyticsLabel="PullRequestComments/Action/Reply"
-              type="secondary"
-              size="xs"
-              boldText={false}
-              label={t("PullRequestComments/Action/Reply")}
-              onPress={() => setComposerTarget(item.id)}
-            />
+          <View style={$.threadActions}>
+            {resolveRef && (
+              <Button
+                analyticsLabel={
+                  isResolved
+                    ? "PullRequestComments/Action/Unresolve"
+                    : "PullRequestComments/Action/Resolve"
+                }
+                type="secondary"
+                size="xs"
+                boldText={false}
+                label={t(resolveLabelKey(isResolved, isToggling))}
+                disabled={pendingThreadId !== undefined}
+                onPress={() =>
+                  setResolved({
+                    threadId: item.id,
+                    resolveRef,
+                    resolved: !isResolved,
+                  })
+                }
+              />
+            )}
+            {replyRef && (
+              <Button
+                analyticsLabel="PullRequestComments/Action/Reply"
+                type="secondary"
+                size="xs"
+                boldText={false}
+                label={t("PullRequestComments/Action/Reply")}
+                onPress={() => setComposerTarget(item.id)}
+              />
+            )}
           </View>
         );
       }
@@ -130,7 +176,17 @@ const PullRequestComments: React.FC = () => {
         <CommentThread thread={item} fallbackUrl={params.url} footer={footer} />
       );
     },
-    [$, params.url, composerTarget, isPosting, post, closeComposer, t],
+    [
+      $,
+      params.url,
+      composerTarget,
+      isPosting,
+      post,
+      closeComposer,
+      pendingThreadId,
+      setResolved,
+      t,
+    ],
   );
 
   return (

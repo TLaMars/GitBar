@@ -20,13 +20,13 @@ update the matching step.
   "active" means).
 - **G2** — Reply to an existing thread.
 - **G3** — Post a new top-level comment on the PR.
+- **G5** — Resolve / un-resolve a thread (C12).
 - **G4** — Identical behavior across GitHub, GitLab and Azure DevOps, with the
   provider differences hidden behind one model (like `mergeRef`).
 
 ### Non-goals (v1)
 
 - Markdown rendering (C7) — bodies are shown as plain, selectable text.
-- Resolving / un-resolving threads (C12 — listed as a follow-up).
 - Editing or deleting comments, reactions/emoji, suggestions ("apply
   suggestion"), starting a new *inline* (diff) comment.
 - Showing the diff hunk a thread is attached to — only `path:line` is shown.
@@ -52,7 +52,7 @@ update the matching step.
 | C9  | **Limits** | One request per open, no pagination. GitHub: first 100 review threads × first 50 comments each, last 100 conversation comments, last 50 reviews. GitLab: first 100 discussions × first 50 notes. Azure: the threads endpoint returns everything. When a provider reports more data than fetched, show a notice "Some comments are not shown — open in browser". | Implement cursor pagination. |
 | C10 | **Freshness** | Fetched when the screen opens, re-fetched every 60 s while it is open, and immediately after the user posts. No caching across screen visits beyond React Query's default. | Pre-fetch on card hover. |
 | C11 | **Replying** | Every thread that the provider allows replying to has a **Reply** button that opens an inline composer under that thread. A **New comment** composer sits at the bottom of the screen. Only one composer is open at a time; switching discards the other draft. GitHub conversation comments have no Reply button (GitHub conversations are flat — use New comment). | Single bottom composer with a "replying to …" chip. |
-| C12 | **Resolve / un-resolve** | Out of scope for v1. All three APIs support it (GitHub `resolveReviewThread`, GitLab `discussionToggleResolve`, Azure `PATCH thread.status`); add as a follow-up. | Include in v1 (adds a third mutation per provider). |
+| C12 | **Resolve / un-resolve** | In v1 (changed from "follow-up" during implementation). Every resolvable thread the viewer may resolve gets a **Resolve** button next to **Reply**; resolved threads (visible under "All") get **Unresolve**. Shown only when the provider allows it: GitHub `viewerCanResolve` / `viewerCanUnresolve`, GitLab `resolvable` + the first note's `userPermissions.resolveNote`, Azure any thread with a resolvable status (no permission flag — a refusal surfaces as the C14 error toast). Success: toast "Thread resolved" / "Thread reopened", comments and the PR list re-fetch. | Leave as a follow-up. |
 | C13 | **Submitting** | Send button (disabled while the trimmed text is empty or a send is in flight). `⌘↩` submits if `react-native-macos`' `submitKeyEvents` works; plain `↩` inserts a newline. | Plain `↩` submits. |
 | C14 | **After posting** | Success toast "Comment posted", composer closes and clears, comments re-fetch, and the account's PR list is invalidated so the card's comment count updates. On failure: error toast with the provider's message, draft text is kept. | — |
 | C15 | **Identity ("is mine")** | GitHub/GitLab: `login`/`username` equals the profile `userName`. Azure: `displayName` equals the profile `name` (same caveat as KI-5 in [known-issues.md](../known-issues.md)). "Mine" only changes styling (author name shown as "You"). | — |
@@ -86,7 +86,7 @@ update the matching step.
 │ │   Can we rename this?                                    │ │
 │ │ (avatar) You · 1h                                        │ │
 │ │   Done in abc123                                         │ │
-│ │                                             [Reply]      │ │
+│ │                                  [Resolve] [Reply]       │ │
 │ │ ┌ composer (only when Reply is open) ─────────────────┐  │ │
 │ │ │ multiline text…                  [Cancel] [Send]    │  │ │
 │ │ └─────────────────────────────────────────────────────┘  │ │
@@ -126,6 +126,8 @@ update the matching step.
 | `pull_request_comments_opened` | Comments hover action pressed | `id`, `provider` |
 | `pull_request_comment_posted` | Reply / new comment succeeded | `id`, `kind` (`reply` \| `new`) |
 | `pull_request_comment_failed` | Reply / new comment failed | `id`, `kind` |
+| `pull_request_thread_resolved` | Resolve / unresolve succeeded | `id`, `resolved` (`true` \| `false`) |
+| `pull_request_thread_resolve_failed` | Resolve / unresolve failed | `id`, `resolved` |
 
 ---
 
@@ -145,6 +147,7 @@ All field names below were verified against the live schemas
 | Status | `isResolved` → resolved / unresolved; conversation + reviews → none |
 | Reply to thread | `addPullRequestReviewThreadReply(input: { pullRequestReviewThreadId, body })` |
 | New comment | `addComment(input: { subjectId: <PR node id>, body })` |
+| Resolve / un-resolve | `resolveReviewThread` / `unresolveReviewThread(input: { threadId })`, gated by `viewerCanResolve` / `viewerCanUnresolve` |
 | Truncation | `totalCount` > fetched node count on any of the three connections |
 
 ### 4.2 GitLab (GraphQL)
@@ -157,6 +160,7 @@ All field names below were verified against the live schemas
 | Status | `resolvable` false → none; else `resolved` → resolved / unresolved |
 | Reply | `createNote(input: { noteableId: <MR global id>, discussionId: <Discussion.replyId>, body })` — check `errors` in the payload |
 | New comment | `createNote(input: { noteableId: <MR global id>, body })` |
+| Resolve / un-resolve | `discussionToggleResolve(input: { id: <Discussion.id>, resolve })` — check `errors`; gated by `resolvable` and `notes[0].userPermissions.resolveNote` |
 | Truncation | `discussions.pageInfo.hasNextPage` |
 
 ### 4.3 Azure DevOps (REST, api-version 7.1)
@@ -168,6 +172,7 @@ All field names below were verified against the live schemas
 | Status | `active`/`pending` → unresolved; `fixed`/`wontFix`/`closed`/`byDesign` → resolved; `unknown`/missing → none |
 | Reply | `POST …/pullRequests/:pullRequestId/threads/:threadId/comments` body `{ content, parentCommentId: <root comment id>, commentType: 1 }` |
 | New comment | `POST …/pullRequests/:pullRequestId/threads` body `{ comments: [{ parentCommentId: 0, content, commentType: 1 }], status: 1 }` |
+| Resolve / un-resolve | `PATCH …/pullRequests/:pullRequestId/threads/:threadId` body `{ status: 2 }` (fixed) / `{ status: 1 }` (active) |
 | Truncation | never |
 
 ---
@@ -187,4 +192,8 @@ All field names below were verified against the live schemas
 5. A failed post (e.g. a token without write access) shows the provider's error
    in a toast and keeps the draft.
 6. The card body click still opens the browser; Snooze / Hide still work.
-7. `pnpm lint` and `pnpm test` pass.
+7. On each provider, **Resolve** moves an unresolved thread to **Resolved**
+   (verified in the provider's web UI) and **Unresolve** (under **All**) moves
+   it back; the buttons are absent where the viewer lacks permission
+   (GitHub/GitLab).
+8. `pnpm lint` and `pnpm test` pass.

@@ -101,8 +101,25 @@ describe("transformAzureCommentThreads", () => {
         threadId: 11,
         parentCommentId: 1,
       },
+      resolveRef: {
+        provider: AccountType.Azure,
+        projectId: "project-guid-1",
+        repositoryId: "repo-guid-1",
+        pullRequestId: 7,
+        threadId: 11,
+      },
       lastActivityAt: "2026-01-02T00:00:00Z",
     });
+  });
+
+  it.each([
+    [ThreadStatus.Fixed, true],
+    [ThreadStatus.Pending, true],
+    [ThreadStatus.Unknown, false],
+  ])("offers a resolve ref for a %s thread: %s", (status, expected) => {
+    const { threads } = transform([makeThread({ status })]);
+
+    expect(threads[0].resolveRef !== undefined).toBe(expected);
   });
 
   it("builds an inline location from the right side of the diff", () => {

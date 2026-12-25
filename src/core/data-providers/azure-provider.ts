@@ -2,7 +2,7 @@ import { AccountType } from "models/account";
 import { AzureAuth } from "models/auth";
 import { AccountState } from "models/profile";
 import { MergeRef } from "models/pull-request";
-import { CommentsRef, ReplyRef } from "models/pull-request-comment";
+import { CommentsRef, ReplyRef, ResolveRef } from "models/pull-request-comment";
 import { Config } from "services/api/api-wrapper";
 import azureApi from "services/api/azure/api";
 import { AzurePullRequest } from "services/api/azure/models/pull-requests-response";
@@ -293,6 +293,32 @@ class AzureProvider extends BaseProvider {
             projectId: ref.projectId,
             repositoryId: ref.repositoryId,
             pullRequestId: String(ref.pullRequestId),
+          },
+          this.auth.token,
+        ),
+      )
+      .catch((error) => this.#transformApiError(error));
+  }
+
+  async setCommentThreadResolved(ref: ResolveRef, resolved: boolean) {
+    if (ref.provider !== AccountType.Azure) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot resolve threads on this pull request with this account`,
+      );
+    }
+
+    await azureApi
+      .patch(
+        "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId",
+        // 2 = fixed (shown as "Resolved" in Azure), 1 = active.
+        { status: resolved ? 2 : 1 },
+        azureConfig(
+          {
+            organization: this.auth.organization,
+            projectId: ref.projectId,
+            repositoryId: ref.repositoryId,
+            pullRequestId: String(ref.pullRequestId),
+            threadId: String(ref.threadId),
           },
           this.auth.token,
         ),

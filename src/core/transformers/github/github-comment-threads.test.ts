@@ -42,6 +42,8 @@ const makeThread = (overrides: Record<string, unknown> = {}) => ({
   line: 42,
   originalLine: 40,
   viewerCanReply: true,
+  viewerCanResolve: true,
+  viewerCanUnresolve: false,
   comments: { totalCount: 1, nodes: [makeReviewComment()] },
   ...overrides,
 });
@@ -152,6 +154,7 @@ describe("transformGitHubCommentThreads", () => {
       ],
       url: "https://github.com/org/repo/pull/1#discussion_r1",
       replyRef: { provider: AccountType.GitHub, threadId: "THREAD_1" },
+      resolveRef: { provider: AccountType.GitHub, threadId: "THREAD_1" },
       lastActivityAt: "2026-01-02T00:00:00Z",
     });
   });
@@ -173,6 +176,28 @@ describe("transformGitHubCommentThreads", () => {
 
     expect(threads[0].replyRef).toBeUndefined();
   });
+
+  it.each([
+    ["resolve an open thread", false, { viewerCanResolve: true }, true],
+    ["resolve an open thread", false, { viewerCanResolve: false }, false],
+    ["un-resolve a resolved thread", true, { viewerCanUnresolve: true }, true],
+    [
+      "un-resolve a resolved thread",
+      true,
+      { viewerCanResolve: true, viewerCanUnresolve: false },
+      false,
+    ],
+  ])(
+    "offers a resolve ref only when the viewer may %s",
+    (_, isResolved, permissions, expected) => {
+      const { threads } = transformGitHubCommentThreads(
+        profile,
+        makeData({ threads: [makeThread({ isResolved, ...permissions })] }),
+      );
+
+      expect(threads[0].resolveRef !== undefined).toBe(expected);
+    },
+  );
 
   it("drops pending and minimized review comments, and threads left empty", () => {
     const { threads } = transformGitHubCommentThreads(
@@ -252,6 +277,7 @@ describe("transformGitHubCommentThreads", () => {
     });
     expect(threads[0].location).toBeUndefined();
     expect(threads[0].replyRef).toBeUndefined();
+    expect(threads[0].resolveRef).toBeUndefined();
   });
 
   it("shows submitted reviews with a body, dated by submission", () => {

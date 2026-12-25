@@ -883,6 +883,28 @@ Commit: `feat(comments): reply to threads and post new PR comments`.
 
 ---
 
+## Phase 3b — Resolve / un-resolve (C12)
+
+Added during implementation at the user's request (C12 moved into v1).
+
+1. Model: `ResolveRef` union (GitHub `threadId`, GitLab `discussionId` =
+   `Discussion.id` — not `replyId`, Azure project/repo/PR/thread ids) and an
+   optional `CommentThread.resolveRef`.
+2. GraphQL: add `viewerCanResolve` / `viewerCanUnresolve` to the GitHub thread
+   query and `userPermissions { resolveNote }` to the GitLab note query; new
+   documents `resolve-review-thread.ts`, `unresolve-review-thread.ts` (GitHub)
+   and `discussion-toggle-resolve.ts` (GitLab). Regenerate with codegen.
+3. Azure: PATCH key `…/pullrequests/:pullRequestId/threads/:threadId`.
+4. Transformers set `resolveRef` per C12; providers implement
+   `setCommentThreadResolved(ref, resolved)` (GitLab throws on payload
+   `errors`; Azure PATCHes `status` 2 / 1).
+5. Hook `use-resolve-comment-thread.ts` (toast, invalidate comments + PR list,
+   pending state scoped to one thread). Screen: **Resolve** / **Unresolve**
+   button next to **Reply**, "Resolving…" while pending.
+6. Tests: transformer `resolveRef` cases and provider calls per provider.
+
+Commit: `feat(comments): resolve and unresolve comment threads`.
+
 ## Phase 4 — Documentation
 
 1. New `docs/features/comments.md`, in the style of
@@ -893,7 +915,7 @@ Commit: `feat(comments): reply to threads and post new PR comments`.
    `- [x] [Read and reply to PR comments](docs/features/comments.md)` after
    "See Pipeline Status".
 3. [open-items.md](./open-items.md): add a "PR comments follow-ups" item
-   listing C12 (resolve/unresolve), compact-card entry point, markdown
+   listing the compact-card entry point, markdown
    rendering, pagination.
 4. Spec header: change `Status: draft` to `Status: implemented`.
 

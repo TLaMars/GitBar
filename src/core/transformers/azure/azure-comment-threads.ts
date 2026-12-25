@@ -64,12 +64,13 @@ const transformAzureCommentThreads = (
     }));
 
     const context = thread.threadContext;
+    const status = getStatus(thread.status);
 
     return [
       ...acc,
       {
         id: String(thread.id),
-        status: getStatus(thread.status),
+        status,
         location: context?.filePath
           ? {
               path: context.filePath,
@@ -89,6 +90,17 @@ const transformAzureCommentThreads = (
           threadId: Number(thread.id),
           parentCommentId: Number(kept[0].id),
         },
+        // Azure exposes no per-thread permission; a refusal surfaces as a toast.
+        resolveRef:
+          status === CommentThreadStatus.None
+            ? undefined
+            : {
+                provider: AccountType.Azure,
+                projectId: ref.projectId,
+                repositoryId: ref.repositoryId,
+                pullRequestId: ref.pullRequestId,
+                threadId: Number(thread.id),
+              },
         lastActivityAt: comments[comments.length - 1].createdAt,
       },
     ];

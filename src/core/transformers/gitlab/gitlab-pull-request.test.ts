@@ -114,6 +114,35 @@ describe("transformGitLabPullRequest", () => {
     expect(pullRequest.mergeRef).toBeDefined();
   });
 
+  it("builds a commentsRef from the target project and the MR global id", () => {
+    const [pullRequest] = transformGitLabPullRequest({
+      domain: "https://gitlab.com",
+      data: makeData([makeMergeRequest()]),
+      profile,
+    });
+
+    expect(pullRequest.commentsRef).toEqual({
+      provider: AccountType.GitLab,
+      projectPath: "group/project",
+      iid: "42",
+      mergeRequestId: "gid://gitlab/MergeRequest/1",
+    });
+  });
+
+  it("omits the commentsRef when the target project path is missing", () => {
+    const [pullRequest] = transformGitLabPullRequest({
+      domain: "https://gitlab.com",
+      data: makeData([
+        makeMergeRequest({
+          targetProject: { id: "gid://gitlab/Project/1", fullPath: null },
+        }),
+      ]),
+      profile,
+    });
+
+    expect(pullRequest.commentsRef).toBeUndefined();
+  });
+
   it("treats approval as required when the project mandates approvals", () => {
     const [pullRequest] = transformGitLabPullRequest({
       domain: "https://gitlab.com",

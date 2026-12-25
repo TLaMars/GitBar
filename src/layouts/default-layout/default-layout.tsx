@@ -37,7 +37,10 @@ const DefaultLayout: React.FC<Props> = ({
               onPress={() =>
                 navigation.dispatch(StackActions.popTo("Dashboard"))
               }
-              active={route.name === "Dashboard"}
+              active={
+                route.name === "Dashboard" ||
+                route.name === "PullRequestComments"
+              }
             />
             {showIssues && (
               <SidebarItem

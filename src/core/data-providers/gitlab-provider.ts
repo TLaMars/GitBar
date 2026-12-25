@@ -1,10 +1,16 @@
+import { CreateNoteInput } from "gql/gitlab/codegen/graphql";
+import MutationCreateGitLabNote from "gql/gitlab/mutations/create-note";
+import MutationToggleGitLabDiscussionResolve from "gql/gitlab/mutations/discussion-toggle-resolve";
 import MutationAcceptGitLabMergeRequest from "gql/gitlab/mutations/merge-request-accept";
 import QueryGetGitLabCurrentUser from "gql/gitlab/queries/current-user";
+import QueryGetGitLabMergeRequestDiscussions from "gql/gitlab/queries/merge-request-discussions";
 import QueryGetGitLabPullRequests from "gql/gitlab/queries/pull-requests";
 import { AccountType } from "models/account";
 import { GitLabAuth } from "models/auth";
 import { AccountState } from "models/profile";
 import { MergeRef } from "models/pull-request";
+import { CommentsRef, ReplyRef, ResolveRef } from "models/pull-request-comment";
+import transformGitLabCommentThreads from "transformers/gitlab/gitlab-comment-threads";
 import transformGitLabPullRequest from "transformers/gitlab/gitlab-pull-request";
 import { createGitLabGqlClient } from "utils/graphql-client";
 
@@ -72,6 +78,86 @@ class GitLabProvider extends BaseProvider {
     });
 
     const errors = data.mergeRequestAccept?.errors ?? [];
+    if (errors.length > 0) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: ${errors.join(", ")}`,
+      );
+    }
+  }
+
+  async getPullRequestComments(ref: CommentsRef) {
+    if (ref.provider !== AccountType.GitLab) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: pull request comments cannot be loaded by this account`,
+      );
+    }
+
+    const profile = await this.getProfile();
+    const data = await this.queryWithVariables(
+      QueryGetGitLabMergeRequestDiscussions,
+      { projectPath: ref.projectPath, iid: ref.iid },
+    );
+
+    if (!data.project?.mergeRequest) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: merge request not found`,
+      );
+    }
+
+    return transformGitLabCommentThreads({
+      profile,
+      domain: this.auth.domain,
+      data,
+    });
+  }
+
+  async replyToCommentThread(ref: ReplyRef, body: string) {
+    if (ref.provider !== AccountType.GitLab) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot comment on this merge request with this account`,
+      );
+    }
+
+    await this.#createNote({
+      noteableId: ref.noteableId,
+      discussionId: ref.discussionId,
+      body,
+    });
+  }
+
+  async addPullRequestComment(ref: CommentsRef, body: string) {
+    if (ref.provider !== AccountType.GitLab) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot comment on this merge request with this account`,
+      );
+    }
+
+    await this.#createNote({ noteableId: ref.mergeRequestId, body });
+  }
+
+  async setCommentThreadResolved(ref: ResolveRef, resolved: boolean) {
+    if (ref.provider !== AccountType.GitLab) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot resolve threads on this merge request with this account`,
+      );
+    }
+
+    const data = await this.mutate(MutationToggleGitLabDiscussionResolve, {
+      input: { id: ref.discussionId, resolve: resolved },
+    });
+
+    const errors = data.discussionToggleResolve?.errors ?? [];
+    if (errors.length > 0) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: ${errors.join(", ")}`,
+      );
+    }
+  }
+
+  async #createNote(input: CreateNoteInput) {
+    const data = await this.mutate(MutationCreateGitLabNote, { input });
+
+    const errors = data.createNote?.errors ?? [];
     if (errors.length > 0) {
       throw new Error(
         `${this.accountType} ${this.userIdentifier}: ${errors.join(", ")}`,

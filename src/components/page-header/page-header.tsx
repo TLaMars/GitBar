@@ -15,6 +15,8 @@ import styles from "./page-header.styles";
 
 type Props = {
   title: string;
+  // Long titles (e.g. a PR title) would push the toggle off screen.
+  titleNumberOfLines?: number;
   updatedAt: number;
   selectedButtonIndex?: number;
   buttonToggleOptions?: ButtonToggleOption[];
@@ -22,6 +24,7 @@ type Props = {
 
 const PageHeader: React.FC<Props> = ({
   title,
+  titleNumberOfLines,
   updatedAt,
   selectedButtonIndex,
   buttonToggleOptions,
@@ -41,8 +44,15 @@ const PageHeader: React.FC<Props> = ({
 
   return (
     <View style={$.header}>
-      <View style={$.headerLeft}>
-        <Heading size="s">{title}</Heading>
+      <View
+        style={[
+          $.headerLeft,
+          titleNumberOfLines !== undefined && $.headerLeftTruncated,
+        ]}
+      >
+        <Heading size="s" numberOfLines={titleNumberOfLines}>
+          {title}
+        </Heading>
         <View style={$.poller}>
           <Icon name="Refresh" size={14} />
           <Body size="xs" color="textSecondary">

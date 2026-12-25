@@ -1,6 +1,7 @@
 import { AccountType } from "./account";
 import { Attendee } from "./attendee";
 import { CiStatus } from "./ci-status";
+import { CommentsRef } from "./pull-request-comment";
 import { ThemeColor } from "./theme";
 
 export enum GroupPullRequestsBy {
@@ -76,4 +77,6 @@ export type PullRequest = {
   ci?: CiStatus;
   accountId: string;
   mergeRef?: MergeRef;
+  // Undefined when the provider didn't give us enough to load comments.
+  commentsRef?: CommentsRef;
 };

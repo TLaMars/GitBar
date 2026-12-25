@@ -1,7 +1,8 @@
 diff --git a/Libraries/Components/Touchable/TouchableOpacity.js b/Libraries/Components/Touchable/TouchableOpacity.js
+index 3ea602ddd8a8c4f2ca3088cf80422007df81dc8b..6f730faefde3939e3c73e35dd165d849e649a857 100644
 --- a/Libraries/Components/Touchable/TouchableOpacity.js
 +++ b/Libraries/Components/Touchable/TouchableOpacity.js
-@@ -239,7 +239,7 @@
+@@ -239,7 +239,7 @@ class TouchableOpacity extends React.Component<
        toValue,
        duration,
        easing: Easing.inOut(Easing.quad),
@@ -10,10 +11,28 @@ diff --git a/Libraries/Components/Touchable/TouchableOpacity.js b/Libraries/Comp
      }).start();
    }
  
+diff --git a/Libraries/Text/TextInput/Singleline/RCTUITextField.mm b/Libraries/Text/TextInput/Singleline/RCTUITextField.mm
+index 0f988c19d5c2a3993d58639ca5991da5b1377e6a..b74463446413520af660417379fb9cf1d8d354f7 100644
+--- a/Libraries/Text/TextInput/Singleline/RCTUITextField.mm
++++ b/Libraries/Text/TextInput/Singleline/RCTUITextField.mm
+@@ -110,6 +110,12 @@ - (instancetype)initWithFrame:(CGRect)frame
+     [self setBordered:NO];
+     [self setAllowsEditingTextAttributes:YES];
+     [self setBackgroundColor:[NSColor clearColor]];
++    // Programmatic NSTextFields wrap by default, causing long values to grow onto
++    // extra lines and scroll vertically. Keep singleline inputs on one line.
++    self.cell.wraps = NO;
++    self.cell.scrollable = YES;
++    self.cell.usesSingleLineMode = YES;
++    self.cell.lineBreakMode = NSLineBreakByClipping;
+ #endif // macOS]
+ 
+     _textInputDelegateAdapter = [[RCTBackedTextFieldDelegateAdapter alloc] initWithTextField:self];
 diff --git a/React/Fabric/Mounting/ComponentViews/View/RCTViewComponentView.mm b/React/Fabric/Mounting/ComponentViews/View/RCTViewComponentView.mm
+index 4d3f18bffb370f4469f9be101ce0b82feab0204a..e88d92c2c3a7d15f527ff6497ac4a1e8a3e39dea 100644
 --- a/React/Fabric/Mounting/ComponentViews/View/RCTViewComponentView.mm
 +++ b/React/Fabric/Mounting/ComponentViews/View/RCTViewComponentView.mm
-@@ -801,4 +801,9 @@
+@@ -801,6 +801,11 @@ - (void)prepareForRecycle
    _isJSResponder = NO;
    _removeClippedSubviews = NO;
    _reactSubviews = [NSMutableArray new];
@@ -23,3 +42,5 @@ diff --git a/React/Fabric/Mounting/ComponentViews/View/RCTViewComponentView.mm b
 +  _hasMouseOver = NO;
 +#endif // macOS]
  }
+ 
+ - (void)setPropKeysManagedByAnimated_DO_NOT_USE_THIS_IS_BROKEN:(NSSet<NSString *> *_Nullable)props

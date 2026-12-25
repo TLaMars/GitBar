@@ -10,15 +10,25 @@ export type Thread = {
   publisedDate: string;
   lastUpdatedDate: string;
   status: ThreadStatus;
+  // Only set for inline (file) threads.
+  threadContext?: ThreadContext | null;
 };
 
-type Identity = {
+type FilePosition = { line: number; offset: number };
+
+export type ThreadContext = {
+  filePath: string;
+  rightFileStart?: FilePosition | null;
+  leftFileStart?: FilePosition | null;
+};
+
+export type Identity = {
   id: string;
   displayName: string;
   descriptor: string;
 };
 
-type Comment = {
+export type Comment = {
   author: Identity;
   commentType: CommentType;
   content: string;

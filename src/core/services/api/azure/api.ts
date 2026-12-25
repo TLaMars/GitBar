@@ -4,6 +4,7 @@ import {
   AzureApi as AzureApiType,
   azureApiEndpoints,
   azurePatchApiEndpoints,
+  azurePostApiEndpoints,
 } from "./models/api-model";
 
 const azureApi: AzureApiType = {
@@ -23,6 +24,20 @@ const azureApi: AzureApiType = {
   patch(path, body, config) {
     const endpoint = azurePatchApiEndpoints[path];
     return apiWrapper(endpoint, "PATCH", `${path}`, {
+      headers: {
+        "Content-type": "application/json",
+
+        ...config?.headers,
+      },
+      referrerPolicy: "strict-origin-when-cross-origin",
+      redirect: "error",
+      ...config,
+      body: JSON.stringify(body),
+    });
+  },
+  post(path, body, config) {
+    const endpoint = azurePostApiEndpoints[path];
+    return apiWrapper(endpoint, "POST", `${path}`, {
       headers: {
         "Content-type": "application/json",
 

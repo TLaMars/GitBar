@@ -1,6 +1,6 @@
 # PR comments — feature spec
 
-Status: **draft, for review**. Implementation plan:
+Status: **implemented**. Implementation plan:
 [pr-comments-implementation-plan.md](./pr-comments-implementation-plan.md).
 
 Read a pull request's (merge request's) comment threads inside GitBar, and reply

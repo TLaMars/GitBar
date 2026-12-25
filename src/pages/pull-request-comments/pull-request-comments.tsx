@@ -12,10 +12,12 @@ import { useStyles } from "react-native-unistyles";
 
 import Body from "components/body/body";
 import Button from "components/button/button";
+import CommentComposer from "components/comment-composer/comment-composer";
 import CommentThread from "components/comment-thread/comment-thread";
 import ErrorContainer from "components/error-container/error-container";
 import Link from "components/link/link";
 import PageHeader from "components/page-header/page-header";
+import usePostPullRequestComment from "hooks/mutations/use-post-pull-request-comment";
 import usePullRequestCommentsQuery from "hooks/queries/use-pull-request-comments-query";
 import useTranslation from "hooks/use-translation";
 import DefaultLayout from "layouts/default-layout/default-layout";
@@ -29,6 +31,8 @@ import groupCommentThreads from "utils/group-comment-threads";
 
 import styles from "./pull-request-comments.styles";
 
+const NEW_COMMENT = "new";
+
 const PullRequestComments: React.FC = () => {
   const { styles: $ } = useStyles(styles);
   const { t } = useTranslation();
@@ -36,6 +40,8 @@ const PullRequestComments: React.FC = () => {
   const { params } =
     useRoute<RouteProp<RootStackParamList, "PullRequestComments">>();
   const [showResolved, setShowResolved] = useState(false);
+  // A thread id, NEW_COMMENT, or null — only one composer is open (C11).
+  const [composerTarget, setComposerTarget] = useState<string | null>(null);
 
   const { data, error, isLoading, dataUpdatedAt, refetch } =
     usePullRequestCommentsQuery({
@@ -43,6 +49,13 @@ const PullRequestComments: React.FC = () => {
       pullRequestId: params.pullRequestId,
       commentsRef: params.commentsRef,
     });
+
+  const { isPosting, post } = usePostPullRequestComment({
+    accountId: params.accountId,
+    pullRequestId: params.pullRequestId,
+  });
+
+  const closeComposer = useCallback(() => setComposerTarget(null), []);
 
   const sections = useMemo(
     () =>
@@ -83,8 +96,41 @@ const PullRequestComments: React.FC = () => {
     }: SectionListRenderItemInfo<
       CommentThreadType,
       Section<CommentThreadType>
-    >) => <CommentThread thread={item} fallbackUrl={params.url} />,
-    [params.url],
+    >) => {
+      const { replyRef } = item;
+      let footer: React.ReactNode;
+
+      if (replyRef && composerTarget === item.id) {
+        footer = (
+          <CommentComposer
+            placeholder={t("PullRequestComments/Placeholder/Reply")}
+            isPosting={isPosting}
+            onSubmit={(body) =>
+              post({ kind: "reply", replyRef }, body, closeComposer)
+            }
+            onCancel={closeComposer}
+          />
+        );
+      } else if (replyRef) {
+        footer = (
+          <View style={$.replyRow}>
+            <Button
+              analyticsLabel="PullRequestComments/Action/Reply"
+              type="secondary"
+              size="xs"
+              boldText={false}
+              label={t("PullRequestComments/Action/Reply")}
+              onPress={() => setComposerTarget(item.id)}
+            />
+          </View>
+        );
+      }
+
+      return (
+        <CommentThread thread={item} fallbackUrl={params.url} footer={footer} />
+      );
+    },
+    [$, params.url, composerTarget, isPosting, post, closeComposer, t],
   );
 
   return (
@@ -166,6 +212,31 @@ const PullRequestComments: React.FC = () => {
               </View>
             }
           />
+        )}
+        {!error && (
+          <View style={$.footer}>
+            {composerTarget === NEW_COMMENT ? (
+              <CommentComposer
+                placeholder={t("PullRequestComments/Placeholder/New")}
+                isPosting={isPosting}
+                onSubmit={(body) =>
+                  post(
+                    { kind: "new", commentsRef: params.commentsRef },
+                    body,
+                    closeComposer,
+                  )
+                }
+                onCancel={closeComposer}
+              />
+            ) : (
+              <Button
+                analyticsLabel="PullRequestComments/Action/NewComment"
+                size="xs"
+                label={t("PullRequestComments/Action/NewComment")}
+                onPress={() => setComposerTarget(NEW_COMMENT)}
+              />
+            )}
+          </View>
         )}
       </View>
     </DefaultLayout>

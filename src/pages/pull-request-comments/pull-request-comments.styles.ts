@@ -29,5 +29,12 @@ const styles = createStyleSheet(({ spacing }) => ({
     gap: spacing(1),
     paddingTop: spacing(2),
   },
+  replyRow: {
+    flexDirection: "row",
+    justifyContent: "flex-end",
+  },
+  footer: {
+    paddingBottom: spacing(2.5),
+  },
 }));
 export default styles;

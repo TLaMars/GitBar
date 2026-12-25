@@ -1,12 +1,17 @@
 import { PullRequestMergeMethod } from "gql/github/codegen/graphql";
+import MutationAddGitHubComment from "gql/github/mutations/add-comment";
+import MutationAddGitHubPullRequestReviewThreadReply from "gql/github/mutations/add-pull-request-review-thread-reply";
 import MutationMergeGitHubPullRequest from "gql/github/mutations/merge-pull-request";
 import QueryGetGithubIssues from "gql/github/queries/issues";
+import QueryGetGitHubPullRequestComments from "gql/github/queries/pull-request-comments";
 import QueryGetGithubPullRequests from "gql/github/queries/pull-requests";
 import QueryGetGitHubViewer from "gql/github/queries/viewer";
 import { AccountType } from "models/account";
 import { GitHubAuth } from "models/auth";
 import { AccountState } from "models/profile";
 import { MergeRef } from "models/pull-request";
+import { CommentsRef, ReplyRef } from "models/pull-request-comment";
+import transformGitHubCommentThreads from "transformers/github/github-comment-threads";
 import transformGithubIssue from "transformers/github/github-issue";
 import transformGithubPullRequest from "transformers/github/github-pull-request";
 import { createGitHubGqlClient } from "utils/graphql-client";
@@ -63,6 +68,46 @@ class GitHubProvider extends BaseProvider {
         mergeMethod: mergeRef.mergeMethod as PullRequestMergeMethod,
         expectedHeadOid: mergeRef.expectedHeadOid,
       },
+    });
+  }
+
+  async getPullRequestComments(ref: CommentsRef) {
+    if (ref.provider !== AccountType.GitHub) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: pull request comments cannot be loaded by this account`,
+      );
+    }
+
+    const profile = await this.getProfile();
+    const data = await this.queryWithVariables(
+      QueryGetGitHubPullRequestComments,
+      { id: ref.pullRequestId },
+    );
+
+    return transformGitHubCommentThreads(profile, data);
+  }
+
+  async replyToCommentThread(ref: ReplyRef, body: string) {
+    if (ref.provider !== AccountType.GitHub) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot comment on this pull request with this account`,
+      );
+    }
+
+    await this.mutate(MutationAddGitHubPullRequestReviewThreadReply, {
+      input: { pullRequestReviewThreadId: ref.threadId, body },
+    });
+  }
+
+  async addPullRequestComment(ref: CommentsRef, body: string) {
+    if (ref.provider !== AccountType.GitHub) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot comment on this pull request with this account`,
+      );
+    }
+
+    await this.mutate(MutationAddGitHubComment, {
+      input: { subjectId: ref.pullRequestId, body },
     });
   }
 

@@ -60,6 +60,12 @@ export type Scalars = {
    */
   AiCatalogItemConsumerID: { input: any; output: any };
   /**
+   * A `AiCatalogItemConsumerVariableID` is a global ID. It is encoded as a string.
+   *
+   * An example `AiCatalogItemConsumerVariableID` is: `"gid://gitlab/Ai::Catalog::ItemConsumerVariable/1"`.
+   */
+  AiCatalogItemConsumerVariableID: { input: any; output: any };
+  /**
    * A `AiCatalogItemID` is a global ID. It is encoded as a string.
    *
    * An example `AiCatalogItemID` is: `"gid://gitlab/Ai::Catalog::Item/1"`.
@@ -99,6 +105,18 @@ export type Scalars = {
    */
   AiDuoWorkflowsWorkflowID: { input: any; output: any };
   /**
+   * A `AiExternalAgentsAgentIdentityID` is a global ID. It is encoded as a string.
+   *
+   * An example `AiExternalAgentsAgentIdentityID` is: `"gid://gitlab/Ai::ExternalAgents::AgentIdentity/1"`.
+   */
+  AiExternalAgentsAgentIdentityID: { input: any; output: any };
+  /**
+   * A `AiFlowScheduleID` is a global ID. It is encoded as a string.
+   *
+   * An example `AiFlowScheduleID` is: `"gid://gitlab/Ai::FlowSchedule/1"`.
+   */
+  AiFlowScheduleID: { input: any; output: any };
+  /**
    * A `AiFlowTriggerID` is a global ID. It is encoded as a string.
    *
    * An example `AiFlowTriggerID` is: `"gid://gitlab/Ai::FlowTrigger/1"`.
@@ -110,6 +128,12 @@ export type Scalars = {
    * An example `AiFoundationalChatAgentID` is: `"gid://gitlab/Ai::FoundationalChatAgent/1"`.
    */
   AiFoundationalChatAgentID: { input: any; output: any };
+  /**
+   * A `AiGovernanceSessionID` is a global ID. It is encoded as a string.
+   *
+   * An example `AiGovernanceSessionID` is: `"gid://gitlab/Ai::Governance::Session/1"`.
+   */
+  AiGovernanceSessionID: { input: any; output: any };
   /**
    * A `AiModelID` is a global ID. It is encoded as a string.
    *
@@ -258,6 +282,12 @@ export type Scalars = {
    */
   AuditEventsStreamingInstanceHeaderID: { input: any; output: any };
   /**
+   * A `AuthnOauthApplicationID` is a global ID. It is encoded as a string.
+   *
+   * An example `AuthnOauthApplicationID` is: `"gid://gitlab/Authn::OauthApplication/1"`.
+   */
+  AuthnOauthApplicationID: { input: any; output: any };
+  /**
    * A `AuthzLdapAdminRoleLinkID` is a global ID. It is encoded as a string.
    *
    * An example `AuthzLdapAdminRoleLinkID` is: `"gid://gitlab/Authz::LdapAdminRoleLink/1"`.
@@ -398,6 +428,18 @@ export type Scalars = {
    */
   CiBuildID: { input: any; output: any };
   /**
+   * A `CiCatalogBundledResourcesComponentID` is a global ID. It is encoded as a string.
+   *
+   * An example `CiCatalogBundledResourcesComponentID` is: `"gid://gitlab/Ci::Catalog::BundledResources::Component/1"`.
+   */
+  CiCatalogBundledResourcesComponentID: { input: any; output: any };
+  /**
+   * A `CiCatalogBundledResourcesVersionID` is a global ID. It is encoded as a string.
+   *
+   * An example `CiCatalogBundledResourcesVersionID` is: `"gid://gitlab/Ci::Catalog::BundledResources::Version/1"`.
+   */
+  CiCatalogBundledResourcesVersionID: { input: any; output: any };
+  /**
    * A `CiCatalogResourceID` is a global ID. It is encoded as a string.
    *
    * An example `CiCatalogResourceID` is: `"gid://gitlab/Ci::Catalog::Resource/1"`.
@@ -477,6 +519,12 @@ export type Scalars = {
    * An example `CiTriggerID` is: `"gid://gitlab/Ci::Trigger/1"`.
    */
   CiTriggerID: { input: any; output: any };
+  /**
+   * A `CiVariableID` is a global ID. It is encoded as a string.
+   *
+   * An example `CiVariableID` is: `"gid://gitlab/Ci::Variable/1"`.
+   */
+  CiVariableID: { input: any; output: any };
   /**
    * A `ClustersAgentID` is a global ID. It is encoded as a string.
    *
@@ -586,6 +634,8 @@ export type Scalars = {
    * An example `CustomerRelationsOrganizationID` is: `"gid://gitlab/CustomerRelations::Organization/1"`.
    */
   CustomerRelationsOrganizationID: { input: any; output: any };
+  /** A CWE identifier. */
+  CweIdentifier: { input: any; output: any };
   /**
    * A `DastProfileID` is a global ID. It is encoded as a string.
    *
@@ -722,12 +772,6 @@ export type Scalars = {
    */
   GeoAchievementUploadRegistryID: { input: any; output: any };
   /**
-   * A `GeoAiVectorizableFileUploadRegistryID` is a global ID. It is encoded as a string.
-   *
-   * An example `GeoAiVectorizableFileUploadRegistryID` is: `"gid://gitlab/Geo::AiVectorizableFileUploadRegistry/1"`.
-   */
-  GeoAiVectorizableFileUploadRegistryID: { input: any; output: any };
-  /**
    * A `GeoAlertManagementMetricImageUploadRegistryID` is a global ID. It is encoded as a string.
    *
    * An example `GeoAlertManagementMetricImageUploadRegistryID` is: `"gid://gitlab/Geo::AlertManagementMetricImageUploadRegistry/1"`.
@@ -799,6 +843,12 @@ export type Scalars = {
    * An example `GeoDesignManagementRepositoryRegistryID` is: `"gid://gitlab/Geo::DesignManagementRepositoryRegistry/1"`.
    */
   GeoDesignManagementRepositoryRegistryID: { input: any; output: any };
+  /**
+   * A `GeoDuoWorkflowsSessionFileRegistryID` is a global ID. It is encoded as a string.
+   *
+   * An example `GeoDuoWorkflowsSessionFileRegistryID` is: `"gid://gitlab/Geo::DuoWorkflowsSessionFileRegistry/1"`.
+   */
+  GeoDuoWorkflowsSessionFileRegistryID: { input: any; output: any };
   /**
    * A `GeoGroupUploadRegistryID` is a global ID. It is encoded as a string.
    *
@@ -1013,6 +1063,18 @@ export type Scalars = {
   /** Represents a Google Cloud Compute zone */
   GoogleCloudZone: { input: any; output: any };
   /**
+   * A `GovernPolicyEvaluationID` is a global ID. It is encoded as a string.
+   *
+   * An example `GovernPolicyEvaluationID` is: `"gid://gitlab/Govern::PolicyEvaluation/1"`.
+   */
+  GovernPolicyEvaluationID: { input: any; output: any };
+  /**
+   * A `GovernPolicyViolationID` is a global ID. It is encoded as a string.
+   *
+   * An example `GovernPolicyViolationID` is: `"gid://gitlab/Govern::PolicyViolation/1"`.
+   */
+  GovernPolicyViolationID: { input: any; output: any };
+  /**
    * A `GroupHookID` is a global ID. It is encoded as a string.
    *
    * An example `GroupHookID` is: `"gid://gitlab/GroupHook/1"`.
@@ -1129,9 +1191,9 @@ export type Scalars = {
   /** Represents untyped JSON */
   JSON: { input: any; output: any };
   /**
-   * A `CommitStatusID` is a global ID. It is encoded as a string.
+   * A `JobID` is a global ID. It is encoded as a string.
    *
-   * An example `CommitStatusID` is: `"gid://gitlab/CommitStatus/1"`.
+   * An example `JobID` is: `"gid://gitlab/CommitStatus/1"`.
    */
   JobID: { input: any; output: any };
   /** JSON object as raw string */
@@ -1161,17 +1223,24 @@ export type Scalars = {
    */
   MergeRequestID: { input: any; output: any };
   /**
-   * A `MergeRequestsClosingIssuesID` is a global ID. It is encoded as a string.
+   * A `MergeRequestIssueID` is a global ID. It is encoded as a string.
    *
-   * An example `MergeRequestsClosingIssuesID` is: `"gid://gitlab/MergeRequestsClosingIssues/1"`.
+   * An example `MergeRequestIssueID` is: `"gid://gitlab/MergeRequestIssue/1"`.
+   * The older format `"gid://gitlab/MergeRequestsClosingIssues/1"` was deprecated in 19.5.
    */
-  MergeRequestsClosingIssuesID: { input: any; output: any };
+  MergeRequestIssueID: { input: any; output: any };
   /**
    * A `MergeRequestsExternalStatusCheckID` is a global ID. It is encoded as a string.
    *
    * An example `MergeRequestsExternalStatusCheckID` is: `"gid://gitlab/MergeRequests::ExternalStatusCheck/1"`.
    */
   MergeRequestsExternalStatusCheckID: { input: any; output: any };
+  /**
+   * A `MergeRequestsSavedViewID` is a global ID. It is encoded as a string.
+   *
+   * An example `MergeRequestsSavedViewID` is: `"gid://gitlab/MergeRequests::SavedView/1"`.
+   */
+  MergeRequestsSavedViewID: { input: any; output: any };
   /**
    * A `MergeTrainsCarID` is a global ID. It is encoded as a string.
    *
@@ -1439,6 +1508,18 @@ export type Scalars = {
    */
   RemoteDevelopmentWorkspacesAgentConfigID: { input: any; output: any };
   /**
+   * A `ResourceLabelEventID` is a global ID. It is encoded as a string.
+   *
+   * An example `ResourceLabelEventID` is: `"gid://gitlab/ResourceLabelEvent/1"`.
+   */
+  ResourceLabelEventID: { input: any; output: any };
+  /**
+   * A `ReviewID` is a global ID. It is encoded as a string.
+   *
+   * An example `ReviewID` is: `"gid://gitlab/Review/1"`.
+   */
+  ReviewID: { input: any; output: any };
+  /**
    * A `SbomComponentID` is a global ID. It is encoded as a string.
    *
    * An example `SbomComponentID` is: `"gid://gitlab/Sbom::Component/1"`.
@@ -1456,6 +1537,18 @@ export type Scalars = {
    * An example `SbomOccurrenceID` is: `"gid://gitlab/Sbom::Occurrence/1"`.
    */
   SbomOccurrenceID: { input: any; output: any };
+  /**
+   * A `SecretsManagementCiVariablesMigrationItemID` is a global ID. It is encoded as a string.
+   *
+   * An example `SecretsManagementCiVariablesMigrationItemID` is: `"gid://gitlab/SecretsManagement::CiVariablesMigration::Item/1"`.
+   */
+  SecretsManagementCiVariablesMigrationItemID: { input: any; output: any };
+  /**
+   * A `SecretsManagementCiVariablesMigrationRunID` is a global ID. It is encoded as a string.
+   *
+   * An example `SecretsManagementCiVariablesMigrationRunID` is: `"gid://gitlab/SecretsManagement::CiVariablesMigration::Run/1"`.
+   */
+  SecretsManagementCiVariablesMigrationRunID: { input: any; output: any };
   /**
    * A `SecurityAscpComponentID` is a global ID. It is encoded as a string.
    *
@@ -1728,6 +1821,18 @@ export type Scalars = {
    */
   WorkItemID: { input: any; output: any };
   /**
+   * A `WorkItemsDecisionID` is a global ID. It is encoded as a string.
+   *
+   * An example `WorkItemsDecisionID` is: `"gid://gitlab/WorkItems::Decision/1"`.
+   */
+  WorkItemsDecisionID: { input: any; output: any };
+  /**
+   * A `WorkItemsDecisionOptionID` is a global ID. It is encoded as a string.
+   *
+   * An example `WorkItemsDecisionOptionID` is: `"gid://gitlab/WorkItems::DecisionOption/1"`.
+   */
+  WorkItemsDecisionOptionID: { input: any; output: any };
+  /**
    * A `WorkItemsRelatedWorkItemLinkID` is a global ID. It is encoded as a string.
    *
    * An example `WorkItemsRelatedWorkItemLinkID` is: `"gid://gitlab/WorkItems::RelatedWorkItemLink/1"`.
@@ -1757,6 +1862,24 @@ export type Scalars = {
    * An example `WorkItemsTypeID` is: `"gid://gitlab/WorkItems::Type/1"`.
    */
   WorkItemsTypeID: { input: any; output: any };
+  /**
+   * A `WorkforceHierarchyID` is a global ID. It is encoded as a string.
+   *
+   * An example `WorkforceHierarchyID` is: `"gid://gitlab/Workforce::Hierarchy/1"`.
+   */
+  WorkforceHierarchyID: { input: any; output: any };
+  /**
+   * A `WorkforceSyncDefectID` is a global ID. It is encoded as a string.
+   *
+   * An example `WorkforceSyncDefectID` is: `"gid://gitlab/Workforce::SyncDefect/1"`.
+   */
+  WorkforceSyncDefectID: { input: any; output: any };
+  /**
+   * A `WorkforceUnitID` is a global ID. It is encoded as a string.
+   *
+   * An example `WorkforceUnitID` is: `"gid://gitlab/Workforce::Unit/1"`.
+   */
+  WorkforceUnitID: { input: any; output: any };
 };
 
 /** Access level to a resource */
@@ -1785,13 +1908,13 @@ export enum AccessLevelEnum {
 
 /** Access configured on a granular scope. */
 export enum AccessTokenGranularScopeAccess {
-  /** Grants access to resources belonging to all groups and projects the user is a member of. */
+  /** Grants access to resources belonging to all groups and projects the user can access. */
   AllMemberships = "ALL_MEMBERSHIPS",
   /** Grants access to standalone instance-level resources. */
   Instance = "INSTANCE",
   /** Grants access to resources belonging to all personal projects of a user. */
   PersonalProjects = "PERSONAL_PROJECTS",
-  /** Grants access to resources belonging to selected groups and projects the user is a member of. */
+  /** Grants access to resources belonging to selected groups and projects the user can access. */
   SelectedMemberships = "SELECTED_MEMBERSHIPS",
   /** Grants access to standalone user-level resources. */
   User = "USER",
@@ -1943,8 +2066,16 @@ export type AdminSidekiqQueuesDeleteJobsInput = {
   clientId?: InputMaybe<Scalars["String"]["input"]>;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Delete jobs matching client_name in the context metadata. */
+  clientName?: InputMaybe<Scalars["String"]["input"]>;
+  /** Delete jobs matching client_type in the context metadata. */
+  clientType?: InputMaybe<Scalars["String"]["input"]>;
+  /** Delete jobs matching client_version in the context metadata. */
+  clientVersion?: InputMaybe<Scalars["String"]["input"]>;
   /** Delete jobs matching feature_category in the context metadata. */
   featureCategory?: InputMaybe<Scalars["String"]["input"]>;
+  /** Delete jobs matching gl_root_namespace_id in the context metadata. */
+  glRootNamespaceId?: InputMaybe<Scalars["String"]["input"]>;
   /** Delete jobs matching gl_user_id in the context metadata. */
   glUserId?: InputMaybe<Scalars["String"]["input"]>;
   /** Delete jobs matching job_id in the context metadata. */
@@ -2014,6 +2145,11 @@ export type AggregationScopeInput = {
   groupFullPaths?: InputMaybe<Array<Scalars["ID"]["input"]>>;
   /** Full paths of projects to aggregate data for. Combined with `groupFullPaths`, at most 20 sources can be requested. */
   projectFullPaths?: InputMaybe<Array<Scalars["ID"]["input"]>>;
+  /**
+   * Workforce units to aggregate data for (maximum is 1000). Narrows the data to the members of the units and of their descendant units, at most 1000 users. Applies on top of `groupFullPaths` and `projectFullPaths`. Units are not accessible unless the workforce unit filter is enabled for the user or the tenant. A granular personal access token also needs the `read_workforce_hierarchy` permission on the tenant group of every unit. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  workforceUnitIds?: InputMaybe<Array<Scalars["WorkforceUnitID"]["input"]>>;
 };
 
 /** LLMs supported by the self-hosted model features. */
@@ -2070,8 +2206,6 @@ export type AiActionInput = {
   generateCommitMessage?: InputMaybe<AiGenerateCommitMessageInput>;
   /** Input for generate_description AI action. */
   generateDescription?: InputMaybe<AiGenerateDescriptionInput>;
-  /** Input for measure_comment_temperature AI action. */
-  measureCommentTemperature?: InputMaybe<AiMeasureCommentTemperatureInput>;
   /** Specifies the origin platform of the request. */
   platformOrigin?: InputMaybe<Scalars["String"]["input"]>;
   /** Global ID of the project the user is acting on. */
@@ -2092,6 +2226,8 @@ export type AiActionInput = {
 export enum AiAdditionalContextCategory {
   /** Agent_user_environment content category. */
   AgentUserEnvironment = "AGENT_USER_ENVIRONMENT",
+  /** Attachments content category. */
+  Attachments = "ATTACHMENTS",
   /** Dependency content category. */
   Dependency = "DEPENDENCY",
   /** Directory content category. */
@@ -2125,6 +2261,16 @@ export type AiAdditionalContextInput = {
   metadata?: InputMaybe<Scalars["JSON"]["input"]>;
 };
 
+/** Status of an external agent identity. */
+export enum AiAgentIdentityStatus {
+  /** Not revoked, and synced in the last 30 days, or registered in the last 30 days and not synced yet. */
+  Active = "ACTIVE",
+  /** Not revoked, and not active. */
+  Inactive = "INACTIVE",
+  /** Revoked, so the agent can no longer sync sessions. */
+  Revoked = "REVOKED",
+}
+
 export type AiAgenticChatInput = {
   /** Additional context to be passed for the chat. */
   additionalContext?: InputMaybe<Array<AiAdditionalContextInput>>;
@@ -2153,7 +2299,7 @@ export type AiCatalogAgentCreateInput = {
   /** Description for the agent. */
   description: Scalars["String"]["input"];
   /**
-   * MCP servers to associate with the agent. Introduced in GitLab 18.10: Status: Experiment.
+   * MCP servers to associate with the agent. At most 20. Introduced in GitLab 18.10: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 18.10.
    */
   mcpServers?: InputMaybe<Array<Scalars["AiCatalogMcpServerID"]["input"]>>;
@@ -2205,7 +2351,7 @@ export type AiCatalogAgentUpdateInput = {
   /** Global ID of the catalog Agent to update. */
   id: Scalars["AiCatalogItemID"]["input"];
   /**
-   * MCP servers to associate with the agent. Introduced in GitLab 18.10: Status: Experiment.
+   * MCP servers to associate with the agent. At most 20. Introduced in GitLab 18.10: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 18.10.
    */
   mcpServers?: InputMaybe<Array<Scalars["AiCatalogMcpServerID"]["input"]>>;
@@ -2237,6 +2383,14 @@ export type AiCatalogAgentUpdateInput = {
    */
   visibility?: InputMaybe<AiCatalogItemVisibility>;
 };
+
+/** Values for sorting configured AI Catalog items. */
+export enum AiCatalogConfiguredItemsSort {
+  /** Last 30-day usage count by ascending order. */
+  UsageCountAsc = "USAGE_COUNT_ASC",
+  /** Last 30-day usage count by descending order. */
+  UsageCountDesc = "USAGE_COUNT_DESC",
+}
 
 /** Possible flow configuration types for AI Catalog agents. */
 export enum AiCatalogFlowConfigType {
@@ -2308,6 +2462,16 @@ export type AiCatalogFlowUpdateInput = {
   visibility?: InputMaybe<AiCatalogItemVisibility>;
 };
 
+/** Ways an AI Catalog item can be enabled in a group. */
+export enum AiCatalogGroupItemEnabledBy {
+  /** Enabled for all projects in the group through group inheritance. Only top-level groups can enable items this way. Matches no items unless the `ai_catalog_group_inherited_consumers` feature flag is enabled. */
+  Inheritance = "INHERITANCE",
+  /** Not enabled in any of the other ways. */
+  None = "NONE",
+  /** Enabled directly in at least one project in the group, including projects in subgroups. Only top-level groups can match, and project configurations that are not linked to a group configuration of the item are not included. */
+  ProjectDirect = "PROJECT_DIRECT",
+}
+
 /** Autogenerated input type of AiCatalogItemConsumerBulkCreate */
 export type AiCatalogItemConsumerBulkCreateInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -2328,6 +2492,11 @@ export type AiCatalogItemConsumerBulkCreateInput = {
    * @deprecated Use `triggerConditions`. Deprecated in GitLab 19.3.
    */
   triggerFilter?: InputMaybe<Scalars["JSON"]["input"]>;
+  /**
+   * Goals for the auto-created AI Catalog triggers, keyed by event type. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  triggerGoals?: InputMaybe<Scalars["JSON"]["input"]>;
   /** List of event types to create AI Catalog triggers for. */
   triggerTypes?: InputMaybe<Array<Scalars["String"]["input"]>>;
 };
@@ -2336,6 +2505,8 @@ export type AiCatalogItemConsumerBulkCreateInput = {
 export type AiCatalogItemConsumerCreateInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Type of item configuration. `INHERITANCE` is only valid for a top-level group target. */
+  consumerKind?: InputMaybe<AiCatalogItemConsumerKind>;
   /** Item to configure. */
   itemId: Scalars["AiCatalogItemID"]["input"];
   /** Parent item consumer belonging to the top-level group. */
@@ -2344,6 +2515,8 @@ export type AiCatalogItemConsumerCreateInput = {
   >;
   /** Version to pin the item to, in the format `n.n.n`. Must be a released version. Defaults to the latest released version. Ignored when enabling within the item's managing project, which always tracks the latest released version. */
   pinnedVersion?: InputMaybe<Scalars["AiCatalogPinnedVersion"]["input"]>;
+  /** Confirm replacement of a group configuration, and any project configurations, for this item when inheritance is turned on. Required when the item is already configured for the group. */
+  replaceExistingDirectConfigurations?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Target project or top-level group in which the catalog item is configured. */
   target: ItemConsumerTargetInput;
   /**
@@ -2356,6 +2529,11 @@ export type AiCatalogItemConsumerCreateInput = {
    * @deprecated Use `triggerConditions`. Deprecated in GitLab 19.3.
    */
   triggerFilter?: InputMaybe<Scalars["JSON"]["input"]>;
+  /**
+   * Goals for the auto-created AI Catalog triggers, keyed by event type. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  triggerGoals?: InputMaybe<Scalars["JSON"]["input"]>;
   /** List of event types to create AI Catalog triggers for (values can be mention, assign or assign_reviewer). */
   triggerTypes?: InputMaybe<Array<Scalars["String"]["input"]>>;
 };
@@ -2367,6 +2545,14 @@ export type AiCatalogItemConsumerDeleteInput = {
   /** Global ID of the catalog item consumer to delete. */
   id: Scalars["AiCatalogItemConsumerID"]["input"];
 };
+
+/** The type of configured AI catalog item. */
+export enum AiCatalogItemConsumerKind {
+  /** Direct enablement. */
+  Direct = "DIRECT",
+  /** Inheritance enablement. */
+  Inheritance = "INHERITANCE",
+}
 
 /** Autogenerated input type of AiCatalogItemConsumerUpdate */
 export type AiCatalogItemConsumerUpdateInput = {
@@ -2385,6 +2571,25 @@ export type AiCatalogItemConsumerUpdateInput = {
   serviceAccountId?: InputMaybe<Scalars["UserID"]["input"]>;
   /** List of event types to create flow triggers for (values can be mention, assign or assign_reviewer). */
   triggerTypes?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Variables to create, update, or delete on the flow configuration (maximum is 20). Returns an error when the `ai_catalog_flow_variables` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  variables?: InputMaybe<Array<AiCatalogItemConsumerVariableInput>>;
+};
+
+/** Attributes for a variable of an AI catalog item configuration. */
+export type AiCatalogItemConsumerVariableInput = {
+  /** Set to true to delete the variable. */
+  destroy?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** ID of the variable to update or destroy. Omit to create one. */
+  id?: InputMaybe<Scalars["AiCatalogItemConsumerVariableID"]["input"]>;
+  /** Name of the variable. Maximum 255 characters. */
+  key?: InputMaybe<Scalars["String"]["input"]>;
+  /** Masks the value in job logs. Default is true for new variables. */
+  masked?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Value of the variable. Omit to keep the current value. */
+  value?: InputMaybe<Scalars["String"]["input"]>;
 };
 
 /** Autogenerated input type of AiCatalogItemReport */
@@ -2431,6 +2636,10 @@ export enum AiCatalogItemType {
   Flow = "FLOW",
   /** Foundational agent. */
   FoundationalAgent = "FOUNDATIONAL_AGENT",
+  /** Skill. */
+  Skill = "SKILL",
+  /** Software factory. */
+  SoftwareFactory = "SOFTWARE_FACTORY",
   /** Third party flow. */
   ThirdPartyFlow = "THIRD_PARTY_FLOW",
 }
@@ -2566,6 +2775,16 @@ export type AiCatalogMcpServerUpdateInput = {
   url?: InputMaybe<Scalars["String"]["input"]>;
 };
 
+/** Ways an AI Catalog item can be enabled in a project. */
+export enum AiCatalogProjectItemEnabledBy {
+  /** Enabled directly in the project. */
+  Direct = "DIRECT",
+  /** Enabled for all projects in the project's top-level group through group inheritance. Matches no items unless the `ai_catalog_group_inherited_consumers` feature flag is enabled. */
+  GroupInheritance = "GROUP_INHERITANCE",
+  /** Not enabled in any of the other ways. */
+  None = "NONE",
+}
+
 /** Autogenerated input type of AiCatalogThirdPartyFlowCreate */
 export type AiCatalogThirdPartyFlowCreateInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -2656,6 +2875,11 @@ export type AiCatalogTriggerConditionsInput = {
   mergeRequestReady?: InputMaybe<AiCatalogTriggerConditionsGroupInput>;
   /** Trigger condition rules for the pipeline_hooks event. */
   pipelineHooks?: InputMaybe<AiCatalogTriggerConditionsGroupInput>;
+  /**
+   * Trigger condition rules for the scheduled event. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  scheduled?: InputMaybe<AiCatalogTriggerConditionsGroupInput>;
   /** Trigger condition rules for the work_item event. */
   workItem?: InputMaybe<AiCatalogTriggerConditionsGroupInput>;
 };
@@ -2739,6 +2963,8 @@ export enum AiConversationsThreadsConversationType {
 
 /** Reason GitLab credits are unavailable. */
 export enum AiCreditsDenialReason {
+  /** No namespace to bill the usage to. On GitLab.com, the user must set a default GitLab Duo namespace. */
+  NamespaceMissing = "NAMESPACE_MISSING",
   /** Usage billing is not available for the account. */
   UsageBillingForbidden = "USAGE_BILLING_FORBIDDEN",
 }
@@ -2768,6 +2994,11 @@ export enum AiDomainSettingType {
   Allowed = "ALLOWED",
   /** Domains that are denied. */
   Denied = "DENIED",
+  /**
+   * Domains that GitLab Duo web search does not search or read. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  WebSearchDenied = "WEB_SEARCH_DENIED",
 }
 
 /** Autogenerated input type of AiDomainSettingsInstanceUpdate */
@@ -2796,6 +3027,26 @@ export type AiDomainSettingsNamespaceUpdateInput = {
   namespaceId: Scalars["NamespaceID"]["input"];
 };
 
+/** Reason GitLab Duo Chat is unavailable to the current user. */
+export enum AiDuoChatUnavailableReason {
+  /** User has no access to GitLab Duo Chat. */
+  AccessDenied = "ACCESS_DENIED",
+  /** No project or group was given and the user has no default GitLab Duo namespace. GitLab.com only. */
+  DefaultNamespaceMissing = "DEFAULT_NAMESPACE_MISSING",
+  /** GitLab Duo is turned off for the project, the group, or the instance. */
+  DuoTurnedOff = "DUO_TURNED_OFF",
+  /** User must verify their identity before they can use GitLab Duo. */
+  IdentityVerificationRequired = "IDENTITY_VERIFICATION_REQUIRED",
+  /** No reason applies. GitLab Duo Chat is available to the user. */
+  None = "NONE",
+  /** Subscription of the top-level group or the instance has expired. */
+  SubscriptionExpired = "SUBSCRIPTION_EXPIRED",
+  /** Trial of the top-level group or the instance has ended. */
+  TrialExpired = "TRIAL_EXPIRED",
+  /** Trial for the top-level group is being set up. GitLab.com only. */
+  TrialPending = "TRIAL_PENDING",
+}
+
 /** Autogenerated input type of AiDuoWorkflowCreate */
 export type AiDuoWorkflowCreateInput = {
   /** Actions the agent is allowed to perform. */
@@ -2812,7 +3063,7 @@ export type AiDuoWorkflowCreateInput = {
   environment?: InputMaybe<WorkflowEnvironment>;
   /** Goal of the workflow. */
   goal?: InputMaybe<Scalars["String"]["input"]>;
-  /** IID of the noteable (Issue) that the workflow is associated with. */
+  /** IID of the noteable (Issue) that the workflow is associated with. With `namespaceId` of a group, the IID of a work item of that group, such as an epic. */
   issueId?: InputMaybe<Scalars["BigInt"]["input"]>;
   /** IID of the noteable (MergeRequest) that the workflow is associated with. */
   mergeRequestId?: InputMaybe<Scalars["BigInt"]["input"]>;
@@ -2822,6 +3073,8 @@ export type AiDuoWorkflowCreateInput = {
   preApprovedAgentPrivileges?: InputMaybe<Array<Scalars["Int"]["input"]>>;
   /** Global ID of the project the user is acting on. */
   projectId?: InputMaybe<Scalars["ProjectID"]["input"]>;
+  /** Where the session was triggered from. Only client-surface values are accepted. */
+  source?: InputMaybe<DuoWorkflowSourceType>;
   /** Enable web search for the session. */
   webSearchEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Workflow type based on its capability. */
@@ -2834,6 +3087,18 @@ export type AiExplainVulnerabilityInput = {
   /** Global ID of the resource to mutate. */
   resourceId: Scalars["AiModelID"]["input"];
 };
+
+/** Type of an external agent connected to GitLab through the GitLab CLI. */
+export enum AiExternalAgentType {
+  /** Agent type `claude-code`. */
+  ClaudeCode = "CLAUDE_CODE",
+  /** Agent type `codex`. */
+  Codex = "CODEX",
+  /** Agent type `cursor`. */
+  Cursor = "CURSOR",
+  /** Agent type `opencode`. */
+  Opencode = "OPENCODE",
+}
 
 /** Providers for AI features that can be configured. */
 export enum AiFeatureProviders {
@@ -2875,6 +3140,8 @@ export type AiFeatureSettingUpdateInput = {
 
 /** AI features that can be configured through the Duo self-hosted feature settings. */
 export enum AiFeatures {
+  /** Bl security feature setting */
+  BlSecurity = "BL_SECURITY",
   /** Code completion feature setting */
   CodeCompletions = "CODE_COMPLETIONS",
   /** Code generation feature setting */
@@ -2899,12 +3166,14 @@ export enum AiFeatures {
   DuoChatTroubleshootJob = "DUO_CHAT_TROUBLESHOOT_JOB",
   /** Duo chat write test feature setting */
   DuoChatWriteTests = "DUO_CHAT_WRITE_TESTS",
-  /** Feature discovery search feature setting */
-  FeatureDiscoverySearch = "FEATURE_DISCOVERY_SEARCH",
+  /** Duo developer feature setting */
+  DuoDeveloper = "DUO_DEVELOPER",
   /** Generate commit message feature setting */
   GenerateCommitMessage = "GENERATE_COMMIT_MESSAGE",
   /** Glab ask git command feature setting */
   GlabAskGitCommand = "GLAB_ASK_GIT_COMMAND",
+  /** Recommend reviewers assign feature setting */
+  RecommendReviewersAssign = "RECOMMEND_REVIEWERS_ASSIGN",
   /** Resolve dependency bump feature setting */
   ResolveDependencyBump = "RESOLVE_DEPENDENCY_BUMP",
   /** Resolve vulnerability feature setting */
@@ -2913,6 +3182,10 @@ export enum AiFeatures {
   ReviewMergeRequest = "REVIEW_MERGE_REQUEST",
   /** Review merge request dap feature setting */
   ReviewMergeRequestDap = "REVIEW_MERGE_REQUEST_DAP",
+  /** Review merge request dap standard feature setting */
+  ReviewMergeRequestDapStandard = "REVIEW_MERGE_REQUEST_DAP_STANDARD",
+  /** Risk assessment feature setting */
+  RiskAssessment = "RISK_ASSESSMENT",
   /** Sast vulnerability fp detection feature setting */
   SastVulnerabilityFpDetection = "SAST_VULNERABILITY_FP_DETECTION",
   /** Sast vulnerability resolution feature setting */
@@ -2925,10 +3198,57 @@ export enum AiFeatures {
   SummarizeNewMergeRequest = "SUMMARIZE_NEW_MERGE_REQUEST",
   /** Summarize review feature setting */
   SummarizeReview = "SUMMARIZE_REVIEW",
+  /** Vulnerability context flow feature setting */
+  VulnerabilityContextFlow = "VULNERABILITY_CONTEXT_FLOW",
 }
+
+/** Autogenerated input type of AiFlowScheduleCreate */
+export type AiFlowScheduleCreateInput = {
+  /** Indicates whether the schedule should be active. */
+  active?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Cron expression defining the schedule frequency. */
+  cron: Scalars["String"]["input"];
+  /** IANA timezone for the cron expression. */
+  cronTimezone: Scalars["String"]["input"];
+  /** Description of the schedule. */
+  description: Scalars["String"]["input"];
+  /** Global ID of the flow trigger to schedule. */
+  flowTriggerId: Scalars["AiFlowTriggerID"]["input"];
+};
+
+/** Autogenerated input type of AiFlowScheduleDelete */
+export type AiFlowScheduleDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the flow schedule to delete. */
+  id: Scalars["AiFlowScheduleID"]["input"];
+};
+
+/** Autogenerated input type of AiFlowScheduleUpdate */
+export type AiFlowScheduleUpdateInput = {
+  /** Indicates whether the schedule should be active. */
+  active?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Cron expression defining the schedule frequency. */
+  cron?: InputMaybe<Scalars["String"]["input"]>;
+  /** IANA timezone for the cron expression. */
+  cronTimezone?: InputMaybe<Scalars["String"]["input"]>;
+  /** Description of the schedule. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the flow schedule to update. */
+  id: Scalars["AiFlowScheduleID"]["input"];
+};
 
 /** Autogenerated input type of AiFlowTriggerCreate */
 export type AiFlowTriggerCreateInput = {
+  /**
+   * Indicates whether the AI flow trigger is active. Defaults to true. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  active?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** AI catalog item consumer to use instead of config_path. */
   aiCatalogItemConsumerId?: InputMaybe<
     Scalars["AiCatalogItemConsumerID"]["input"]
@@ -2946,8 +3266,28 @@ export type AiFlowTriggerCreateInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 19.0.
    */
   filter?: InputMaybe<Scalars["JSON"]["input"]>;
-  /** Full path of the project the AI flow trigger is associated with. */
-  projectPath: Scalars["ID"]["input"];
+  /**
+   * Goals for the AI flow trigger, keyed by event type. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  goals?: InputMaybe<Scalars["JSON"]["input"]>;
+  /**
+   * Full path of the group the AI flow trigger is associated with. `aiCatalogItemConsumerId` must be the group's `INHERITANCE` item configuration. Exactly one of `projectPath` or `groupPath` is required. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  groupPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /** Full path of the project the AI flow trigger is associated with. Exactly one of `projectPath` or `groupPath` is required. */
+  projectPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /**
+   * Indicates whether merge requests created by a session that a work item event of the AI flow trigger started are marked as ready when the session finishes. Applies only when the DAP Software Factory is available for the project (the `dap_software_factory` feature flag is enabled for the project or its top-level group, GitLab Duo features are turned on, and the AI Catalog is available), the `ai_flow_trigger_chaining` feature flag is enabled, and only to work items in a project. Requires the `work_item` event type. The work item filter must match all its rules, and have one top-level `action` rule `in` `["status_changed"]` and one top-level `status.name` rule `in` a list of status names. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  readyMergeRequestsOnFinish?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Name of the work item status to set when a session that a work item event of the AI flow trigger started finishes. Applies only when the DAP Software Factory is available for the project (the `dap_software_factory` feature flag is enabled for the project or its top-level group, GitLab Duo features are turned on, and the AI Catalog is available), the `ai_flow_trigger_chaining` feature flag is enabled, and only to work items in a project. Requires the `work_item` event type. The work item filter must match all its rules, and have one top-level `action` rule `in` `["status_changed"]` and one top-level `status.name` rule `in` a list of status names. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  statusOnFinish?: InputMaybe<Scalars["String"]["input"]>;
   /** Service account for the AI flow trigger. */
   userId?: InputMaybe<Scalars["UserID"]["input"]>;
 };
@@ -2959,6 +3299,12 @@ export type AiFlowTriggerDeleteInput = {
   /** ID of the flow trigger to delete. */
   id: Scalars["AiFlowTriggerID"]["input"];
 };
+
+/** Reasons a flow trigger mutation failed. */
+export enum AiFlowTriggerErrorReason {
+  /** Access of the user does not cover the service account that the scheduled automation runs as. */
+  InsufficientServiceAccountAccess = "INSUFFICIENT_SERVICE_ACCOUNT_ACCESS",
+}
 
 /** Possible event types for flow triggers. */
 export enum AiFlowTriggerEventType {
@@ -2978,12 +3324,100 @@ export enum AiFlowTriggerEventType {
   MergeRequestReady = "MERGE_REQUEST_READY",
   /** Flow trigger pipeline_hooks event. */
   PipelineHooks = "PIPELINE_HOOKS",
+  /**
+   * Flow trigger scheduled event. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  Scheduled = "SCHEDULED",
+  /**
+   * Flow trigger security_policy event. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  SecurityPolicy = "SECURITY_POLICY",
   /** Flow trigger work_item event. */
   WorkItem = "WORK_ITEM",
 }
 
+/** Kinds of flow triggers. */
+export enum AiFlowTriggerKind {
+  /** Flow trigger that runs when an event occurs. */
+  Event = "EVENT",
+  /**
+   * Flow trigger that runs on a schedule. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  Scheduled = "SCHEDULED",
+}
+
+/** Status of the last run of a flow trigger. */
+export enum AiFlowTriggerLastRunStatus {
+  /** Run is paused or waiting for input or approval. */
+  AwaitingInput = "AWAITING_INPUT",
+  /** Run was stopped before it finished. */
+  Canceled = "CANCELED",
+  /** Run failed. */
+  Failed = "FAILED",
+  /** Flow trigger has never run. */
+  Never = "NEVER",
+  /** Run has been created and has not started. */
+  Pending = "PENDING",
+  /** Run is in progress. */
+  Running = "RUNNING",
+  /** Scheduled run was skipped before it started, and no session was created. */
+  Skipped = "SKIPPED",
+  /** Run finished successfully. */
+  Succeeded = "SUCCEEDED",
+}
+
+/** Status of a flow trigger run. */
+export enum AiFlowTriggerRunStatus {
+  /** Run is paused or waiting for input or approval. */
+  AwaitingInput = "AWAITING_INPUT",
+  /** Run was stopped before it finished. */
+  Canceled = "CANCELED",
+  /** Run failed. */
+  Failed = "FAILED",
+  /** Run has been created and has not started. */
+  Pending = "PENDING",
+  /** Run is in progress. */
+  Running = "RUNNING",
+  /** Scheduled run was skipped before it started, and no session was created. */
+  Skipped = "SKIPPED",
+  /** Run finished successfully. */
+  Succeeded = "SUCCEEDED",
+}
+
+/** Values for sorting AI flow triggers. */
+export enum AiFlowTriggerSort {
+  /** Created at ascending order. */
+  CreatedAsc = "CREATED_ASC",
+  /** Created at descending order. */
+  CreatedDesc = "CREATED_DESC",
+  /** Last run at ascending order. Flow triggers that never ran come last. */
+  LastRunAsc = "LAST_RUN_ASC",
+  /** Last run at descending order. Flow triggers that never ran come last. */
+  LastRunDesc = "LAST_RUN_DESC",
+  /** Name by ascending order. */
+  NameAsc = "NAME_ASC",
+  /** Name by descending order. */
+  NameDesc = "NAME_DESC",
+  /** Number of runs in the last 30 days by ascending order. */
+  TotalRunsAsc = "TOTAL_RUNS_ASC",
+  /** Number of runs in the last 30 days by descending order. */
+  TotalRunsDesc = "TOTAL_RUNS_DESC",
+  /** Updated at ascending order. */
+  UpdatedAsc = "UPDATED_ASC",
+  /** Updated at descending order. */
+  UpdatedDesc = "UPDATED_DESC",
+}
+
 /** Autogenerated input type of AiFlowTriggerUpdate */
 export type AiFlowTriggerUpdateInput = {
+  /**
+   * Indicates whether the AI flow trigger is active. Inactive triggers do not run automatically. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  active?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** AI catalog item consumer to use instead of config_path. */
   aiCatalogItemConsumerId?: InputMaybe<
     Scalars["AiCatalogItemConsumerID"]["input"]
@@ -3001,11 +3435,34 @@ export type AiFlowTriggerUpdateInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 18.11.
    */
   filter?: InputMaybe<Scalars["JSON"]["input"]>;
+  /**
+   * Goals for the AI flow trigger, keyed by event type. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  goals?: InputMaybe<Scalars["JSON"]["input"]>;
   /** ID of the flow trigger to update. */
   id: Scalars["AiFlowTriggerID"]["input"];
+  /**
+   * Indicates whether merge requests created by a session that a work item event of the AI flow trigger started are marked as ready when the session finishes. Applies only when the DAP Software Factory is available for the project (the `dap_software_factory` feature flag is enabled for the project or its top-level group, GitLab Duo features are turned on, and the AI Catalog is available), the `ai_flow_trigger_chaining` feature flag is enabled, and only to work items in a project. Requires the `work_item` event type. The work item filter must match all its rules, and have one top-level `action` rule `in` `["status_changed"]` and one top-level `status.name` rule `in` a list of status names. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  readyMergeRequestsOnFinish?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Name of the work item status to set when a session that a work item event of the AI flow trigger started finishes. Applies only when the DAP Software Factory is available for the project (the `dap_software_factory` feature flag is enabled for the project or its top-level group, GitLab Duo features are turned on, and the AI Catalog is available), the `ai_flow_trigger_chaining` feature flag is enabled, and only to work items in a project. Requires the `work_item` event type. The work item filter must match all its rules, and have one top-level `action` rule `in` `["status_changed"]` and one top-level `status.name` rule `in` a list of status names. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  statusOnFinish?: InputMaybe<Scalars["String"]["input"]>;
   /** Service account for the AI flow trigger. */
   userId?: InputMaybe<Scalars["UserID"]["input"]>;
 };
+
+/** Client surface requesting Duo Agent Platform flow metadata. */
+export enum AiFlowsMetadataClientType {
+  /** Duo CLI client. */
+  Cli = "CLI",
+  /** IDE extension client (for example, VS Code or JetBrains). */
+  Ide = "IDE",
+}
 
 export type AiGenerateCommitMessageInput = {
   /** Global ID of the resource to mutate. */
@@ -3041,12 +3498,103 @@ export enum AiGovernanceMetricsTimeframe {
   Last_30Days = "LAST_30_DAYS",
 }
 
-export type AiMeasureCommentTemperatureInput = {
-  /** Content of the message. */
-  content: Scalars["String"]["input"];
-  /** Global ID of the resource to mutate. */
-  resourceId: Scalars["AiModelID"]["input"];
+/** Negated filter arguments for AI governance sessions. */
+export type AiGovernanceSessionNegatedFilterInput = {
+  /** Exclude sessions with the flow type. A flow type without a version, such as `code_review`, also excludes its versions, such as `code_review/v1`. */
+  flowType?: InputMaybe<Scalars["String"]["input"]>;
+  /** Exclude sessions belonging to the project full path. */
+  projectPath?: InputMaybe<Scalars["String"]["input"]>;
+  /** Exclude sessions started by the trigger event type. `NONE` excludes sessions with no recorded trigger event. */
+  triggerEventType?: InputMaybe<AiGovernanceSessionTriggerEventType>;
+  /** Exclude sessions triggered by the user with the given global ID. */
+  triggeredByUserId?: InputMaybe<Scalars["UserID"]["input"]>;
 };
+
+/** Source that recorded an AI governance session. */
+export enum AiGovernanceSessionSource {
+  /** Claude Code session ingested from the Claude Compliance API. */
+  ClaudeCodeComplianceApi = "CLAUDE_CODE_COMPLIANCE_API",
+  /** Claude Code session reported through the GitLab CLI. */
+  ClaudeCodeGlab = "CLAUDE_CODE_GLAB",
+  /** Session run on the GitLab Duo Agent Platform. */
+  GitlabDuo = "GITLAB_DUO",
+  /** Session inferred from tool calls made through the GitLab MCP server. */
+  Mcp = "MCP",
+}
+
+/** Event types that can start an AI governance session. */
+export enum AiGovernanceSessionTriggerEventType {
+  /** Session triggered by the `assign` event. */
+  Assign = "ASSIGN",
+  /** Session triggered by the `assign_reviewer` event. */
+  AssignReviewer = "ASSIGN_REVIEWER",
+  /** Session triggered by the `commit_to_default_branch` event. */
+  CommitToDefaultBranch = "COMMIT_TO_DEFAULT_BRANCH",
+  /** Session triggered by the `issue_hooks` event. */
+  IssueHooks = "ISSUE_HOOKS",
+  /** Session triggered by the `mention` event. */
+  Mention = "MENTION",
+  /** Session triggered by the `merge_request` event. */
+  MergeRequest = "MERGE_REQUEST",
+  /** Session triggered by the `merge_request_code_conflict` event. */
+  MergeRequestCodeConflict = "MERGE_REQUEST_CODE_CONFLICT",
+  /** Session triggered by the `merge_request_hooks` event. */
+  MergeRequestHooks = "MERGE_REQUEST_HOOKS",
+  /** Session triggered by the `merge_request_ready` event. */
+  MergeRequestReady = "MERGE_REQUEST_READY",
+  /** Session with no recorded trigger event. */
+  None = "NONE",
+  /** Session triggered by the `note_hooks` event. */
+  NoteHooks = "NOTE_HOOKS",
+  /** Session triggered by the `pipeline_hooks` event. */
+  PipelineHooks = "PIPELINE_HOOKS",
+  /**
+   * Session triggered by the `scheduled` event. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Scheduled = "SCHEDULED",
+  /**
+   * Session triggered by the `security_policy` event. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  SecurityPolicy = "SECURITY_POLICY",
+  /** Session triggered by the `wiki_page_hooks` event. */
+  WikiPageHooks = "WIKI_PAGE_HOOKS",
+  /** Session triggered by the `work_item` event. */
+  WorkItem = "WORK_ITEM",
+}
+
+/** Whether usage is available for an AI governance session. */
+export enum AiGovernanceSessionUsageStatus {
+  /** Usage is recorded for the session. */
+  Available = "AVAILABLE",
+  /** No usage recorded yet. Billing has not finished a sync late enough to include the session. */
+  Pending = "PENDING",
+  /** No usage is recorded for the session. `unavailableReason` says why. */
+  Unavailable = "UNAVAILABLE",
+}
+
+/** Why usage is unavailable for an AI governance session. */
+export enum AiGovernanceSessionUsageUnavailableReason {
+  /** ClickHouse is not enabled for analytics, so usage cannot be read. */
+  AnalyticsOff = "ANALYTICS_OFF",
+  /** Billing recorded no billed credits for the session, for example because its usage was promotional or beta. */
+  NotBilled = "NOT_BILLED",
+  /** No credits sync has finished in the last 90 days for the top-level group, or for the instance on self-managed. The sync only visits groups billed in that time. */
+  NoRecentSync = "NO_RECENT_SYNC",
+}
+
+/** Risk level of a tool, taken from its action type in the tool registry. */
+export enum AiGovernanceToolRisk {
+  /** Tools that can make destructive changes, such as running commands or Git. */
+  Destroy = "DESTROY",
+  /** Tools that only read data. */
+  Read = "READ",
+  /** Tools not found in the tool registry. */
+  Unclassified = "UNCLASSIFIED",
+  /** Tools that create or change data. */
+  Write = "WRITE",
+}
 
 /** Possible message roles for AI features. */
 export enum AiMessageRole {
@@ -3064,8 +3612,60 @@ export enum AiMessageType {
   Tool = "TOOL",
 }
 
+/** Why a model is blocked by a model boundary. */
+export enum AiModelBoundaryBlockReason {
+  /** Model costs too much. */
+  Cost = "COST",
+  /** Model does not support zero data retention. */
+  NoZdr = "NO_ZDR",
+  /** Another reason. */
+  Other = "OTHER",
+}
+
+/** Base model to block, with the reason. */
+export type AiModelBoundaryBlockedModelInput = {
+  /** Base model to block. Blocks every provider variant of the model. */
+  baseModel: Scalars["String"]["input"];
+  /** Why the model is blocked. */
+  reason: AiModelBoundaryBlockReason;
+};
+
+/** Whether a model boundary allows a model. */
+export enum AiModelBoundaryModelStatus {
+  /** No rule of the boundary blocks the model. */
+  Allowed = "ALLOWED",
+  /** Rule of the boundary blocks the model. */
+  Blocked = "BLOCKED",
+}
+
+/** Autogenerated input type of AiModelBoundaryUpdate */
+export type AiModelBoundaryUpdateInput = {
+  /** Model families to block, as exact, case-sensitive catalog names (maximum is 100). */
+  blockedFamilies?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Base models to block, as exact, case-sensitive catalog names, with the reason for each (maximum is 100). */
+  blockedModels?: InputMaybe<Array<AiModelBoundaryBlockedModelInput>>;
+  /** Providers to block, as exact, case-sensitive catalog names (maximum is 100). */
+  blockedProviders?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ISO 3166-1 alpha-2 codes of the developer countries to exclude (maximum is 100). */
+  excludedDeveloperCountries?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Full path of the group or project. Required unless `instance` is true. */
+  fullPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /** Whether to update the boundary of the instance. Not available on GitLab.com. */
+  instance?: InputMaybe<Scalars["Boolean"]["input"]>;
+};
+
+/** Machine-readable codes for errors returned when updating the selected model. */
+export enum AiModelSelectionErrorCode {
+  /** Selected model requires purchased GitLab Credits. */
+  ModelRequiresCredits = "MODEL_REQUIRES_CREDITS",
+}
+
 /** AI features that can be configured through the Model Selection feature settings. */
 export enum AiModelSelectionFeatures {
+  /** Bl security feature setting */
+  BlSecurity = "BL_SECURITY",
   /** Code completion feature setting */
   CodeCompletions = "CODE_COMPLETIONS",
   /** Code generation feature setting */
@@ -3090,10 +3690,14 @@ export enum AiModelSelectionFeatures {
   DuoChatTroubleshootJob = "DUO_CHAT_TROUBLESHOOT_JOB",
   /** Duo chat write test feature setting */
   DuoChatWriteTests = "DUO_CHAT_WRITE_TESTS",
+  /** Duo developer feature setting */
+  DuoDeveloper = "DUO_DEVELOPER",
   /** Generate commit message feature setting */
   GenerateCommitMessage = "GENERATE_COMMIT_MESSAGE",
   /** Glab ask git command feature setting */
   GlabAskGitCommand = "GLAB_ASK_GIT_COMMAND",
+  /** Recommend reviewers assign feature setting */
+  RecommendReviewersAssign = "RECOMMEND_REVIEWERS_ASSIGN",
   /** Resolve dependency bump feature setting */
   ResolveDependencyBump = "RESOLVE_DEPENDENCY_BUMP",
   /** Resolve vulnerability feature setting */
@@ -3102,6 +3706,10 @@ export enum AiModelSelectionFeatures {
   ReviewMergeRequest = "REVIEW_MERGE_REQUEST",
   /** Review merge request dap feature setting */
   ReviewMergeRequestDap = "REVIEW_MERGE_REQUEST_DAP",
+  /** Review merge request dap standard feature setting */
+  ReviewMergeRequestDapStandard = "REVIEW_MERGE_REQUEST_DAP_STANDARD",
+  /** Risk assessment feature setting */
+  RiskAssessment = "RISK_ASSESSMENT",
   /** Sast vulnerability fp detection feature setting */
   SastVulnerabilityFpDetection = "SAST_VULNERABILITY_FP_DETECTION",
   /** Sast vulnerability resolution feature setting */
@@ -3114,6 +3722,8 @@ export enum AiModelSelectionFeatures {
   SummarizeNewMergeRequest = "SUMMARIZE_NEW_MERGE_REQUEST",
   /** Summarize review feature setting */
   SummarizeReview = "SUMMARIZE_REVIEW",
+  /** Vulnerability context flow feature setting */
+  VulnerabilityContextFlow = "VULNERABILITY_CONTEXT_FLOW",
 }
 
 /** Autogenerated input type of AiModelSelectionNamespaceModelAllowlistUpdate */
@@ -3142,6 +3752,30 @@ export type AiModelSelectionNamespaceUpdateInput = {
   offeredModelRef: Scalars["String"]["input"];
 };
 
+/** Autogenerated input type of AiProjectMemoryDelete */
+export type AiProjectMemoryDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Opaque ID of the entry to delete. */
+  id: Scalars["String"]["input"];
+  /** Full path of the project the entry belongs to. */
+  projectPath: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of AiProjectMemorySave */
+export type AiProjectMemorySaveInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Content of the entry, at most 2048 characters. */
+  content: Scalars["String"]["input"];
+  /** Full path of the project the entry belongs to. */
+  projectPath: Scalars["ID"]["input"];
+  /** Opaque IDs of the entries this entry replaces. They are deleted in the same transaction. Interactive sessions only, at most 50 IDs. */
+  replaces?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Summary of the entry, at most 200 characters. */
+  summary: Scalars["String"]["input"];
+};
+
 export type AiResolveVulnerabilityInput = {
   /** Global ID of the resource to mutate. */
   resourceId: Scalars["AiModelID"]["input"];
@@ -3157,6 +3791,8 @@ export type AiSelfHostedModelConnectionCheckInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Endpoint of the self-hosted model. */
   endpoint?: InputMaybe<Scalars["String"]["input"]>;
+  /** IAM role ARN that the AI Gateway assumes through STS AssumeRole when calling Amazon Bedrock. Only used by the Amazon Bedrock provider. */
+  iamRole?: InputMaybe<Scalars["String"]["input"]>;
   /** Identifier for 3rd party model provider. */
   identifier?: InputMaybe<Scalars["String"]["input"]>;
   /** AI model deployed. */
@@ -3175,6 +3811,8 @@ export type AiSelfHostedModelCreateInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Endpoint of the self-hosted model. */
   endpoint?: InputMaybe<Scalars["String"]["input"]>;
+  /** IAM role ARN that the AI Gateway assumes through STS AssumeRole when calling Amazon Bedrock. Only used by the Amazon Bedrock provider. */
+  iamRole?: InputMaybe<Scalars["String"]["input"]>;
   /** Identifier for 3rd party model provider. */
   identifier?: InputMaybe<Scalars["String"]["input"]>;
   /** AI model deployed. */
@@ -3221,6 +3859,8 @@ export type AiSelfHostedModelUpdateInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Endpoint of the self-hosted model. */
   endpoint?: InputMaybe<Scalars["String"]["input"]>;
+  /** IAM role ARN that the AI Gateway assumes through STS AssumeRole when calling Amazon Bedrock. Only used by the Amazon Bedrock provider. */
+  iamRole?: InputMaybe<Scalars["String"]["input"]>;
   /** Global ID of the self-hosted model to update. */
   id: Scalars["AiSelfHostedModelID"]["input"];
   /** Identifier for 3rd party model provider. */
@@ -3250,6 +3890,21 @@ export type AiSummarizeReviewInput = {
   resourceId: Scalars["AiModelID"]["input"];
 };
 
+/** Access type of an AI tool rule */
+export enum AiToolAccessType {
+  /** Background-flow surface access. */
+  BackgroundAccess = "BACKGROUND_ACCESS",
+  /**
+   * External surfaces for GitLab Duo access, such as GitLab Duo in Slack. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  ExternalSurfaceAccess = "EXTERNAL_SURFACE_ACCESS",
+  /** Local or IDE surface access. */
+  LocalAccess = "LOCAL_ACCESS",
+  /** Web surface access. */
+  WebAccess = "WEB_ACCESS",
+}
+
 /** Action type categorisation for an AI tool */
 export enum AiToolActionType {
   /** Tool performs destructive operations. */
@@ -3274,7 +3929,7 @@ export enum AiToolPermission {
 export enum AiToolSource {
   /** Tool provided by GitLab. */
   Gitlab = "GITLAB",
-  /** Tool provided via MCP. */
+  /** Tool provided via MCP, by the GitLab MCP server or a GitLab client's local MCP server. */
   Mcp = "MCP",
 }
 
@@ -3286,6 +3941,8 @@ export enum AiUsageEventType {
   AgentPlatformSessionDropped = "AGENT_PLATFORM_SESSION_DROPPED",
   /** Agent platform session was finished. */
   AgentPlatformSessionFinished = "AGENT_PLATFORM_SESSION_FINISHED",
+  /** Agent platform session paused to wait for user input. */
+  AgentPlatformSessionInputRequired = "AGENT_PLATFORM_SESSION_INPUT_REQUIRED",
   /** Agent platform session was resumed. */
   AgentPlatformSessionResumed = "AGENT_PLATFORM_SESSION_RESUMED",
   /** Agent platform session was started. */
@@ -3294,6 +3951,10 @@ export enum AiUsageEventType {
   AgentPlatformSessionStopped = "AGENT_PLATFORM_SESSION_STOPPED",
   /** Feedback was submitted on a Duo agent response in a messaging surface. */
   AiDuoMessagingFeedbackSubmitted = "AI_DUO_MESSAGING_FEEDBACK_SUBMITTED",
+  /** Duo Code Review approved a merge request. */
+  ApproveMergeRequestDuoCodeReview = "APPROVE_MERGE_REQUEST_DUO_CODE_REVIEW",
+  /** Duo suggested reviewers were added as reviewers to a merge request. */
+  AssignDuoSuggestedReviewer = "ASSIGN_DUO_SUGGESTED_REVIEWER",
   /** User clicked learn more on Duo Agent Platform subscription expired state. */
   ClickDuoAgenticSubscriptionExpiredLearnMore = "CLICK_DUO_AGENTIC_SUBSCRIPTION_EXPIRED_LEARN_MORE",
   /** User clicked upgrade on Duo Agent Platform subscription expired state. */
@@ -3308,12 +3969,18 @@ export enum AiUsageEventType {
   CodeSuggestionRejectedInIde = "CODE_SUGGESTION_REJECTED_IN_IDE",
   /** Code Suggestion was shown in IDE. */
   CodeSuggestionShownInIde = "CODE_SUGGESTION_SHOWN_IN_IDE",
+  /** Duo Chat response was completed, with an answer or an error. */
+  CompleteDuoChatResponse = "COMPLETE_DUO_CHAT_RESPONSE",
+  /** Duo suggested reviewers for a merge request. */
+  CreateDuoSuggestedReviewers = "CREATE_DUO_SUGGESTED_REVIEWERS",
   /** Duo Workflow workload was completed. */
   DuoWorkflowWorkloadCompleted = "DUO_WORKFLOW_WORKLOAD_COMPLETED",
   /** Duo Code Review encountered an error. */
   EncounterDuoCodeReviewErrorDuringReview = "ENCOUNTER_DUO_CODE_REVIEW_ERROR_DURING_REVIEW",
   /** Files were excluded from Duo Code Review. */
   ExcludedFilesFromDuoCodeReview = "EXCLUDED_FILES_FROM_DUO_CODE_REVIEW",
+  /** Code explanation was requested with the GitLab Duo Chat /explain command. */
+  ExplainCode = "EXPLAIN_CODE",
   /** An AI explanation of a vulnerability was requested with GitLab Duo. */
   ExplainVulnerability = "EXPLAIN_VULNERABILITY",
   /** Duo Code Review found nothing to review on MR. */
@@ -3322,6 +3989,8 @@ export enum AiUsageEventType {
   FindNoIssuesDuoCodeReviewAfterReview = "FIND_NO_ISSUES_DUO_CODE_REVIEW_AFTER_REVIEW",
   /** MCP tool call was finished. */
   FinishMcpToolCall = "FINISH_MCP_TOOL_CALL",
+  /** Code fix was requested with the GitLab Duo Chat /fix command. */
+  FixCode = "FIX_CODE",
   /** Fix pipeline suggestion was applied. */
   FixPipelineSuggestionApplied = "FIX_PIPELINE_SUGGESTION_APPLIED",
   /** Fix pipeline suggestion was posted. */
@@ -3336,6 +4005,12 @@ export enum AiUsageEventType {
   ReactThumbsDownOnDuoCodeReviewComment = "REACT_THUMBS_DOWN_ON_DUO_CODE_REVIEW_COMMENT",
   /** User gave thumbs-up reaction to Duo Code Review comment. */
   ReactThumbsUpOnDuoCodeReviewComment = "REACT_THUMBS_UP_ON_DUO_CODE_REVIEW_COMMENT",
+  /** Code refactor was requested with the GitLab Duo Chat /refactor command. */
+  RefactorCode = "REFACTOR_CODE",
+  /** Agent platform session checkpoint reported its token usage per model. */
+  ReportAgentPlatformTokenUsage = "REPORT_AGENT_PLATFORM_TOKEN_USAGE",
+  /** Duo Chat agent turn reported its token usage per model. */
+  ReportDuoChatTokenUsage = "REPORT_DUO_CHAT_TOKEN_USAGE",
   /** Duo Chat response was requested. */
   RequestDuoChatResponse = "REQUEST_DUO_CHAT_RESPONSE",
   /** An AI vulnerability resolution was requested with GitLab Duo. */
@@ -3344,7 +4019,7 @@ export enum AiUsageEventType {
   RequestReviewDuoCodeReviewOnMrByAuthor = "REQUEST_REVIEW_DUO_CODE_REVIEW_ON_MR_BY_AUTHOR",
   /** Non-author requested Duo Code Review on MR. */
   RequestReviewDuoCodeReviewOnMrByNonAuthor = "REQUEST_REVIEW_DUO_CODE_REVIEW_ON_MR_BY_NON_AUTHOR",
-  /** Feature discovery search was resolved. */
+  /** Feature discovery search was resolved. Old data only. */
   ResolveFeatureDiscoverySearch = "RESOLVE_FEATURE_DISCOVERY_SEARCH",
   /** AI Catalog item version was restored as new latest version. */
   RestoreAiCatalogItem = "RESTORE_AI_CATALOG_ITEM",
@@ -3354,11 +4029,36 @@ export enum AiUsageEventType {
   SummarizeNewMergeRequest = "SUMMARIZE_NEW_MERGE_REQUEST",
   /** A merge request review summary was requested with GitLab Duo. */
   SummarizeReview = "SUMMARIZE_REVIEW",
+  /** Duo Chat tool call failed. */
+  ToolFailedDuoChat = "TOOL_FAILED_DUO_CHAT",
+  /** Duo Chat tool call succeeded. */
+  ToolSucceededDuoChat = "TOOL_SUCCEEDED_DUO_CHAT",
+  /** Duo agent was triggered from a Slack mention. */
+  TriggerSlackDuo = "TRIGGER_SLACK_DUO",
   /** Troubleshoot job feature was used. */
   TroubleshootJob = "TROUBLESHOOT_JOB",
   /** Duo Agent Platform subscription expired empty state was viewed. */
   ViewDuoAgenticSubscriptionExpiredEmptyState = "VIEW_DUO_AGENTIC_SUBSCRIPTION_EXPIRED_EMPTY_STATE",
+  /** Test generation was requested with the GitLab Duo Chat /tests command. */
+  WriteTests = "WRITE_TESTS",
 }
+
+/** Autogenerated input type of AiUserMemoryUpdate */
+export type AiUserMemoryUpdateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** New memory content. Pass null to clear the memory. */
+  content?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the root namespace (top-level group) to scope the memory. On self-managed, the namespace's organization is used as the actual container. Exactly one of `namespaceId` or `organizationId` is required. */
+  namespaceId?: InputMaybe<Scalars["NamespaceID"]["input"]>;
+  /** Global ID of the organization to scope the memory. Self-managed only. Exactly one of `namespaceId` or `organizationId` is required. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+  /**
+   * Version of the memory the update is based on, from `AiUserMemory.version`. Pass null if no memory was loaded. The update is refused if the memory changed since. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  version?: InputMaybe<Scalars["String"]["input"]>;
+};
 
 /** Values for sorting AI user metrics. */
 export enum AiUserMetricsSort {
@@ -3374,6 +4074,10 @@ export enum AiUserMetricsSort {
   AgentPlatformSessionFinishedAsc = "AGENT_PLATFORM_SESSION_FINISHED_ASC",
   /** Agent Platform Session Finished event count in descending order. */
   AgentPlatformSessionFinishedDesc = "AGENT_PLATFORM_SESSION_FINISHED_DESC",
+  /** Agent Platform Session Input Required event count in ascending order. */
+  AgentPlatformSessionInputRequiredAsc = "AGENT_PLATFORM_SESSION_INPUT_REQUIRED_ASC",
+  /** Agent Platform Session Input Required event count in descending order. */
+  AgentPlatformSessionInputRequiredDesc = "AGENT_PLATFORM_SESSION_INPUT_REQUIRED_DESC",
   /** Agent Platform Session Resumed event count in ascending order. */
   AgentPlatformSessionResumedAsc = "AGENT_PLATFORM_SESSION_RESUMED_ASC",
   /** Agent Platform Session Resumed event count in descending order. */
@@ -3398,6 +4102,14 @@ export enum AiUserMetricsSort {
   AiDuoMessagingFeedbackSubmittedAsc = "AI_DUO_MESSAGING_FEEDBACK_SUBMITTED_ASC",
   /** Ai Duo Messaging Feedback Submitted event count in descending order. */
   AiDuoMessagingFeedbackSubmittedDesc = "AI_DUO_MESSAGING_FEEDBACK_SUBMITTED_DESC",
+  /** Approve Merge Request Duo Code Review event count in ascending order. */
+  ApproveMergeRequestDuoCodeReviewAsc = "APPROVE_MERGE_REQUEST_DUO_CODE_REVIEW_ASC",
+  /** Approve Merge Request Duo Code Review event count in descending order. */
+  ApproveMergeRequestDuoCodeReviewDesc = "APPROVE_MERGE_REQUEST_DUO_CODE_REVIEW_DESC",
+  /** Assign Duo Suggested Reviewer event count in ascending order. */
+  AssignDuoSuggestedReviewerAsc = "ASSIGN_DUO_SUGGESTED_REVIEWER_ASC",
+  /** Assign Duo Suggested Reviewer event count in descending order. */
+  AssignDuoSuggestedReviewerDesc = "ASSIGN_DUO_SUGGESTED_REVIEWER_DESC",
   /** Chat total event count in ascending order. */
   ChatTotalCountAsc = "CHAT_TOTAL_COUNT_ASC",
   /** Chat total event count in descending order. */
@@ -3438,6 +4150,14 @@ export enum AiUserMetricsSort {
   CodeSuggestionShownInIdeAsc = "CODE_SUGGESTION_SHOWN_IN_IDE_ASC",
   /** Code Suggestion Shown In Ide event count in descending order. */
   CodeSuggestionShownInIdeDesc = "CODE_SUGGESTION_SHOWN_IN_IDE_DESC",
+  /** Complete Duo Chat Response event count in ascending order. */
+  CompleteDuoChatResponseAsc = "COMPLETE_DUO_CHAT_RESPONSE_ASC",
+  /** Complete Duo Chat Response event count in descending order. */
+  CompleteDuoChatResponseDesc = "COMPLETE_DUO_CHAT_RESPONSE_DESC",
+  /** Create Duo Suggested Reviewers event count in ascending order. */
+  CreateDuoSuggestedReviewersAsc = "CREATE_DUO_SUGGESTED_REVIEWERS_ASC",
+  /** Create Duo Suggested Reviewers event count in descending order. */
+  CreateDuoSuggestedReviewersDesc = "CREATE_DUO_SUGGESTED_REVIEWERS_DESC",
   /** Duo Messaging total event count in ascending order. */
   DuoMessagingTotalCountAsc = "DUO_MESSAGING_TOTAL_COUNT_ASC",
   /** Duo Messaging total event count in descending order. */
@@ -3458,6 +4178,14 @@ export enum AiUserMetricsSort {
   ExcludedFilesFromDuoCodeReviewAsc = "EXCLUDED_FILES_FROM_DUO_CODE_REVIEW_ASC",
   /** Excluded Files From Duo Code Review event count in descending order. */
   ExcludedFilesFromDuoCodeReviewDesc = "EXCLUDED_FILES_FROM_DUO_CODE_REVIEW_DESC",
+  /** Explain Code event count in ascending order. */
+  ExplainCodeAsc = "EXPLAIN_CODE_ASC",
+  /** Explain Code event count in descending order. */
+  ExplainCodeDesc = "EXPLAIN_CODE_DESC",
+  /** Explain Code total event count in ascending order. */
+  ExplainCodeTotalCountAsc = "EXPLAIN_CODE_TOTAL_COUNT_ASC",
+  /** Explain Code total event count in descending order. */
+  ExplainCodeTotalCountDesc = "EXPLAIN_CODE_TOTAL_COUNT_DESC",
   /** Explain Vulnerability event count in ascending order. */
   ExplainVulnerabilityAsc = "EXPLAIN_VULNERABILITY_ASC",
   /** Explain Vulnerability event count in descending order. */
@@ -3482,6 +4210,14 @@ export enum AiUserMetricsSort {
   FinishMcpToolCallAsc = "FINISH_MCP_TOOL_CALL_ASC",
   /** Finish Mcp Tool Call event count in descending order. */
   FinishMcpToolCallDesc = "FINISH_MCP_TOOL_CALL_DESC",
+  /** Fix Code event count in ascending order. */
+  FixCodeAsc = "FIX_CODE_ASC",
+  /** Fix Code event count in descending order. */
+  FixCodeDesc = "FIX_CODE_DESC",
+  /** Fix Code total event count in ascending order. */
+  FixCodeTotalCountAsc = "FIX_CODE_TOTAL_COUNT_ASC",
+  /** Fix Code total event count in descending order. */
+  FixCodeTotalCountDesc = "FIX_CODE_TOTAL_COUNT_DESC",
   /** Fix Pipeline Suggestion Applied event count in ascending order. */
   FixPipelineSuggestionAppliedAsc = "FIX_PIPELINE_SUGGESTION_APPLIED_ASC",
   /** Fix Pipeline Suggestion Applied event count in descending order. */
@@ -3522,6 +4258,18 @@ export enum AiUserMetricsSort {
   ReactThumbsUpOnDuoCodeReviewCommentAsc = "REACT_THUMBS_UP_ON_DUO_CODE_REVIEW_COMMENT_ASC",
   /** React Thumbs Up On Duo Code Review Comment event count in descending order. */
   ReactThumbsUpOnDuoCodeReviewCommentDesc = "REACT_THUMBS_UP_ON_DUO_CODE_REVIEW_COMMENT_DESC",
+  /** Refactor Code event count in ascending order. */
+  RefactorCodeAsc = "REFACTOR_CODE_ASC",
+  /** Refactor Code event count in descending order. */
+  RefactorCodeDesc = "REFACTOR_CODE_DESC",
+  /** Refactor Code total event count in ascending order. */
+  RefactorCodeTotalCountAsc = "REFACTOR_CODE_TOTAL_COUNT_ASC",
+  /** Refactor Code total event count in descending order. */
+  RefactorCodeTotalCountDesc = "REFACTOR_CODE_TOTAL_COUNT_DESC",
+  /** Report Duo Chat Token Usage event count in ascending order. */
+  ReportDuoChatTokenUsageAsc = "REPORT_DUO_CHAT_TOKEN_USAGE_ASC",
+  /** Report Duo Chat Token Usage event count in descending order. */
+  ReportDuoChatTokenUsageDesc = "REPORT_DUO_CHAT_TOKEN_USAGE_DESC",
   /** Request Duo Chat Response event count in ascending order. */
   RequestDuoChatResponseAsc = "REQUEST_DUO_CHAT_RESPONSE_ASC",
   /** Request Duo Chat Response event count in descending order. */
@@ -3570,10 +4318,22 @@ export enum AiUserMetricsSort {
   SummarizeReviewTotalCountAsc = "SUMMARIZE_REVIEW_TOTAL_COUNT_ASC",
   /** Summarize Review total event count in descending order. */
   SummarizeReviewTotalCountDesc = "SUMMARIZE_REVIEW_TOTAL_COUNT_DESC",
+  /** Tool Failed Duo Chat event count in ascending order. */
+  ToolFailedDuoChatAsc = "TOOL_FAILED_DUO_CHAT_ASC",
+  /** Tool Failed Duo Chat event count in descending order. */
+  ToolFailedDuoChatDesc = "TOOL_FAILED_DUO_CHAT_DESC",
+  /** Tool Succeeded Duo Chat event count in ascending order. */
+  ToolSucceededDuoChatAsc = "TOOL_SUCCEEDED_DUO_CHAT_ASC",
+  /** Tool Succeeded Duo Chat event count in descending order. */
+  ToolSucceededDuoChatDesc = "TOOL_SUCCEEDED_DUO_CHAT_DESC",
   /** Total count of all AI events in ascending order. */
   TotalEventsCountAsc = "TOTAL_EVENTS_COUNT_ASC",
   /** Total count of all AI events in descending order. */
   TotalEventsCountDesc = "TOTAL_EVENTS_COUNT_DESC",
+  /** Trigger Slack Duo event count in ascending order. */
+  TriggerSlackDuoAsc = "TRIGGER_SLACK_DUO_ASC",
+  /** Trigger Slack Duo event count in descending order. */
+  TriggerSlackDuoDesc = "TRIGGER_SLACK_DUO_DESC",
   /** Troubleshoot Job event count in ascending order. */
   TroubleshootJobAsc = "TROUBLESHOOT_JOB_ASC",
   /** Troubleshoot Job event count in descending order. */
@@ -3586,6 +4346,14 @@ export enum AiUserMetricsSort {
   ViewDuoAgenticSubscriptionExpiredEmptyStateAsc = "VIEW_DUO_AGENTIC_SUBSCRIPTION_EXPIRED_EMPTY_STATE_ASC",
   /** View Duo Agentic Subscription Expired Empty State event count in descending order. */
   ViewDuoAgenticSubscriptionExpiredEmptyStateDesc = "VIEW_DUO_AGENTIC_SUBSCRIPTION_EXPIRED_EMPTY_STATE_DESC",
+  /** Write Tests event count in ascending order. */
+  WriteTestsAsc = "WRITE_TESTS_ASC",
+  /** Write Tests event count in descending order. */
+  WriteTestsDesc = "WRITE_TESTS_DESC",
+  /** Write Tests total event count in ascending order. */
+  WriteTestsTotalCountAsc = "WRITE_TESTS_TOTAL_COUNT_ASC",
+  /** Write Tests total event count in descending order. */
+  WriteTestsTotalCountDesc = "WRITE_TESTS_TOTAL_COUNT_DESC",
 }
 
 /** Values for sorting alerts */
@@ -3810,6 +4578,8 @@ export enum AnalyzerStatusEnum {
   Failed = "FAILED",
   /** Analyzer is not configured. */
   NotConfigured = "NOT_CONFIGURED",
+  /** Analyzer was scheduled to run, but the run was refused. */
+  NotRun = "NOT_RUN",
   /** Analyzer is configured, but has not run in any recent pipelines. */
   Stale = "STALE",
   /** Last analyzer execution finished successfully. */
@@ -3820,6 +4590,8 @@ export enum AnalyzerStatusEnum {
 export enum AnalyzerTypeEnum {
   /** Api fuzzing analyzer. */
   ApiFuzzing = "API_FUZZING",
+  /** Business logic analyzer. */
+  BusinessLogic = "BUSINESS_LOGIC",
   /** Cluster image scanning analyzer. */
   ClusterImageScanning = "CLUSTER_IMAGE_SCANNING",
   /** Any kind of container scanning. */
@@ -3846,12 +4618,16 @@ export enum AnalyzerTypeEnum {
   SecretDetectionPipelineBased = "SECRET_DETECTION_PIPELINE_BASED",
   /** Secret push protection. Managed via project security settings. */
   SecretDetectionSecretPushProtection = "SECRET_DETECTION_SECRET_PUSH_PROTECTION",
+  /** Skill Analyzer. */
+  SkillAnalyzer = "SKILL_ANALYZER",
 }
 
 /** Analyzer types that can appear in project and group analyzer statuses. */
 export enum AnalyzerTypeForStatus {
   /** Api fuzzing analyzer. */
   ApiFuzzing = "API_FUZZING",
+  /** Business logic analyzer. */
+  BusinessLogic = "BUSINESS_LOGIC",
   /** Cluster image scanning analyzer. */
   ClusterImageScanning = "CLUSTER_IMAGE_SCANNING",
   /** Any kind of container scanning. */
@@ -3880,7 +4656,65 @@ export enum AnalyzerTypeForStatus {
   SecretDetectionPipelineBased = "SECRET_DETECTION_PIPELINE_BASED",
   /** Secret push protection. Managed via project security settings. */
   SecretDetectionSecretPushProtection = "SECRET_DETECTION_SECRET_PUSH_PROTECTION",
+  /** Skill Analyzer. */
+  SkillAnalyzer = "SKILL_ANALYZER",
 }
+
+/** Autogenerated input type of AnthropicComplianceIntegrationCreate */
+export type AnthropicComplianceIntegrationCreateInput = {
+  /** Anthropic Compliance Access Key with the `read:compliance_user_data` scope. Write-only: GitLab never returns it. */
+  apiKey: Scalars["String"]["input"];
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of AnthropicComplianceIntegrationDelete */
+export type AnthropicComplianceIntegrationDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** Reason GitLab disabled an Anthropic Compliance integration. */
+export enum AnthropicComplianceIntegrationDisabledReason {
+  /** Anthropic rejected the Compliance Access Key. */
+  InvalidKey = "INVALID_KEY",
+  /** Local sessions are turned off for the Claude organization. */
+  LocalSessionsUnavailable = "LOCAL_SESSIONS_UNAVAILABLE",
+  /** Ingestion failed too many times in a row. */
+  RepeatedFailures = "REPEATED_FAILURES",
+}
+
+/** Reason an Anthropic Compliance integration mutation failed. */
+export enum AnthropicComplianceIntegrationErrorReason {
+  /** Compliance Access Key is blank. */
+  BlankKey = "BLANK_KEY",
+  /** Integration failed validation, for example because one already exists. */
+  InvalidIntegration = "INVALID_INTEGRATION",
+  /** Anthropic rejected the Compliance Access Key. */
+  InvalidKey = "INVALID_KEY",
+  /** Group has no Anthropic Compliance integration. */
+  NotFound = "NOT_FOUND",
+  /** GitLab or Anthropic rate limited the request. Try again later. */
+  RateLimited = "RATE_LIMITED",
+  /** GitLab could not reach Anthropic to verify the Compliance Access Key. */
+  VerificationFailed = "VERIFICATION_FAILED",
+}
+
+/** Autogenerated input type of AnthropicComplianceIntegrationUpdate */
+export type AnthropicComplianceIntegrationUpdateInput = {
+  /** New Anthropic Compliance Access Key with the `read:compliance_user_data` scope. Write-only: GitLab never returns it. Does not turn on an integration an owner turned off. Cannot be used with `enabled`. */
+  apiKey?: InputMaybe<Scalars["String"]["input"]>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Turns ingestion on or off. Cannot be used with `apiKey`. */
+  enabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Full path of the top-level group. */
+  groupPath: Scalars["ID"]["input"];
+};
 
 /** All possible ways to specify the API surface for an API fuzzing scan. */
 export enum ApiFuzzingScanMode {
@@ -3899,6 +4733,16 @@ export enum ApprovalReportType {
   LicenseScanning = "LICENSE_SCANNING",
   /** Represents report_type for vulnerability check related approval rules. */
   ScanFinding = "SCAN_FINDING",
+}
+
+/** Kind of reason why an approval rule blocks a merge request. */
+export enum ApprovalRuleBlockageReasonKind {
+  /** Coverage is below the minimum coverage threshold of the rule. */
+  BelowThreshold = "BELOW_THRESHOLD",
+  /** Coverage decreased compared to the base pipeline. */
+  Decreased = "DECREASED",
+  /** Base pipeline has no coverage to compare against. */
+  MissingBaseCoverage = "MISSING_BASE_COVERAGE",
 }
 
 /** The kind of an approval rule. */
@@ -3927,52 +4771,295 @@ export type ApproveDeploymentInput = {
   status: DeploymentsApprovalStatus;
 };
 
-/** Autogenerated input type of ArtifactDestroy */
-export type ArtifactDestroyInput = {
+/** Autogenerated input type of ArtifactCentralActivate */
+export type ArtifactCentralActivateInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** ID of the artifact to delete. */
-  id: Scalars["CiJobArtifactID"]["input"];
+  /** Slug to claim, Artifact Central's immutable identifier for the namespace. */
+  slug: Scalars["String"]["input"];
 };
 
-/** Autogenerated input type of ArtifactRegistryRepositoryCreate */
-export type ArtifactRegistryRepositoryCreateInput = {
+/** Autogenerated input type of ArtifactCentralArtifactDelete */
+export type ArtifactCentralArtifactDeleteInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the artifact in Artifact Central, as returned by the `id` field on a package or image. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+  /** Name of the repository holding the artifact, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Filter on the packages or images list of an Artifact Central repository. */
+export enum ArtifactCentralArtifactFilter {
+  /** Last download cutoff, sent as `lastDownloadedBefore`. */
+  LastDownloaded = "LAST_DOWNLOADED",
+  /** Name search, sent as `search`. */
+  Name = "NAME",
+  /** Publish date range, sent as `createdAfter` and `createdBefore`. */
+  Published = "PUBLISHED",
+  /** Size range, sent as `sizeMin` and `sizeMax`. Packages only. */
+  Size = "SIZE",
+}
+
+/** Autogenerated input type of ArtifactCentralContainerTagDelete */
+export type ArtifactCentralContainerTagDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the image holding the tag in Artifact Central, as returned by the `id` field on an image. Not a GitLab global ID. */
+  imageId: Scalars["ID"]["input"];
+  /** Name of the repository holding the tag, unique within the organization. */
+  name: Scalars["String"]["input"];
+  /** Name of the tag to delete. Limited to 1024 characters. */
+  tagName: Scalars["String"]["input"];
+};
+
+/** Writable signing keys of a Debian Artifact Registry repository. */
+export type ArtifactCentralDebianSettingsInput = {
+  /**
+   * ID of the second key that signs the repository during a key rotation, in Artifact Registry. Not a GitLab global ID. Rejected on a create. On an update, null clears it. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  secondarySigningKeyId?: InputMaybe<Scalars["ID"]["input"]>;
+  /**
+   * ID of the signing key that signs the repository, in Artifact Registry. Not a GitLab global ID. Omit `debianSettings` on a create to select the namespace default key. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  signingKeyId?: InputMaybe<Scalars["ID"]["input"]>;
+};
+
+/** Algorithm of an Artifact Registry Debian signing key. */
+export enum ArtifactCentralDebianSigningKeyAlgorithm {
+  /**
+   * RSA with a 3072-bit key. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Rsa3072 = "RSA3072",
+  /**
+   * RSA with a 4096-bit key. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Rsa4096 = "RSA4096",
+}
+
+/** Autogenerated input type of ArtifactCentralDebianSigningKeyCreate */
+export type ArtifactCentralDebianSigningKeyCreateInput = {
+  /** Algorithm of the key. Defaults to `RSA3072` in Artifact Registry. */
+  algorithm?: InputMaybe<ArtifactCentralDebianSigningKeyAlgorithm>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the key, 1 to 64 characters from `a-z`, `0-9`, `-` and `_`, unique among the Debian keys of the namespace. Cannot be changed after creation. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralDebianSigningKeyDelete */
+export type ArtifactCentralDebianSigningKeyDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the signing key in Artifact Registry. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralDebianSigningKeySetDefault */
+export type ArtifactCentralDebianSigningKeySetDefaultInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the signing key in Artifact Registry. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralDisable */
+export type ArtifactCentralDisableInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of ArtifactCentralEnable */
+export type ArtifactCentralEnableInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Stored health verdict for a remote Artifact Central repository upstream. */
+export enum ArtifactCentralHealthStatus {
+  /** Most recent probe reached the upstream. */
+  Healthy = "HEALTHY",
+  /** Consecutive probe failures reached the threshold Artifact Central sets. */
+  Unhealthy = "UNHEALTHY",
+  /** No health probe has recorded a result yet, or Artifact Central reported a status this schema does not recognize. */
+  Unknown = "UNKNOWN",
+}
+
+/** Autogenerated input type of ArtifactCentralManifestDelete */
+export type ArtifactCentralManifestDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Content-addressable digest of the manifest, as returned by the `digest` field on a manifest. Limited to 512 characters. Deletion is refused if another manifest indexes this one as a child, and the error lists at most 10 blocking digests plus the total count. */
+  digest: Scalars["String"]["input"];
+  /** ID of the image holding the manifest in Artifact Central, as returned by the `id` field on an image. Not a GitLab global ID. */
+  imageId: Scalars["ID"]["input"];
+  /** Name of the repository holding the manifest, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Values for sorting Artifact Central container manifests. */
+export enum ArtifactCentralManifestSort {
+  /** Publication date by ascending order. */
+  CreatedAtAsc = "CREATED_AT_ASC",
+  /** Publication date by descending order. */
+  CreatedAtDesc = "CREATED_AT_DESC",
+}
+
+/** Autogenerated input type of ArtifactCentralManifestsBulkDelete */
+export type ArtifactCentralManifestsBulkDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Content-addressable digests of the manifests to delete, as returned by the `digest` field on a manifest: `sha256:` followed by 64 lowercase hexadecimal characters. Takes 1 to 1000 entries, and a repeated digest counts toward the limit. A digest that names no manifest is ignored. Pass the list as a variable: the query text is limited to 10,000 characters. */
+  ids: Array<Scalars["String"]["input"]>;
+  /** ID of the image holding the manifests in Artifact Central, as returned by the `id` field on an image. Not a GitLab global ID. */
+  imageId: Scalars["ID"]["input"];
+  /** Name of the repository holding the image, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralNpmDistTagDelete */
+export type ArtifactCentralNpmDistTagDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the dist-tag in Artifact Central. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+  /** Name of the repository holding the dist-tag, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Upstream credentials for a remote Artifact Central repository. Write-only: no field returns them. */
+export type ArtifactCentralRemoteCredentialsInput = {
+  /**
+   * Bearer token for the upstream. npm only. Send it instead of a username and password. Sending both returns an error. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  authToken?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Password for the upstream. Maven, npm, and the container formats use it. Pair it with a username. For npm, send it instead of an auth token. Sending both returns an error. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  password?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Username for the upstream. Maven, npm, and the container formats use it. Pair it with a password. For npm, send it instead of an auth token. Sending both returns an error. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  username?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Writable upstream configuration of a remote Artifact Central repository. */
+export type ArtifactCentralRemoteSettingsInput = {
+  /**
+   * Revalidation window for cached artifacts, in hours. Between 0 and 32767, where 0 means cached artifacts never revalidate. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  cacheValidityHours?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Upstream credentials. Omit to leave the stored ones unchanged, supply an object to replace them, or, on an update, supply null to clear them. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  credentials?: InputMaybe<ArtifactCentralRemoteCredentialsInput>;
+  /**
+   * Revalidation window for cached metadata, in hours. Between 1 and 32767, so metadata always revalidates on a schedule. Maven and npm only; other formats reject it. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  metadataCacheValidityHours?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Whether snapshot metadata revalidates on every read instead of on the metadata window. Maven only; other formats reject it. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  snapshotMetadataAlwaysRevalidate?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Base URL of the upstream registry, at most 1024 characters. Changing it resets the health fields, evicts the cached artifacts, and clears the stored credentials unless the same request supplies new ones. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  url?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of ArtifactCentralRepositoryArtifactsDelete */
+export type ArtifactCentralRepositoryArtifactsDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the repository whose artifacts are deleted, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralRepositoryCreate */
+export type ArtifactCentralRepositoryCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Signing keys of a hosted Debian repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  debianSettings?: InputMaybe<ArtifactCentralDebianSettingsInput>;
   /** Human-readable description of the repository. */
   description?: InputMaybe<Scalars["String"]["input"]>;
   /** Package format the repository holds. Cannot be changed after creation. */
-  format: ArtifactRegistryRepositoryFormat;
-  /** How the repository sources its artifacts. Defaults to hosted in Artifact Registry. */
-  kind?: InputMaybe<ArtifactRegistryRepositoryKind>;
+  format: ArtifactCentralRepositoryFormat;
+  /** How the repository sources its artifacts. Defaults to hosted in Artifact Central. */
+  kind?: InputMaybe<ArtifactCentralRepositoryKind>;
   /** Name of the repository, unique within the organization. */
   name: Scalars["String"]["input"];
+  /**
+   * Signing keys of an RPM repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  rpmSettings?: InputMaybe<ArtifactCentralRpmSettingsInput>;
+  /**
+   * Upstream configuration. Required on a remote repository create, rejected on any other kind. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  settings?: InputMaybe<ArtifactCentralRemoteSettingsInput>;
+  /**
+   * Upstream repositories of a virtual repository, as Artifact Central repository IDs in resolution order. On update, replaces the whole upstream list, and an empty list removes every upstream. Rejected on any other kind. Maximum is 1000 IDs per request. Artifact Central sets a lower limit on how many upstreams a repository can have. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  upstreamRepositoryIds?: InputMaybe<Array<Scalars["ID"]["input"]>>;
   /** Who can read the repository. */
-  visibility?: InputMaybe<ArtifactRegistryRepositoryVisibility>;
+  visibility?: InputMaybe<ArtifactCentralRepositoryVisibility>;
 };
 
-/** Autogenerated input type of ArtifactRegistryRepositoryDelete */
-export type ArtifactRegistryRepositoryDeleteInput = {
+/** Autogenerated input type of ArtifactCentralRepositoryDelete */
+export type ArtifactCentralRepositoryDeleteInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Name of the repository to delete, unique within the organization. */
   name: Scalars["String"]["input"];
 };
 
-/** Package format an Artifact Registry repository holds. */
-export enum ArtifactRegistryRepositoryFormat {
+/** Package format an Artifact Central repository holds. */
+export enum ArtifactCentralRepositoryFormat {
+  /**
+   * Debian packages. Requires the `artifact_registry_go_debian_rpm` feature flag to create a repository, test an upstream connection, remove an upstream association, read its packages and versions, or delete its artifacts and versions. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Debian = "DEBIAN",
   /** Docker images. */
   Docker = "DOCKER",
+  /**
+   * Go modules. Requires the `artifact_registry_go_debian_rpm` feature flag to create a repository, test an upstream connection, remove an upstream association, read its packages and versions, or delete its artifacts and versions. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Go = "GO",
   /** Maven packages. */
   Maven = "MAVEN",
   /** npm packages. */
   Npm = "NPM",
   /** OCI artifacts. */
   Oci = "OCI",
+  /**
+   * RPM packages. Requires the `artifact_registry_go_debian_rpm` feature flag to create a repository, test an upstream connection, remove an upstream association, read its packages and versions, or delete its artifacts and versions. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Rpm = "RPM",
 }
 
-/** How an Artifact Registry repository sources its artifacts. */
-export enum ArtifactRegistryRepositoryKind {
+/** How an Artifact Central repository sources its artifacts. */
+export enum ArtifactCentralRepositoryKind {
   /** Stores artifacts published to GitLab. */
   Hosted = "HOSTED",
   /** Proxies and caches an upstream registry. */
@@ -3981,8 +5068,8 @@ export enum ArtifactRegistryRepositoryKind {
   Virtual = "VIRTUAL",
 }
 
-/** Values for sorting Artifact Registry repositories. */
-export enum ArtifactRegistryRepositorySort {
+/** Values for sorting Artifact Central repositories. */
+export enum ArtifactCentralRepositorySort {
   /** Downloads count by ascending order. */
   DownloadsCountAsc = "DOWNLOADS_COUNT_ASC",
   /** Downloads count by descending order. */
@@ -4001,30 +5088,58 @@ export enum ArtifactRegistryRepositorySort {
   SizeBytesDesc = "SIZE_BYTES_DESC",
 }
 
-/** Autogenerated input type of ArtifactRegistryRepositoryUpdate */
-export type ArtifactRegistryRepositoryUpdateInput = {
+/** Autogenerated input type of ArtifactCentralRepositoryTestConnection */
+export type ArtifactCentralRepositoryTestConnectionInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the repository to test, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralRepositoryUpdate */
+export type ArtifactCentralRepositoryUpdateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Signing keys of a hosted Debian repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  debianSettings?: InputMaybe<ArtifactCentralDebianSettingsInput>;
   /** Human-readable description of the repository. */
   description?: InputMaybe<Scalars["String"]["input"]>;
   /** Name of the repository to update, unique within the organization. Cannot be changed. */
   name: Scalars["String"]["input"];
+  /**
+   * Signing keys of an RPM repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  rpmSettings?: InputMaybe<ArtifactCentralRpmSettingsInput>;
+  /**
+   * Upstream configuration. Required on a remote repository create, rejected on any other kind. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  settings?: InputMaybe<ArtifactCentralRemoteSettingsInput>;
+  /**
+   * Upstream repositories of a virtual repository, as Artifact Central repository IDs in resolution order. On update, replaces the whole upstream list, and an empty list removes every upstream. Rejected on any other kind. Maximum is 1000 IDs per request. Artifact Central sets a lower limit on how many upstreams a repository can have. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  upstreamRepositoryIds?: InputMaybe<Array<Scalars["ID"]["input"]>>;
   /** Who can read the repository. */
-  visibility?: InputMaybe<ArtifactRegistryRepositoryVisibility>;
+  visibility?: InputMaybe<ArtifactCentralRepositoryVisibility>;
 };
 
-/** Who can read an Artifact Registry repository. */
-export enum ArtifactRegistryRepositoryVisibility {
+/** Who can read an Artifact Central repository. */
+export enum ArtifactCentralRepositoryVisibility {
   /** Readable by any authenticated user. */
   Internal = "INTERNAL",
-  /** Readable only by users holding an Artifact Registry role. */
+  /** Readable only by users holding an Artifact Central role. */
   Private = "PRIVATE",
   /** Readable by anyone. */
   Public = "PUBLIC",
 }
 
-/** Artifact Registry role that can be assigned to a user. */
-export enum ArtifactRegistryRole {
+/** Artifact Central role that can be assigned to a user. */
+export enum ArtifactCentralRole {
   /** Administer registry-wide configuration and access. */
   ArtifactAdmin = "ARTIFACT_ADMIN",
   /** Publish artifacts in addition to consuming them. */
@@ -4035,22 +5150,449 @@ export enum ArtifactRegistryRole {
   ArtifactViewer = "ARTIFACT_VIEWER",
 }
 
-/** Single Artifact Registry role assignment. */
-export type ArtifactRegistryRoleAssignmentInput = {
+/** Single Artifact Central role assignment. */
+export type ArtifactCentralRoleAssignmentInput = {
   /** Global ID of the user to grant the role to. */
   assigneeId: Scalars["UserID"]["input"];
-  /** UUID of the Artifact Registry resource (repository or namespace) the role applies to. */
+  /** UUID of the Artifact Central resource (repository or namespace) the role applies to. */
   resourceId: Scalars["String"]["input"];
-  /** Artifact Registry role to grant. */
-  role: ArtifactRegistryRole;
+  /** Artifact Central role to grant. */
+  role: ArtifactCentralRole;
+};
+
+/** Autogenerated input type of ArtifactCentralRoleBulkGrant */
+export type ArtifactCentralRoleBulkGrantInput = {
+  /** Role assignments to grant. All succeed or none are written. A maximum of 1000 assignments is allowed per request. */
+  assignments: Array<ArtifactCentralRoleAssignmentInput>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of ArtifactCentralRoleBulkRevoke */
+export type ArtifactCentralRoleBulkRevokeInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Role revocations to apply. All succeed or none are applied. A maximum of 1000 revocations is allowed per request. */
+  revocations: Array<ArtifactCentralRoleRevocationInput>;
+};
+
+/** Autogenerated input type of ArtifactCentralRoleGrant */
+export type ArtifactCentralRoleGrantInput = {
+  /** Global ID of the user to grant the role to. */
+  assigneeId: Scalars["UserID"]["input"];
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** UUID of the Artifact Central resource (repository or namespace) the role applies to. */
+  resourceId: Scalars["String"]["input"];
+  /** Artifact Central role to grant. */
+  role: ArtifactCentralRole;
+};
+
+/** Reason a group import grants no role to a member on a resource. */
+export enum ArtifactCentralRoleGroupImportSkipReason {
+  /** User is blocked, banned, deactivated, or awaiting approval. */
+  Blocked = "BLOCKED",
+  /** Member is a bot, such as a project bot or service account. */
+  Bot = "BOT",
+  /** User already holds an equal or higher role on the resource, directly or on the namespace. */
+  HasEqualOrHigherRole = "HAS_EQUAL_OR_HIGHER_ROLE",
+  /** Member is a pending invitation with no user. */
+  Invite = "INVITE",
+  /** User is not a member of the organization. */
+  NotInOrganization = "NOT_IN_ORGANIZATION",
+  /** GitLab role of the member maps to no Artifact Central role. */
+  NoMappedRole = "NO_MAPPED_ROLE",
+  /** User owns the organization, which gives more access than any Artifact Central role. */
+  OrganizationOwner = "ORGANIZATION_OWNER",
+}
+
+/** Single Artifact Central role revocation. Names no role: a user holds one role per resource, and revoking removes it. */
+export type ArtifactCentralRoleRevocationInput = {
+  /** Global ID of the user to revoke the role from. */
+  assigneeId: Scalars["UserID"]["input"];
+  /** UUID of the Artifact Central resource (repository or namespace) the role is assigned on. */
+  resourceId: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralRoleRevoke */
+export type ArtifactCentralRoleRevokeInput = {
+  /** Global ID of the user to revoke the role from. */
+  assigneeId: Scalars["UserID"]["input"];
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** UUID of the Artifact Central resource (repository or namespace) the role is assigned on. */
+  resourceId: Scalars["String"]["input"];
+};
+
+/** Writable signing keys of an RPM Artifact Registry repository. */
+export type ArtifactCentralRpmSettingsInput = {
+  /**
+   * ID of the second key the repository serves during a key rotation, in Artifact Registry. Not a GitLab global ID. Rejected on a create. On an update, null clears it. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  secondarySigningKeyId?: InputMaybe<Scalars["ID"]["input"]>;
+  /**
+   * ID of the signing key that signs the repository, in Artifact Registry. Not a GitLab global ID. Omit `rpmSettings` on a create to select the namespace default key. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  signingKeyId?: InputMaybe<Scalars["ID"]["input"]>;
+};
+
+/** Algorithm of an Artifact Registry RPM signing key. */
+export enum ArtifactCentralRpmSigningKeyAlgorithm {
+  /**
+   * RSA with a 3072-bit key. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Rsa3072 = "RSA3072",
+  /**
+   * RSA with a 4096-bit key. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Rsa4096 = "RSA4096",
+}
+
+/** Autogenerated input type of ArtifactCentralRpmSigningKeyCreate */
+export type ArtifactCentralRpmSigningKeyCreateInput = {
+  /** Algorithm of the key. Defaults to `RSA3072` in Artifact Registry. */
+  algorithm?: InputMaybe<ArtifactCentralRpmSigningKeyAlgorithm>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the key, 1 to 64 characters from `a-z`, `0-9`, `-` and `_`, unique among the RPM keys of the namespace. Cannot be changed after creation. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralRpmSigningKeyDelete */
+export type ArtifactCentralRpmSigningKeyDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the signing key in Artifact Registry. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralRpmSigningKeySetDefault */
+export type ArtifactCentralRpmSigningKeySetDefaultInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the signing key in Artifact Registry. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralStartTrial */
+export type ArtifactCentralStartTrialInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Reason an organization cannot start an Artifact Central trial. */
+export enum ArtifactCentralTrialNotEligibleReason {
+  /**
+   * On GitLab.com, the organization has more than one top-level group, so the group to bill is unknown. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  MultipleTopLevelGroups = "MULTIPLE_TOP_LEVEL_GROUPS",
+  /**
+   * CustomersDot does not offer a trial, for example because the subscription already used one. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  NotOffered = "NOT_OFFERED",
+  /**
+   * On GitLab.com, the organization has no top-level group to bill the trial to. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  NoTopLevelGroup = "NO_TOP_LEVEL_GROUP",
+}
+
+/** State of the Artifact Central trial of an organization. */
+export enum ArtifactCentralTrialState {
+  /**
+   * Trial is active. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Active = "ACTIVE",
+  /**
+   * Organization can start a trial. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Eligible = "ELIGIBLE",
+  /**
+   * Trial expired or used all its credits. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Ended = "ENDED",
+  /**
+   * Organization cannot start a trial. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  NotEligible = "NOT_ELIGIBLE",
+}
+
+/** Autogenerated input type of ArtifactCentralUpstreamRepositoryDissociate */
+export type ArtifactCentralUpstreamRepositoryDissociateInput = {
+  /** ID of the upstream repository association to remove, as returned by the `id` field on an upstream repository association. Not a GitLab global ID. */
+  associationId: Scalars["ID"]["input"];
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Package format of the virtual repository. */
+  format: ArtifactCentralRepositoryFormat;
+  /** Name of the virtual repository holding the upstream repository, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** How an upstream of a virtual Artifact Central repository sources its artifacts. An upstream is never virtual. */
+export enum ArtifactCentralUpstreamRepositoryKind {
+  /** Stores artifacts published to GitLab. */
+  Hosted = "HOSTED",
+  /** Proxies and caches an upstream registry. */
+  Remote = "REMOTE",
+}
+
+/** Autogenerated input type of ArtifactCentralUpstreamTestConnection */
+export type ArtifactCentralUpstreamTestConnectionInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Upstream credentials to probe with. Omit or pass null to probe unauthenticated. Accepted for every format, but ignored when probing a container upstream (docker or oci), whose probe is always unauthenticated. */
+  credentials?: InputMaybe<ArtifactCentralRemoteCredentialsInput>;
+  /** Package format of the upstream to probe. Decides the credential shape and the probe auth. */
+  format: ArtifactCentralRepositoryFormat;
+  /** Base URL of the upstream to probe. */
+  url: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactCentralVersionDelete */
+export type ArtifactCentralVersionDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the version in Artifact Central, as returned by the `id` field on a version. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+  /** Name of the repository holding the version, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Values for sorting Artifact Central package versions. */
+export enum ArtifactCentralVersionSort {
+  /** Publication date by ascending order. */
+  CreatedAtAsc = "CREATED_AT_ASC",
+  /** Publication date by descending order. */
+  CreatedAtDesc = "CREATED_AT_DESC",
+  /** Version string by ascending, alphabetical order. */
+  VersionAsc = "VERSION_ASC",
+  /** Version string by descending, alphabetical order. */
+  VersionDesc = "VERSION_DESC",
+}
+
+/** Autogenerated input type of ArtifactCentralVersionsBulkDelete */
+export type ArtifactCentralVersionsBulkDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** IDs of the versions to delete in Artifact Central, as returned by the `id` field on a version. Not GitLab global IDs. Takes 1 to 1000 entries, and a repeated ID counts toward the limit. IDs that name no version of the package are ignored. Pass the list as a variable: the query text is limited to 10,000 characters. */
+  ids: Array<Scalars["ID"]["input"]>;
+  /** Name of the repository holding the package, unique within the organization. */
+  name: Scalars["String"]["input"];
+  /** ID of the package holding the versions in Artifact Central, as returned by the `id` field on a package. Not a GitLab global ID. */
+  packageId: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactDestroy */
+export type ArtifactDestroyInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the artifact to delete. */
+  id: Scalars["CiJobArtifactID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryActivate */
+export type ArtifactRegistryActivateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Slug to claim, Artifact Central's immutable identifier for the namespace. */
+  slug: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryArtifactDelete */
+export type ArtifactRegistryArtifactDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the artifact in Artifact Central, as returned by the `id` field on a package or image. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+  /** Name of the repository holding the artifact, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryContainerTagDelete */
+export type ArtifactRegistryContainerTagDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the image holding the tag in Artifact Central, as returned by the `id` field on an image. Not a GitLab global ID. */
+  imageId: Scalars["ID"]["input"];
+  /** Name of the repository holding the tag, unique within the organization. */
+  name: Scalars["String"]["input"];
+  /** Name of the tag to delete. Limited to 1024 characters. */
+  tagName: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryDebianSigningKeyCreate */
+export type ArtifactRegistryDebianSigningKeyCreateInput = {
+  /** Algorithm of the key. Defaults to `RSA3072` in Artifact Registry. */
+  algorithm?: InputMaybe<ArtifactCentralDebianSigningKeyAlgorithm>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the key, 1 to 64 characters from `a-z`, `0-9`, `-` and `_`, unique among the Debian keys of the namespace. Cannot be changed after creation. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryDisable */
+export type ArtifactRegistryDisableInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of ArtifactRegistryEnable */
+export type ArtifactRegistryEnableInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of ArtifactRegistryManifestDelete */
+export type ArtifactRegistryManifestDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Content-addressable digest of the manifest, as returned by the `digest` field on a manifest. Limited to 512 characters. Deletion is refused if another manifest indexes this one as a child, and the error lists at most 10 blocking digests plus the total count. */
+  digest: Scalars["String"]["input"];
+  /** ID of the image holding the manifest in Artifact Central, as returned by the `id` field on an image. Not a GitLab global ID. */
+  imageId: Scalars["ID"]["input"];
+  /** Name of the repository holding the manifest, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryManifestsBulkDelete */
+export type ArtifactRegistryManifestsBulkDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Content-addressable digests of the manifests to delete, as returned by the `digest` field on a manifest: `sha256:` followed by 64 lowercase hexadecimal characters. Takes 1 to 1000 entries, and a repeated digest counts toward the limit. A digest that names no manifest is ignored. Pass the list as a variable: the query text is limited to 10,000 characters. */
+  ids: Array<Scalars["String"]["input"]>;
+  /** ID of the image holding the manifests in Artifact Central, as returned by the `id` field on an image. Not a GitLab global ID. */
+  imageId: Scalars["ID"]["input"];
+  /** Name of the repository holding the image, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryNpmDistTagDelete */
+export type ArtifactRegistryNpmDistTagDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the dist-tag in Artifact Central. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+  /** Name of the repository holding the dist-tag, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryRepositoryArtifactsDelete */
+export type ArtifactRegistryRepositoryArtifactsDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the repository whose artifacts are deleted, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryRepositoryCreate */
+export type ArtifactRegistryRepositoryCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Signing keys of a hosted Debian repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  debianSettings?: InputMaybe<ArtifactCentralDebianSettingsInput>;
+  /** Human-readable description of the repository. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Package format the repository holds. Cannot be changed after creation. */
+  format: ArtifactCentralRepositoryFormat;
+  /** How the repository sources its artifacts. Defaults to hosted in Artifact Central. */
+  kind?: InputMaybe<ArtifactCentralRepositoryKind>;
+  /** Name of the repository, unique within the organization. */
+  name: Scalars["String"]["input"];
+  /**
+   * Signing keys of an RPM repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  rpmSettings?: InputMaybe<ArtifactCentralRpmSettingsInput>;
+  /**
+   * Upstream configuration. Required on a remote repository create, rejected on any other kind. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  settings?: InputMaybe<ArtifactCentralRemoteSettingsInput>;
+  /**
+   * Upstream repositories of a virtual repository, as Artifact Central repository IDs in resolution order. On update, replaces the whole upstream list, and an empty list removes every upstream. Rejected on any other kind. Maximum is 1000 IDs per request. Artifact Central sets a lower limit on how many upstreams a repository can have. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  upstreamRepositoryIds?: InputMaybe<Array<Scalars["ID"]["input"]>>;
+  /** Who can read the repository. */
+  visibility?: InputMaybe<ArtifactCentralRepositoryVisibility>;
+};
+
+/** Autogenerated input type of ArtifactRegistryRepositoryDelete */
+export type ArtifactRegistryRepositoryDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the repository to delete, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryRepositoryTestConnection */
+export type ArtifactRegistryRepositoryTestConnectionInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the repository to test, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryRepositoryUpdate */
+export type ArtifactRegistryRepositoryUpdateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Signing keys of a hosted Debian repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  debianSettings?: InputMaybe<ArtifactCentralDebianSettingsInput>;
+  /** Human-readable description of the repository. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the repository to update, unique within the organization. Cannot be changed. */
+  name: Scalars["String"]["input"];
+  /**
+   * Signing keys of an RPM repository. Cannot be combined with another settings argument. Not available if the `artifact_registry_go_debian_rpm` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  rpmSettings?: InputMaybe<ArtifactCentralRpmSettingsInput>;
+  /**
+   * Upstream configuration. Required on a remote repository create, rejected on any other kind. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  settings?: InputMaybe<ArtifactCentralRemoteSettingsInput>;
+  /**
+   * Upstream repositories of a virtual repository, as Artifact Central repository IDs in resolution order. On update, replaces the whole upstream list, and an empty list removes every upstream. Rejected on any other kind. Maximum is 1000 IDs per request. Artifact Central sets a lower limit on how many upstreams a repository can have. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  upstreamRepositoryIds?: InputMaybe<Array<Scalars["ID"]["input"]>>;
+  /** Who can read the repository. */
+  visibility?: InputMaybe<ArtifactCentralRepositoryVisibility>;
 };
 
 /** Autogenerated input type of ArtifactRegistryRoleBulkGrant */
 export type ArtifactRegistryRoleBulkGrantInput = {
   /** Role assignments to grant. All succeed or none are written. A maximum of 1000 assignments is allowed per request. */
-  assignments: Array<ArtifactRegistryRoleAssignmentInput>;
+  assignments: Array<ArtifactCentralRoleAssignmentInput>;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of ArtifactRegistryRoleBulkRevoke */
+export type ArtifactRegistryRoleBulkRevokeInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Role revocations to apply. All succeed or none are applied. A maximum of 1000 revocations is allowed per request. */
+  revocations: Array<ArtifactCentralRoleRevocationInput>;
 };
 
 /** Autogenerated input type of ArtifactRegistryRoleGrant */
@@ -4059,10 +5601,98 @@ export type ArtifactRegistryRoleGrantInput = {
   assigneeId: Scalars["UserID"]["input"];
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** UUID of the Artifact Registry resource (repository or namespace) the role applies to. */
+  /** UUID of the Artifact Central resource (repository or namespace) the role applies to. */
   resourceId: Scalars["String"]["input"];
-  /** Artifact Registry role to grant. */
-  role: ArtifactRegistryRole;
+  /** Artifact Central role to grant. */
+  role: ArtifactCentralRole;
+};
+
+/** Autogenerated input type of ArtifactRegistryRoleRevoke */
+export type ArtifactRegistryRoleRevokeInput = {
+  /** Global ID of the user to revoke the role from. */
+  assigneeId: Scalars["UserID"]["input"];
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** UUID of the Artifact Central resource (repository or namespace) the role is assigned on. */
+  resourceId: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryRpmSigningKeyCreate */
+export type ArtifactRegistryRpmSigningKeyCreateInput = {
+  /** Algorithm of the key. Defaults to `RSA3072` in Artifact Registry. */
+  algorithm?: InputMaybe<ArtifactCentralRpmSigningKeyAlgorithm>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the key, 1 to 64 characters from `a-z`, `0-9`, `-` and `_`, unique among the RPM keys of the namespace. Cannot be changed after creation. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryRpmSigningKeyDelete */
+export type ArtifactRegistryRpmSigningKeyDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the signing key in Artifact Registry. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryRpmSigningKeySetDefault */
+export type ArtifactRegistryRpmSigningKeySetDefaultInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the signing key in Artifact Registry. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryStartTrial */
+export type ArtifactRegistryStartTrialInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of ArtifactRegistryUpstreamRepositoryDissociate */
+export type ArtifactRegistryUpstreamRepositoryDissociateInput = {
+  /** ID of the upstream repository association to remove, as returned by the `id` field on an upstream repository association. Not a GitLab global ID. */
+  associationId: Scalars["ID"]["input"];
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Package format of the virtual repository. */
+  format: ArtifactCentralRepositoryFormat;
+  /** Name of the virtual repository holding the upstream repository, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryUpstreamTestConnection */
+export type ArtifactRegistryUpstreamTestConnectionInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Upstream credentials to probe with. Omit or pass null to probe unauthenticated. Accepted for every format, but ignored when probing a container upstream (docker or oci), whose probe is always unauthenticated. */
+  credentials?: InputMaybe<ArtifactCentralRemoteCredentialsInput>;
+  /** Package format of the upstream to probe. Decides the credential shape and the probe auth. */
+  format: ArtifactCentralRepositoryFormat;
+  /** Base URL of the upstream to probe. */
+  url: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryVersionDelete */
+export type ArtifactRegistryVersionDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the version in Artifact Central, as returned by the `id` field on a version. Not a GitLab global ID. */
+  id: Scalars["ID"]["input"];
+  /** Name of the repository holding the version, unique within the organization. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of ArtifactRegistryVersionsBulkDelete */
+export type ArtifactRegistryVersionsBulkDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** IDs of the versions to delete in Artifact Central, as returned by the `id` field on a version. Not GitLab global IDs. Takes 1 to 1000 entries, and a repeated ID counts toward the limit. IDs that name no version of the package are ignored. Pass the list as a variable: the query text is limited to 10,000 characters. */
+  ids: Array<Scalars["ID"]["input"]>;
+  /** Name of the repository holding the package, unique within the organization. */
+  name: Scalars["String"]["input"];
+  /** ID of the package holding the versions in Artifact Central, as returned by the `id` field on a package. Not a GitLab global ID. */
+  packageId: Scalars["ID"]["input"];
 };
 
 /** Autogenerated input type of AscpComponentCreate */
@@ -4107,6 +5737,22 @@ export enum AscpScanType {
   Incremental = "INCREMENTAL",
 }
 
+/** Security boundaries an ASCP component sits on */
+export enum AscpSecurityBoundary {
+  /** Internal Only. */
+  InternalOnly = "INTERNAL_ONLY",
+  /** Isolated. */
+  Isolated = "ISOLATED",
+  /** Network Access. */
+  NetworkAccess = "NETWORK_ACCESS",
+  /** Partner Boundary. */
+  PartnerBoundary = "PARTNER_BOUNDARY",
+  /** Trusted Service. */
+  TrustedService = "TRUSTED_SERVICE",
+  /** User Input. */
+  UserInput = "USER_INPUT",
+}
+
 /** Autogenerated input type of AscpSecurityContextCreate */
 export type AscpSecurityContextCreateInput = {
   /** How users authenticate to the component. */
@@ -4117,7 +5763,7 @@ export type AscpSecurityContextCreateInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** ID of the component. */
   componentId: Scalars["SecurityAscpComponentID"]["input"];
-  /** Types of sensitive data handled. */
+  /** Whether the component handles sensitive data: `true` or `false`. GitLab saves other values, but the `sensitiveData` vulnerability filter treats them as unknown. */
   dataSensitivity?: InputMaybe<Scalars["String"]["input"]>;
   /** List of security guidelines. */
   guidelines: Array<AscpSecurityGuidelineInput>;
@@ -4125,6 +5771,8 @@ export type AscpSecurityContextCreateInput = {
   projectPath: Scalars["ID"]["input"];
   /** ID of the scan when the security context was created. */
   scanId: Scalars["SecurityAscpScanID"]["input"];
+  /** Security boundaries the component sits on. */
+  securityBoundary?: InputMaybe<Array<AscpSecurityBoundary>>;
   /** High-level threat model summary. */
   summary?: InputMaybe<Scalars["String"]["input"]>;
 };
@@ -4329,6 +5977,26 @@ export type AuditEventsInstanceAmazonS3ConfigurationUpdateInput = {
   name?: InputMaybe<Scalars["String"]["input"]>;
   /** Secret access key of the Amazon S3 account. */
   secretAccessKey?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of AuditEventsInstanceDestinationDenylistEventsAdd */
+export type AuditEventsInstanceDestinationDenylistEventsAddInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Destination id. */
+  destinationId: Scalars["AuditEventsInstanceExternalStreamingDestinationID"]["input"];
+  /** List of event type filters to add to the denylist (maximum is 1000). */
+  eventTypeFilters: Array<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of AuditEventsInstanceDestinationDenylistEventsDelete */
+export type AuditEventsInstanceDestinationDenylistEventsDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Destination id. */
+  destinationId: Scalars["AuditEventsInstanceExternalStreamingDestinationID"]["input"];
+  /** List of event type filters to remove from the denylist (maximum is 1000). */
+  eventTypeFilters: Array<Scalars["String"]["input"]>;
 };
 
 /** Autogenerated input type of AuditEventsInstanceDestinationEventsAdd */
@@ -4858,12 +6526,27 @@ export type BranchRuleUpdateInput = {
 
 /** Input for a per-user budget cap override. */
 export type BudgetCapUserOverrideInput = {
-  /** Budget cap amount for the user. */
-  cap: Scalars["Float"]["input"];
-  /** Whether the budget cap is enabled for the user. */
-  enabled: Scalars["Boolean"]["input"];
-  /** Global ID of the user. */
-  userId: Scalars["UserID"]["input"];
+  /** Budget cap amount for the user. At least one of `cap` or `dailyCap` must be provided. When omitted, the user's existing cap is left unchanged. */
+  cap?: InputMaybe<Scalars["Float"]["input"]>;
+  /**
+   * Budget cap amount for the user per UTC calendar day. When omitted, the user's existing daily cap is left unchanged. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  dailyCap?: InputMaybe<Scalars["Float"]["input"]>;
+  /**
+   * Indicates whether the daily budget cap is enabled for the user. Applies only together with `dailyCap`. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  dailyEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Whether the budget cap is enabled for the user. Applies only together with `cap`. */
+  enabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Global ID of the user. Exactly one of `userId` or `username` must be provided. */
+  userId?: InputMaybe<Scalars["UserID"]["input"]>;
+  /**
+   * Username of the user. Exactly one of `userId` or `username` must be provided. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  username?: InputMaybe<Scalars["String"]["input"]>;
 };
 
 /** Autogenerated input type of BulkDestroyJobArtifacts */
@@ -4894,6 +6577,19 @@ export type BulkRunnerDeleteInput = {
   ids?: InputMaybe<Array<Scalars["CiRunnerID"]["input"]>>;
 };
 
+/** Autogenerated input type of BulkSetVulnerabilityFindingsCustomRiskScores */
+export type BulkSetVulnerabilityFindingsCustomRiskScoresInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project. */
+  projectPath: Scalars["ID"]["input"];
+  /**
+   * List of finding UUIDs with custom risk scores.
+   * A maximum of 1000 updates is allowed per request.
+   */
+  updates: Array<FindingCustomRiskScoresSetInput>;
+};
+
 /** Autogenerated input type of BulkSetVulnerabilityFindingsDueDates */
 export type BulkSetVulnerabilityFindingsDueDatesInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -4914,6 +6610,11 @@ export type BulkToolRuleInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
    */
   backgroundAccess?: InputMaybe<AiBackgroundToolPermission>;
+  /**
+   * Permission mode for External surfaces for GitLab Duo, such as GitLab Duo in Slack. Omitting the field sets it to null, clearing any existing value. When the `duo_tool_governance_messaging_surface` feature flag is disabled, the value must match the stored value. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  externalSurfaceAccess?: InputMaybe<AiToolPermission>;
   /** Permission mode for local or IDE surface. Omitting the field sets it to null, clearing any existing value. */
   localAccess?: InputMaybe<AiToolPermission>;
   /** Tool name string identifying the tool to update. For example, "create_issue". */
@@ -4930,7 +6631,7 @@ export type BulkUpdateAiToolRulesInput = {
   fullPath: Scalars["ID"]["input"];
   /** Full path of the project to update tool rules for. When provided, rules can only be stricter than the namespace rule. */
   projectPath?: InputMaybe<Scalars["ID"]["input"]>;
-  /** Tool rules to update (maximum 100 entries). */
+  /** Tool rules to update (maximum 100 entries). Each entry replaces the whole rule, so a partial entry clears the access types it omits. */
   toolRules: Array<BulkToolRuleInput>;
 };
 
@@ -5102,6 +6803,8 @@ export type CdArtifactSourceCreateInput = {
   name: Scalars["String"]["input"];
   /** Global ID of the service to create the artifact source for. */
   serviceId: Scalars["CdServiceID"]["input"];
+  /** Configuration of the artifact source, defined by the consuming driver. */
+  sourceConfig?: InputMaybe<Scalars["JSON"]["input"]>;
   /** Reference of the artifact source. */
   sourceRef: Scalars["String"]["input"];
 };
@@ -5110,6 +6813,8 @@ export type CdArtifactSourceCreateInput = {
 export type CdArtifactSourceInput = {
   /** Name of the artifact source. */
   name: Scalars["String"]["input"];
+  /** Configuration of the artifact source, defined by the consuming driver. */
+  sourceConfig?: InputMaybe<Scalars["JSON"]["input"]>;
   /** Reference of the artifact source. */
   sourceRef: Scalars["String"]["input"];
 };
@@ -5182,6 +6887,16 @@ export type CdEnvironmentDriverBindingInput = {
   driverRef: Scalars["String"]["input"];
 };
 
+/** Status used to filter the continuous deployment environments list. An environment can match more than one status. */
+export enum CdEnvironmentStatus {
+  /** Worst service health across the environment is degraded or failed. */
+  Degraded = "DEGRADED",
+  /** Environment has a rollout in progress. */
+  Deploying = "DEPLOYING",
+  /** Worst service health across the environment is healthy. */
+  Healthy = "HEALTHY",
+}
+
 /** Tier of a continuous deployment environment. */
 export enum CdEnvironmentTier {
   /** Environment is in the development tier. */
@@ -5241,10 +6956,20 @@ export type CdRolloutGateResolveInput = {
   /** Global ID of the rollout whose approval gate is being resolved. */
   id: Scalars["CdRolloutID"]["input"];
   /** Reason for the decision. */
-  reason?: InputMaybe<Scalars["String"]["input"]>;
+  resolutionReason?: InputMaybe<Scalars["String"]["input"]>;
   /** Decision to record for the approval gate. */
   status: CdRolloutGateStatus;
 };
+
+/** State of a continuous deployment rollout approval gate. */
+export enum CdRolloutGateState {
+  /** Rollout gate is approved. */
+  Approved = "APPROVED",
+  /** Rollout gate is pending. */
+  Pending = "PENDING",
+  /** Rollout gate is rejected. */
+  Rejected = "REJECTED",
+}
 
 /** Decision recorded when resolving a continuous deployment rollout approval gate. */
 export enum CdRolloutGateStatus {
@@ -5374,6 +7099,16 @@ export type CdServiceUpdateInput = {
   name?: InputMaybe<Scalars["String"]["input"]>;
 };
 
+/** Autogenerated input type of CdVersionCreate */
+export type CdVersionCreateInput = {
+  /** Global ID of the artifact source to create the version for. */
+  artifactSourceId: Scalars["CdArtifactSourceID"]["input"];
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the version. */
+  name: Scalars["String"]["input"];
+};
+
 /** Autogenerated input type of CdVersionSetCreate */
 export type CdVersionSetCreateInput = {
   /** Global ID of the application to create the version set in. */
@@ -5396,6 +7131,18 @@ export enum CdVersionSetStatus {
   RolledBack = "ROLLED_BACK",
   /** Release has been replaced, in at least one environment, by a newer release. */
   Superseded = "SUPERSEDED",
+}
+
+/** Values for sorting bundled catalog resources */
+export enum CiCatalogBundledResourceSort {
+  /** Latest release date by ascending order. */
+  LatestReleasedAtAsc = "LATEST_RELEASED_AT_ASC",
+  /** Latest release date by descending order. */
+  LatestReleasedAtDesc = "LATEST_RELEASED_AT_DESC",
+  /** Name by ascending order. */
+  NameAsc = "NAME_ASC",
+  /** Name by descending order. */
+  NameDesc = "NAME_DESC",
 }
 
 /** Values for sorting projects that use components from a catalog resource. */
@@ -5596,6 +7343,8 @@ export enum CiJobFailureReason {
   DownstreamPipelineCreationFailed = "DOWNSTREAM_PIPELINE_CREATION_FAILED",
   /** A job that failed due to downstream project trigger resolved to empty. */
   DownstreamProjectTriggerResolvedToEmpty = "DOWNSTREAM_PROJECT_TRIGGER_RESOLVED_TO_EMPTY",
+  /** A job that failed due to duo workflow connection failure. */
+  DuoWorkflowConnectionFailure = "DUO_WORKFLOW_CONNECTION_FAILURE",
   /** A job that failed due to duo workflow not allowed. */
   DuoWorkflowNotAllowed = "DUO_WORKFLOW_NOT_ALLOWED",
   /** A job that failed due to environment creation failure. */
@@ -5606,6 +7355,8 @@ export enum CiJobFailureReason {
   ForwardDeploymentFailure = "FORWARD_DEPLOYMENT_FAILURE",
   /** A job that failed due to id token burned project path. */
   IdTokenBurnedProjectPath = "ID_TOKEN_BURNED_PROJECT_PATH",
+  /** A job that failed due to id token target audience not allowed. */
+  IdTokenTargetAudienceNotAllowed = "ID_TOKEN_TARGET_AUDIENCE_NOT_ALLOWED",
   /** A job that failed due to insufficient bridge permissions. */
   InsufficientBridgePermissions = "INSUFFICIENT_BRIDGE_PERMISSIONS",
   /** A job that failed due to insufficient upstream permissions. */
@@ -5632,6 +7383,8 @@ export enum CiJobFailureReason {
   NoUpdatesRunning = "NO_UPDATES_RUNNING",
   /** A job that failed due to pipeline loop detected. */
   PipelineLoopDetected = "PIPELINE_LOOP_DETECTED",
+  /** A job that failed due to pipeline variables file missing. */
+  PipelineVariablesFileMissing = "PIPELINE_VARIABLES_FILE_MISSING",
   /** A job that failed due to project deleted. */
   ProjectDeleted = "PROJECT_DELETED",
   /** A job that failed due to protected environment failure. */
@@ -5642,6 +7395,8 @@ export enum CiJobFailureReason {
   ReachedMaxDescendantPipelinesDepth = "REACHED_MAX_DESCENDANT_PIPELINES_DEPTH",
   /** A job that failed due to reached max pipeline hierarchy size. */
   ReachedMaxPipelineHierarchySize = "REACHED_MAX_PIPELINE_HIERARCHY_SIZE",
+  /** A job that failed due to rules parse failure. */
+  RulesParseFailure = "RULES_PARSE_FAILURE",
   /** A job that failed due to runner configuration error. */
   RunnerConfigurationError = "RUNNER_CONFIGURATION_ERROR",
   /** A job that failed due to runner external dependency failure. */
@@ -5652,10 +7407,16 @@ export enum CiJobFailureReason {
   RunnerSystemFailure = "RUNNER_SYSTEM_FAILURE",
   /** A job that failed due to runner unsupported. */
   RunnerUnsupported = "RUNNER_UNSUPPORTED",
+  /** A job that failed due to runtime environment unavailable. */
+  RuntimeEnvironmentUnavailable = "RUNTIME_ENVIRONMENT_UNAVAILABLE",
   /** A job that failed due to scheduler failure. */
   SchedulerFailure = "SCHEDULER_FAILURE",
   /** A job that failed due to script failure. */
   ScriptFailure = "SCRIPT_FAILURE",
+  /** A job that failed due to secrets manager access denied. */
+  SecretsManagerAccessDenied = "SECRETS_MANAGER_ACCESS_DENIED",
+  /** A job that failed due to secrets manager source not accessible. */
+  SecretsManagerSourceNotAccessible = "SECRETS_MANAGER_SOURCE_NOT_ACCESSIBLE",
   /** A job that failed due to secrets provider not found. */
   SecretsProviderNotFound = "SECRETS_PROVIDER_NOT_FOUND",
   /** A job that failed due to server timeout canceling. */
@@ -6076,6 +7837,16 @@ export type CiVariableInput = {
   variableType?: InputMaybe<CiVariableType>;
 };
 
+/** Kind of reason a CI/CD variable looks like a secret. */
+export enum CiVariablePotentialSecretReasonKind {
+  /** Variable is hidden. */
+  Hidden = "HIDDEN",
+  /** Variable is masked but not hidden. */
+  Masked = "MASKED",
+  /** Variable matches a Secret Detection rule. */
+  SecretDetectionRule = "SECRET_DETECTION_RULE",
+}
+
 /** Values for sorting variables */
 export enum CiVariableSort {
   /** Sorted by key in ascending order. */
@@ -6090,6 +7861,166 @@ export enum CiVariableType {
   /** File type. */
   File = "FILE",
 }
+
+/** Reason a GitLab Duo session of a migration of CI/CD variables to secrets did not start. */
+export enum CiVariablesSecretsMigrationDuoSessionErrorReason {
+  /** User cannot manage CI/CD variables or create secrets. */
+  AccessLost = "ACCESS_LOST",
+  /** CI/CD configuration took too long to load. */
+  ConfigTimeout = "CONFIG_TIMEOUT",
+  /** GitLab Secrets Manager subscription does not allow creating secrets. */
+  EntitlementBlocked = "ENTITLEMENT_BLOCKED",
+  /** GitLab Duo Developer flow is not enabled for the project, or the user cannot run it. */
+  FlowNotEnabled = "FLOW_NOT_ENABLED",
+  /** Jobs that use the migrated variables need a secret for each environment scope. */
+  MultipleEnvironmentScopes = "MULTIPLE_ENVIRONMENT_SCOPES",
+  /** No jobs use the migrated variables. */
+  NoJobReferences = "NO_JOB_REFERENCES",
+  /** Migration created no secrets. */
+  NoSecretsCreated = "NO_SECRETS_CREATED",
+  /** Project is archived or pending deletion. */
+  ProjectInactive = "PROJECT_INACTIVE",
+  /** Secrets manager of the project is not active. */
+  SecretsManagerInactive = "SECRETS_MANAGER_INACTIVE",
+  /** Session did not start for another reason. */
+  StartFailed = "START_FAILED",
+  /** Too many jobs use the migrated variables for one session. */
+  TooManyJobs = "TOO_MANY_JOBS",
+  /** Jobs that use the migrated variables have names that GitLab Duo cannot use. */
+  UnsupportedJobNames = "UNSUPPORTED_JOB_NAMES",
+}
+
+/** Reason a secret could not be created from a CI/CD variable. */
+export enum CiVariablesSecretsMigrationFailureReason {
+  /** User who runs the migration can no longer manage CI/CD variables or create secrets. */
+  AccessLost = "ACCESS_LOST",
+  /** Secrets manager rejected the secret. A partly created secret may exist. */
+  CreateFailed = "CREATE_FAILED",
+  /** GitLab Secrets Manager subscription no longer allows creating secrets. */
+  EntitlementBlocked = "ENTITLEMENT_BLOCKED",
+  /** Migration stopped before the secret was created. If the secret was being created, a partly created secret may exist. */
+  Interrupted = "INTERRUPTED",
+  /** Secrets manager could not be reached or did not respond in time. A partly created secret may exist. */
+  OpenbaoUnavailable = "OPENBAO_UNAVAILABLE",
+  /** Project was archived or marked for deletion. */
+  ProjectInactive = "PROJECT_INACTIVE",
+  /** Secrets manager of the project was disabled. */
+  SecretsManagerInactive = "SECRETS_MANAGER_INACTIVE",
+  /** Secret with the same name already exists. */
+  SecretExists = "SECRET_EXISTS",
+  /** Another secret operation on the project was in progress. */
+  SecretOperationInProgress = "SECRET_OPERATION_IN_PROGRESS",
+  /** Variable was deleted, or changed so that it can no longer be migrated as selected. */
+  VariableChanged = "VARIABLE_CHANGED",
+}
+
+/** State of one CI/CD variable in a migration to secrets. */
+export enum CiVariablesSecretsMigrationItemState {
+  /** Secret was created. */
+  Created = "CREATED",
+  /** Secret is being created. */
+  Creating = "CREATING",
+  /** Secret could not be created. */
+  Failed = "FAILED",
+  /** Secret is not created yet. */
+  Waiting = "WAITING",
+}
+
+/** Autogenerated input type of CiVariablesSecretsMigrationRetryDuoSession */
+export type CiVariablesSecretsMigrationRetryDuoSessionInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Project of the migration. */
+  projectPath: Scalars["ID"]["input"];
+  /** ID of the session to start again. */
+  sessionId: Scalars["String"]["input"];
+};
+
+/** State of a migration of CI/CD variables to secrets. */
+export enum CiVariablesSecretsMigrationRunState {
+  /** Every selected variable was processed. */
+  Finished = "FINISHED",
+  /** Background jobs of the migration made no progress for 15 minutes. A delayed job can still resume it, and starting a migration replaces it. */
+  Interrupted = "INTERRUPTED",
+  /** Secrets are being created. */
+  Running = "RUNNING",
+}
+
+/** Status of the Secret Detection scan of CI/CD variables. */
+export enum CiVariablesSecretsMigrationScanStatus {
+  /** Latest scan failed. Rule matches, if any, come from the last scan that finished. */
+  Failed = "FAILED",
+  /** Scan finished. */
+  Finished = "FINISHED",
+  /** Results are not ready yet. */
+  Scanning = "SCANNING",
+}
+
+/** Reason a migration of CI/CD variables to secrets did not start. */
+export enum CiVariablesSecretsMigrationStartErrorReason {
+  /** User cannot manage CI/CD variables or create secrets. */
+  AccessLost = "ACCESS_LOST",
+  /** GitLab Secrets Manager subscription does not allow creating secrets. */
+  EntitlementBlocked = "ENTITLEMENT_BLOCKED",
+  /** Item to retry is gone, or its secret did not fail. */
+  InvalidItems = "INVALID_ITEMS",
+  /** Secret name is not valid, is given twice, or is already the name of a secret. */
+  InvalidSecretNames = "INVALID_SECRET_NAMES",
+  /** Selected variable is gone, changed, selected twice, or can no longer be migrated with the chosen branch. */
+  InvalidVariables = "INVALID_VARIABLES",
+  /** Project is archived or pending deletion. */
+  ProjectInactive = "PROJECT_INACTIVE",
+  /** Another migration of the project is running. */
+  RunInProgress = "RUN_IN_PROGRESS",
+  /** Selection does not fit in the number of secrets the project can still add. */
+  SecretsLimitExceeded = "SECRETS_LIMIT_EXCEEDED",
+  /** Secrets manager of the project is not active. */
+  SecretsManagerInactive = "SECRETS_MANAGER_INACTIVE",
+}
+
+/** Autogenerated input type of CiVariablesSecretsMigrationStart */
+export type CiVariablesSecretsMigrationStartInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Project of the CI/CD variables. */
+  projectPath: Scalars["ID"]["input"];
+  /**
+   * Failed items of the current migration to create again (maximum is 1000). Keeps the migration and its other items instead of replacing it. Use with an empty `variables`. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  retryItemIds?: InputMaybe<
+    Array<Scalars["SecretsManagementCiVariablesMigrationItemID"]["input"]>
+  >;
+  /** CI/CD variables to migrate (maximum is 1000). */
+  variables: Array<CiVariablesSecretsMigrationVariableInput>;
+};
+
+/** Autogenerated input type of CiVariablesSecretsMigrationStartWithDuo */
+export type CiVariablesSecretsMigrationStartWithDuoInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Project of the CI/CD variables. */
+  projectPath: Scalars["ID"]["input"];
+  /**
+   * Failed items of the current migration to create again (maximum is 1000). Keeps the migration and its other items instead of replacing it. Use with an empty `variables`. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  retryItemIds?: InputMaybe<
+    Array<Scalars["SecretsManagementCiVariablesMigrationItemID"]["input"]>
+  >;
+  /** CI/CD variables to migrate (maximum is 1000). */
+  variables: Array<CiVariablesSecretsMigrationVariableInput>;
+};
+
+/** CI/CD variable to migrate to a secret. */
+export type CiVariablesSecretsMigrationVariableInput = {
+  /** Branch the secret is limited to: `*` for all branches, or one of `branchOptions`. Defaults to the `defaultBranch` of the variable. */
+  branch?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the secret. Can contain only letters, digits, and underscores, up to 255 characters. Must differ from the other secret names in the migration and from the names of existing secrets. */
+  secretName: Scalars["String"]["input"];
+  /** Global ID of the project CI/CD variable. */
+  variableId: Scalars["CiVariableID"]["input"];
+};
 
 /** Autogenerated input type of ClusterAgentDelete */
 export type ClusterAgentDeleteInput = {
@@ -6193,9 +8124,17 @@ export enum CodequalityReportsComparerStatus {
 export type CommitAction = {
   /** Action to perform: create, delete, move, update, or chmod. */
   action: CommitActionMode;
-  /** Content of the file. */
+  /**
+   * Content of the file. Deprecated in GitLab 19.7: Use `contentFile`.
+   * @deprecated Use `contentFile`. Deprecated in GitLab 19.7.
+   */
   content?: InputMaybe<Scalars["String"]["input"]>;
-  /** Encoding of the file. Default is text. */
+  /** Content of the file, provided as a file upload. */
+  contentFile?: InputMaybe<Scalars["Upload"]["input"]>;
+  /**
+   * Encoding of the file. Default is text. Deprecated in GitLab 19.7: Use `contentFile`.
+   * @deprecated Use `contentFile`. Deprecated in GitLab 19.7.
+   */
   encoding?: InputMaybe<CommitEncoding>;
   /** Enables/disables the execute flag on the file. */
   executeFilemode?: InputMaybe<Scalars["Boolean"]["input"]>;
@@ -6237,6 +8176,10 @@ export type CommitCreateInput = {
   projectPath: Scalars["ID"]["input"];
   /** If on a new branch, name of the original branch. */
   startBranch?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project to start the commit from. Must be the project itself or a project it was forked from. */
+  startProjectPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /** SHA of the commit to start the new branch from. Mutually exclusive with startBranch. */
+  startSha?: InputMaybe<Scalars["String"]["input"]>;
 };
 
 export enum CommitEncoding {
@@ -6244,6 +8187,14 @@ export enum CommitEncoding {
   Base64 = "BASE64",
   /** Text encoding. */
   Text = "TEXT",
+}
+
+/** Ordering strategy for a list of commits. Defaults to reverse chronological when omitted. */
+export enum CommitOrder {
+  /** Date order: commits are shown strictly by commit date. */
+  Date = "DATE",
+  /** Topological order: children are shown before their parents. */
+  Topo = "TOPO",
 }
 
 /** Comparable security report type */
@@ -6346,7 +8297,7 @@ export type ComplianceRequirementInput = {
 export type ComplianceRequirementsControlInput = {
   /** Type of the compliance control. */
   controlType?: InputMaybe<Scalars["String"]["input"]>;
-  /** Expression of the compliance control. */
+  /** Expression of the compliance control. Derived from the name of the control when omitted for an internal control. */
   expression?: InputMaybe<Scalars["String"]["input"]>;
   /** Name of the external control. */
   externalControlName?: InputMaybe<Scalars["String"]["input"]>;
@@ -6407,70 +8358,6 @@ export type ComplianceStandardsProjectAdherenceInput = {
   /** Name of the compliance standard. */
   standard?: InputMaybe<ComplianceStandardsAdherenceStandard>;
 };
-
-export type ComplianceViolationInput = {
-  /** Merge requests merged after the date (inclusive). */
-  mergedAfter?: InputMaybe<Scalars["Date"]["input"]>;
-  /** Merge requests merged before the date (inclusive). */
-  mergedBefore?: InputMaybe<Scalars["Date"]["input"]>;
-  /** Filter compliance violations by project. */
-  projectIds?: InputMaybe<Array<Scalars["ProjectID"]["input"]>>;
-  /** Filter compliance violations by target branch. */
-  targetBranch?: InputMaybe<Scalars["String"]["input"]>;
-};
-
-export type ComplianceViolationProjectInput = {
-  /** Merge requests merged after the date (inclusive). */
-  mergedAfter?: InputMaybe<Scalars["Date"]["input"]>;
-  /** Merge requests merged before the date (inclusive). */
-  mergedBefore?: InputMaybe<Scalars["Date"]["input"]>;
-  /** Filter compliance violations by target branch. */
-  targetBranch?: InputMaybe<Scalars["String"]["input"]>;
-};
-
-/** Reason for the compliance violation. */
-export enum ComplianceViolationReason {
-  /** Approved by committer */
-  ApprovedByCommitter = "APPROVED_BY_COMMITTER",
-  /** Approved by insufficient users */
-  ApprovedByInsufficientUsers = "APPROVED_BY_INSUFFICIENT_USERS",
-  /** Approved by merge request author */
-  ApprovedByMergeRequestAuthor = "APPROVED_BY_MERGE_REQUEST_AUTHOR",
-}
-
-/** Severity of the compliance violation. */
-export enum ComplianceViolationSeverity {
-  /** Critical severity */
-  Critical = "CRITICAL",
-  /** High severity */
-  High = "HIGH",
-  /** Info severity */
-  Info = "INFO",
-  /** Low severity */
-  Low = "LOW",
-  /** Medium severity */
-  Medium = "MEDIUM",
-}
-
-/** Compliance violation sort values. */
-export enum ComplianceViolationSort {
-  /** Date merged in ascending order, further sorted by ID in ascending order. */
-  MergedAtAsc = "MERGED_AT_ASC",
-  /** Date merged in descending order, further sorted by ID in descending order. */
-  MergedAtDesc = "MERGED_AT_DESC",
-  /** Merge request title in ascending order, further sorted by ID in ascending order. */
-  MergeRequestTitleAsc = "MERGE_REQUEST_TITLE_ASC",
-  /** Merge request title in descending order, further sorted by ID in descending order. */
-  MergeRequestTitleDesc = "MERGE_REQUEST_TITLE_DESC",
-  /** Severity in ascending order, further sorted by ID in ascending order. */
-  SeverityLevelAsc = "SEVERITY_LEVEL_ASC",
-  /** Severity in descending order, further sorted by ID in descending order. */
-  SeverityLevelDesc = "SEVERITY_LEVEL_DESC",
-  /** Violation reason in ascending order, further sorted by ID in ascending order. */
-  ViolationReasonAsc = "VIOLATION_REASON_ASC",
-  /** Violation reason in descending order, further sorted by ID in descending order. */
-  ViolationReasonDesc = "VIOLATION_REASON_DESC",
-}
 
 /** Compliance violation status of the project. */
 export enum ComplianceViolationStatus {
@@ -6828,7 +8715,7 @@ export type ContainerVirtualRegistryCreateInput = {
   /** Description of the virtual registry. */
   description?: InputMaybe<Scalars["String"]["input"]>;
   /** Full path of the group with which the resource is associated. */
-  groupPath?: InputMaybe<Scalars["ID"]["input"]>;
+  groupPath: Scalars["ID"]["input"];
   /** Name of virtual registry. */
   name: Scalars["String"]["input"];
 };
@@ -7034,7 +8921,7 @@ export type CreateContainerProtectionRepositoryRuleInput = {
   minimumAccessLevelForPush?: InputMaybe<ContainerProtectionRepositoryRuleAccessLevel>;
   /** Full path of the project where a protection rule is located. */
   projectPath: Scalars["ID"]["input"];
-  /** Container repository path pattern protected by the protection rule. Must start with the project’s full path. For example: `my-project/*-prod-*`. Wildcard character `*` is allowed anywhere after the project’s full path. */
+  /** Container repository path pattern protected by the protection rule. Must start with the project's full path. For example: `my-project/*-prod-*`. Wildcard character `*` is allowed anywhere after the project's full path. */
   repositoryPathPattern: Scalars["String"]["input"];
 };
 
@@ -7042,15 +8929,21 @@ export type CreateContainerProtectionRepositoryRuleInput = {
 export type CreateCustomDashboardInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Dashboard layout/config. */
-  config: CustomDashboardConfigInput;
-  /** Dashboard description. */
+  /** Dashboard config, validated against the analytics dashboard JSON schema. */
+  config: Scalars["JSON"]["input"];
+  /**
+   * Dashboard description. Deprecated in GitLab 19.6: Use `config.description`.
+   * @deprecated Use `config.description`. Deprecated in GitLab 19.6.
+   */
   description?: InputMaybe<Scalars["String"]["input"]>;
-  /** Dashboard name. */
-  name: Scalars["String"]["input"];
+  /**
+   * Dashboard name. Deprecated in GitLab 19.6: Use `config.title`.
+   * @deprecated Use `config.title`. Deprecated in GitLab 19.6.
+   */
+  name?: InputMaybe<Scalars["String"]["input"]>;
   /** Namespace to scope the dashboard to. */
   namespaceId?: InputMaybe<Scalars["NamespaceID"]["input"]>;
-  /** Organization the dashboard belongs to. Defaults to the current organization if not provided. */
+  /** Organization the dashboard belongs to. Must be the current organization, which is used when not provided. */
   organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
 };
 
@@ -7072,7 +8965,7 @@ export type CreateDiffNoteInput = {
   body: Scalars["String"]["input"];
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Internal flag for a note. Default is false. */
+  /** Not supported for diff notes. Returns an error when true. */
   internal?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Global ID of the resource to add a note to. */
   noteableId: Scalars["NoteableID"]["input"];
@@ -7122,13 +9015,23 @@ export type CreateEpicInput = {
   title?: InputMaybe<Scalars["String"]["input"]>;
 };
 
+/** Autogenerated input type of CreateFunctionalVerificationWorkflow */
+export type CreateFunctionalVerificationWorkflowInput = {
+  /** Type of functional verification check to run. */
+  checkType: FunctionalVerificationCheckType;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the namespace to run the verification check against. */
+  fullPath: Scalars["ID"]["input"];
+};
+
 /** Autogenerated input type of CreateImageDiffNote */
 export type CreateImageDiffNoteInput = {
   /** Content of the note. */
   body: Scalars["String"]["input"];
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Internal flag for a note. Default is false. */
+  /** Not supported for diff notes. Returns an error when true. */
   internal?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Global ID of the resource to add a note to. */
   noteableId: Scalars["NoteableID"]["input"];
@@ -7229,7 +9132,7 @@ export type CreateLatestDiffNoteInput = {
   filePath: Scalars["String"]["input"];
   /** HEAD SHA of the merge request diff. The request fails if it does not match the current diff, guarding against commenting on a stale diff. */
   headSha: Scalars["String"]["input"];
-  /** Internal flag for a note. Default is false. */
+  /** Not supported for diff notes. Returns an error when true. */
   internal?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Line number on the new version of the file. Use alone for added lines, with oldLine for unchanged context lines. At least one of newLine or oldLine is required. */
   newLine?: InputMaybe<Scalars["Int"]["input"]>;
@@ -7355,194 +9258,6 @@ export type CreateValueStreamStageInput = {
   startEventLabelId?: InputMaybe<Scalars["LabelID"]["input"]>;
 };
 
-/** Configuration input for a custom analytics dashboard. */
-export type CustomDashboardConfigInput = {
-  /** Description of the dashboard. */
-  description?: InputMaybe<Scalars["String"]["input"]>;
-  /** Filter controls available on the dashboard. */
-  filters?: InputMaybe<CustomDashboardFiltersInput>;
-  /** Grid height display mode. */
-  gridHeight?: InputMaybe<CustomDashboardGridHeight>;
-  /** Panels to display on the dashboard. */
-  panels: Array<CustomDashboardPanelInput>;
-  /** Maturity status of the dashboard. */
-  status?: InputMaybe<CustomDashboardStatus>;
-  /** Display title of the dashboard. */
-  title: Scalars["String"]["input"];
-};
-
-/** Date range filter configuration for the dashboard. */
-export type CustomDashboardDateRangeFilterInput = {
-  /** Default selected date range option. */
-  defaultOption?: InputMaybe<CustomDashboardDateRangeOption>;
-  /** Whether the date range filter is enabled. */
-  enabled?: InputMaybe<Scalars["Boolean"]["input"]>;
-  /** Maximum number of days allowed in a custom range. */
-  numberOfDaysLimit?: InputMaybe<Scalars["Float"]["input"]>;
-  /** Preset date range options to display. */
-  options?: InputMaybe<Array<CustomDashboardDateRangeOption>>;
-};
-
-/** Preset date range options available for dashboard filters. */
-export enum CustomDashboardDateRangeOption {
-  /** Custom date range. */
-  Custom = "CUSTOM",
-  /** Last 7 days. */
-  Days_7 = "DAYS_7",
-  /** Last 30 days. */
-  Days_30 = "DAYS_30",
-  /** Last 60 days. */
-  Days_60 = "DAYS_60",
-  /** Last 90 days. */
-  Days_90 = "DAYS_90",
-  /** Last 180 days. */
-  Days_180 = "DAYS_180",
-  /** Last 365 days. */
-  Days_365 = "DAYS_365",
-  /** Current day. */
-  Today = "TODAY",
-}
-
-/** Toggleable dashboard-level filter. */
-export type CustomDashboardFilterInput = {
-  /** Whether the filter is enabled. */
-  enabled?: InputMaybe<Scalars["Boolean"]["input"]>;
-};
-
-/** Filtered search filter configuration for the dashboard. */
-export type CustomDashboardFilteredSearchFilterInput = {
-  /** Whether filtered search is enabled. */
-  enabled?: InputMaybe<Scalars["Boolean"]["input"]>;
-  /** Token options available in the filtered search. */
-  options?: InputMaybe<Array<CustomDashboardFilteredSearchFilterOptionInput>>;
-};
-
-/** Configuration for a single filtered search token. */
-export type CustomDashboardFilteredSearchFilterOptionInput = {
-  /** Maximum number of suggestions to display. */
-  maxSuggestions?: InputMaybe<Scalars["Float"]["input"]>;
-  /** Comparison operator for the token. */
-  operator?: InputMaybe<CustomDashboardFilteredSearchOperator>;
-  /** Token type for the filter option. */
-  token: CustomDashboardFilteredSearchToken;
-  /** Whether only one value can be selected for the token. */
-  unique?: InputMaybe<Scalars["Boolean"]["input"]>;
-};
-
-/** Comparison operators for filtered search tokens. */
-export enum CustomDashboardFilteredSearchOperator {
-  /** Matches the given value. */
-  Is = "IS",
-  /** Does not match the given value. */
-  IsNot = "IS_NOT",
-  /** Does not match any of the given values. */
-  IsNotOr = "IS_NOT_OR",
-}
-
-/** Token types available for filtered search. */
-export enum CustomDashboardFilteredSearchToken {
-  /** Filter by assignee. */
-  Assignee = "ASSIGNEE",
-  /** Filter by author. */
-  Author = "AUTHOR",
-  /** Filter by label. */
-  Label = "LABEL",
-  /** Filter by milestone. */
-  Milestone = "MILESTONE",
-  /** Filter by source branch. */
-  SourceBranch = "SOURCE_BRANCH",
-  /** Filter by target branch. */
-  TargetBranch = "TARGET_BRANCH",
-}
-
-/** Filter controls available on the dashboard. */
-export type CustomDashboardFiltersInput = {
-  /** Date range filter configuration. */
-  dateRange?: InputMaybe<CustomDashboardDateRangeFilterInput>;
-  /** Filter to exclude anonymous users from metrics. */
-  excludeAnonymousUsers?: InputMaybe<CustomDashboardFilterInput>;
-  /** Filtered search configuration. */
-  filteredSearch?: InputMaybe<CustomDashboardFilteredSearchFilterInput>;
-  /** Project filter configuration. */
-  projects?: InputMaybe<CustomDashboardFilterInput>;
-};
-
-/** Position and size of a panel within the dashboard grid. */
-export type CustomDashboardGridAttributesInput = {
-  /** Number of grid rows the panel spans. */
-  height: Scalars["Int"]["input"];
-  /** Maximum height the panel can be resized to. */
-  maxHeight?: InputMaybe<Scalars["Int"]["input"]>;
-  /** Maximum width the panel can be resized to. */
-  maxWidth?: InputMaybe<Scalars["Int"]["input"]>;
-  /** Minimum height the panel can be resized to. */
-  minHeight?: InputMaybe<Scalars["Int"]["input"]>;
-  /** Minimum width the panel can be resized to. */
-  minWidth?: InputMaybe<Scalars["Int"]["input"]>;
-  /** Number of grid columns the panel spans. */
-  width: Scalars["Int"]["input"];
-  /** Horizontal grid position of the panel. */
-  xPos?: InputMaybe<Scalars["Int"]["input"]>;
-  /** Vertical grid position of the panel. */
-  yPos?: InputMaybe<Scalars["Int"]["input"]>;
-};
-
-/** Grid height display mode for the dashboard. */
-export enum CustomDashboardGridHeight {
-  /** Compact grid height. */
-  Compact = "COMPACT",
-  /** Default grid height. */
-  Default = "DEFAULT",
-}
-
-/** Single panel within a custom dashboard. */
-export type CustomDashboardPanelInput = {
-  /** Grid position and size of the panel. */
-  gridAttributes: CustomDashboardGridAttributesInput;
-  /** Display options for the panel. */
-  options?: InputMaybe<CustomDashboardPanelOptionsInput>;
-  /** Query overrides applied to the visualization. */
-  queryOverrides?: InputMaybe<CustomDashboardQueryOverridesInput>;
-  /** Display title of the panel. */
-  title: Scalars["String"]["input"];
-  /** Tooltip for the panel. */
-  tooltip?: InputMaybe<CustomDashboardTooltipInput>;
-  /** ID of an existing visualization to render. */
-  visualization?: InputMaybe<Scalars["String"]["input"]>;
-  /** Inline visualization config object to render. */
-  visualizationConfig?: InputMaybe<Scalars["JSON"]["input"]>;
-};
-
-/** Display options for a dashboard panel. */
-export type CustomDashboardPanelOptionsInput = {
-  /** Number of decimal places to display for numeric values. */
-  decimalPlaces?: InputMaybe<Scalars["Int"]["input"]>;
-};
-
-/** Filters applied to the underlying visualization query. */
-export type CustomDashboardQueryFiltersInput = {
-  /** Metrics to exclude from the query. */
-  excludeMetrics?: InputMaybe<Array<Scalars["String"]["input"]>>;
-  /** Additional include filters. */
-  include?: InputMaybe<Array<Scalars["String"]["input"]>>;
-  /** Metrics to include in the query. */
-  includeMetrics?: InputMaybe<Array<Scalars["String"]["input"]>>;
-  /** Labels to filter by. */
-  labels?: InputMaybe<Array<Scalars["String"]["input"]>>;
-  /** Project topics to filter by. */
-  projectTopics?: InputMaybe<Array<Scalars["String"]["input"]>>;
-};
-
-/** Overrides applied to the visualization query at the panel level. */
-export type CustomDashboardQueryOverridesInput = {
-  /** Query filter overrides. */
-  filters?: InputMaybe<CustomDashboardQueryFiltersInput>;
-  /** Namespace override for the query. */
-  namespace?: InputMaybe<Scalars["String"]["input"]>;
-  /** Time dimension overrides for the query. */
-  timeDimensions?: InputMaybe<Scalars["JSON"]["input"]>;
-};
-
 /** Scope filter for custom dashboards */
 export enum CustomDashboardScope {
   /** Return all dashboards. */
@@ -7552,22 +9267,6 @@ export enum CustomDashboardScope {
   /** Return only user-created dashboards. */
   User = "USER",
 }
-
-/** Maturity status of the dashboard. */
-export enum CustomDashboardStatus {
-  /** Dashboard is in beta. */
-  Beta = "BETA",
-  /** Dashboard is experimental. */
-  Experiment = "EXPERIMENT",
-}
-
-/** Tooltip displayed on a dashboard panel. */
-export type CustomDashboardTooltipInput = {
-  /** Tooltip text. Must include %{linkStart} and %{linkEnd} if descriptionLink is set. */
-  description: Scalars["String"]["input"];
-  /** URI linked from within the tooltip description. */
-  descriptionLink?: InputMaybe<Scalars["String"]["input"]>;
-};
 
 /** Autogenerated input type of CustomFieldArchive */
 export type CustomFieldArchiveInput = {
@@ -7769,6 +9468,28 @@ export enum DailyUsageSort {
   DateAsc = "DATE_ASC",
   /** Date by descending order. */
   DateDesc = "DATE_DESC",
+}
+
+/** Outcome of a Sync of a DAP Software Factory configuration. */
+export enum DapFactorySyncStatus {
+  /** Sync stopped before applying the file. */
+  Failed = "FAILED",
+  /** Nothing was applied because the file is not valid. */
+  Invalid = "INVALID",
+  /** Some stages could not be applied, or Publish did not turn on flows. */
+  Partial = "PARTIAL",
+  /** Every stage was applied. */
+  Synced = "SYNCED",
+}
+
+/** Outcome of a triggers build of a Software Factory enabled in a project. */
+export enum DapFactoryTriggersBuildStatus {
+  /** Every trigger was built. */
+  Applied = "APPLIED",
+  /** Stopped before building any trigger. */
+  Failed = "FAILED",
+  /** Some triggers could not be built. */
+  Partial = "PARTIAL",
 }
 
 /** Autogenerated input type of DastOnDemandScanCreate */
@@ -8304,14 +10025,55 @@ export type DeleteUserCustomAttributeInput = {
   userId: Scalars["UserID"]["input"];
 };
 
+/** Autogenerated input type of DependencyFirewallEnable */
+export type DependencyFirewallEnableInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group to turn on the dependency firewall for. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** What the dependency firewall does for a top-level group. */
+export enum DependencyFirewallEnforcementState {
+  /** Dependency firewall enforces its rules. */
+  Enforcing = "ENFORCING",
+  /** Dependency firewall does not enforce its rules. */
+  Monitoring = "MONITORING",
+}
+
+/** Why the dependency firewall of a top-level group is monitoring instead of enforcing. */
+export enum DependencyFirewallMonitoringReason {
+  /** Credits were used up. */
+  CreditsExhausted = "CREDITS_EXHAUSTED",
+  /** Setting was turned off. */
+  ToggleOff = "TOGGLE_OFF",
+  /** Trial ended. */
+  TrialEnded = "TRIAL_ENDED",
+}
+
 /** Type of a dependency firewall policy rule. */
 export enum DependencyFirewallRuleType {
+  /**
+   * Rule matching on how recently a package version was released. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Age = "AGE",
   /** Rule matching on package licenses. */
   License = "LICENSE",
   /** Rule matching on packages flagged as malicious. */
   Malicious = "MALICIOUS",
-  /** Rule matching on package vulnerabilities. */
-  Vulnerability = "VULNERABILITY",
+  /** Rule matching on a package name and a version: exact, wildcard, or range. */
+  PackageVersion = "PACKAGE_VERSION",
+  /** Rule matching on vulnerability counts per severity level. */
+  RiskSeverity = "RISK_SEVERITY",
+}
+
+/** Whether the dependency firewall is turned on for a top-level group. */
+export enum DependencyFirewallStatus {
+  /** Dependency firewall is turned off. */
+  Off = "OFF",
+  /** Dependency firewall is turned on. */
+  On = "ON",
 }
 
 export enum DependencyProxyManifestStatus {
@@ -8625,8 +10387,13 @@ export enum DetailedMergeStatus {
   LockedPaths = "LOCKED_PATHS",
   /** Branch can be merged. */
   Mergeable = "MERGEABLE",
-  /** Merge request may not be merged until after the specified time. */
+  /** Merge request may not be merged outside the specified time frame. */
   MergeTime = "MERGE_TIME",
+  /**
+   * Merge request must have a Closes or Related link to a work item. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  MissingLinkedWorkItem = "MISSING_LINKED_WORK_ITEM",
   /** Merge request needs to be rebased. */
   NeedRebase = "NEED_REBASE",
   /** Merge request must be approved before merging. */
@@ -8780,6 +10547,14 @@ export enum DuoAvailability {
   NeverOn = "NEVER_ON",
 }
 
+/** Level of a review by GitLab Duo Code Review Flow. */
+export enum DuoCodeReviewLevel {
+  /** Lite review. */
+  Lite = "LITE",
+  /** Standard review. */
+  Standard = "STANDARD",
+}
+
 /** Input for Duo context exclusion settings */
 export type DuoContextExclusionSettingsInput = {
   /** List of rules for excluding files from Duo context. */
@@ -8794,6 +10569,20 @@ export enum DuoLicensedFeature {
   AiCatalog = "AI_CATALOG",
   /** AI features. */
   AiFeatures = "AI_FEATURES",
+}
+
+/** Kind of a message in a GitLab Duo Agent Platform session chat log. */
+export enum DuoMessageKind {
+  /** Prompt the user sent, including the goal a flow was started with. */
+  Prompt = "PROMPT",
+  /** Response from the agent, including requests for approval and clarification questions. */
+  Response = "RESPONSE",
+  /** Intermediate step: a delegation to a subagent or a system message. */
+  Step = "STEP",
+  /** Tool call. */
+  Tool = "TOOL",
+  /** Message type the classifier does not recognize yet. */
+  Unknown = "UNKNOWN",
 }
 
 /** Autogenerated input type of DuoSettingsUpdate */
@@ -8812,6 +10601,18 @@ export type DuoSettingsUpdateInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 19.0.
    */
   allowProjectExtension?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Indicates whether Auto model routing is turned on for Duo Developer. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  autoModelRoutingEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * OAuth application that GitLab recognizes as Claude in the organization. Set to `null` to clear it. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  claudeOauthApplicationId?: InputMaybe<
+    Scalars["AuthnOauthApplicationID"]["input"]
+  >;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** URL for the local Duo Agent Platform service. */
@@ -8823,6 +10624,11 @@ export type DuoSettingsUpdateInput = {
   duoCliEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Indicates whether GitLab Duo Core features are enabled. */
   duoCoreFeaturesEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Indicates whether project memory is allowed for the instance. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  duoProjectMemoryEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
    * Whether to include recommended domains in the network access allowlist. Introduced in GitLab 19.0: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.0.
@@ -8848,10 +10654,17 @@ export type DuoSettingsUpdateInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 18.7.
    */
   minimumAccessLevelManage?: InputMaybe<AccessLevelEnum>;
+  /** Indicates whether flows that run on GitLab Runner fail when the execution environment sandbox is unavailable, instead of running without it. */
+  requireSandbox?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Whether to use secure transport (TLS) for the local Duo Agent Platform service. */
   selfHostedDuoAgentPlatformServiceSecure?: InputMaybe<
     Scalars["Boolean"]["input"]
   >;
+  /**
+   * Indicates whether web search is allowed in GitLab Duo Chat. Applies to GitLab Self-Managed and GitLab Dedicated only. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  webSearchEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
 };
 
 /** Autogenerated input type of DuoUserFeedback */
@@ -8863,6 +10676,56 @@ export type DuoUserFeedbackInput = {
   /** Tracking event data. */
   trackingEvent?: InputMaybe<TrackingEventInput>;
 };
+
+/** System note about what happened during a GitLab Duo Agent Platform session. */
+export enum DuoWorkflowAgentSessionAction {
+  /** Session completed. */
+  Completed = "COMPLETED",
+  /** Session failed. */
+  Failed = "FAILED",
+  /** Session started. */
+  Started = "STARTED",
+  /** Session stopped. */
+  Stopped = "STOPPED",
+}
+
+/** Reason a GitLab Duo Agent Platform session was failed. */
+export enum DuoWorkflowDropReason {
+  /** The session was failed with the reason `api_reported`. */
+  ApiReported = "API_REPORTED",
+  /** The session was failed with the reason `compute_minutes_used_up`. */
+  ComputeMinutesUsedUp = "COMPUTE_MINUTES_USED_UP",
+  /** The session was failed with the reason `could_not_prepare_session`. */
+  CouldNotPrepareSession = "COULD_NOT_PREPARE_SESSION",
+  /** The session was failed with the reason `job_failed`. */
+  JobFailed = "JOB_FAILED",
+  /** The session was failed with the reason `no_activity`. */
+  NoActivity = "NO_ACTIVITY",
+  /** The session was failed with the reason `no_status_reported`. */
+  NoStatusReported = "NO_STATUS_REPORTED",
+  /** The session was failed with the reason `preconditions_not_met`. */
+  PreconditionsNotMet = "PRECONDITIONS_NOT_MET",
+  /** The session was failed with the reason `start_failed`. */
+  StartFailed = "START_FAILED",
+  /** The session was failed with the reason `token_rejected`. */
+  TokenRejected = "TOKEN_REJECTED",
+  /** The session was failed with the reason `tool_rules_unavailable`. */
+  ToolRulesUnavailable = "TOOL_RULES_UNAVAILABLE",
+  /** The session was failed with the reason `workload_not_created`. */
+  WorkloadNotCreated = "WORKLOAD_NOT_CREATED",
+}
+
+/** Category of why a GitLab Duo Agent Platform session failed. */
+export enum DuoWorkflowFailureCategory {
+  /** Session started and stopped part way, for example at a step limit. */
+  StoppedPartWay = "STOPPED_PART_WAY",
+  /** Temporary cause, for example a timeout. */
+  Transient = "TRANSIENT",
+  /** Unknown cause. */
+  Unknown = "UNKNOWN",
+  /** Cause the user can fix, for example no runner. */
+  UserFixable = "USER_FIXABLE",
+}
 
 /** Type of link between a GitLab Duo Agent Platform session and a merge request. */
 export enum DuoWorkflowMergeRequestLinkType {
@@ -8876,6 +10739,16 @@ export enum DuoWorkflowMergeRequestLinkType {
 export enum DuoWorkflowNoteLinkType {
   /** Link of type `created` between a session and a note. */
   Created = "CREATED",
+  /** Link of type `session_event` between a session and a note. */
+  SessionEvent = "SESSION_EVENT",
+  /** Link of type `triggered` between a session and a note. */
+  Triggered = "TRIGGERED",
+}
+
+/** Type of link between a GitLab Duo Agent Platform session and a pipeline. */
+export enum DuoWorkflowPipelineLinkType {
+  /** Link of type `source` between a session and a pipeline. */
+  Source = "SOURCE",
 }
 
 /** Negated filter arguments for Duo Agent Platform session artifacts. */
@@ -8888,41 +10761,91 @@ export type DuoWorkflowSessionArtifactNegatedFilterInput = {
   workflowDefinition?: InputMaybe<Scalars["String"]["input"]>;
 };
 
+/** Where a Duo Workflow session was initiated from. */
+export enum DuoWorkflowSourceType {
+  /** Session initiated from migrating CI/CD variables to GitLab Secrets Manager. */
+  CiVariablesMigration = "CI_VARIABLES_MIGRATION",
+  /** Session initiated from converting a CI pipeline to GitLab CI. */
+  ConvertPlatformCiPipeline = "CONVERT_PLATFORM_CI_PIPELINE",
+  /** Session initiated from GitLab Duo CLI over ACP. */
+  DuoCliAcp = "DUO_CLI_ACP",
+  /** Session initiated from GitLab Duo CLI in interactive mode. */
+  DuoCliInteractive = "DUO_CLI_INTERACTIVE",
+  /** Session initiated from GitLab Duo CLI in run mode. */
+  DuoCliRun = "DUO_CLI_RUN",
+  /** Session initiated from fixing a failed pipeline. */
+  FixPipeline = "FIX_PIPELINE",
+  /** Session initiated by a flow trigger. */
+  FlowTrigger = "FLOW_TRIGGER",
+  /** Session initiated from an IDE extension. */
+  IdeExtension = "IDE_EXTENSION",
+  /** Session initiated from MCP. */
+  Mcp = "MCP",
+  /** Session initiated from resolving a merge request conflict. */
+  MergeRequestCodeConflict = "MERGE_REQUEST_CODE_CONFLICT",
+  /** Session initiated from bumping a dependency on a merge request. */
+  MergeRequestDependencyBump = "MERGE_REQUEST_DEPENDENCY_BUMP",
+  /** Session initiated from fixing a failed pipeline on a merge request. */
+  MergeRequestFixPipeline = "MERGE_REQUEST_FIX_PIPELINE",
+  /** Session initiated from resolving a discussion on a merge request. */
+  MergeRequestResolveDiscussion = "MERGE_REQUEST_RESOLVE_DISCUSSION",
+  /** Session initiated from GitLab Duo Chat in the GitLab Mobile app. */
+  MobileChat = "MOBILE_CHAT",
+  /** Session initiated from Slack. */
+  Slack = "SLACK",
+  /** Session initiated from rotating a leaked token found by a vulnerability. */
+  VulnerabilityLeakedTokenRotation = "VULNERABILITY_LEAKED_TOKEN_ROTATION",
+  /** Session initiated from a vulnerability management flow. */
+  VulnerabilityManagement = "VULNERABILITY_MANAGEMENT",
+  /** Session initiated from GitLab Duo Chat in the web UI. */
+  WebChat = "WEB_CHAT",
+  /** Session initiated from creating a merge request from an existing workplan for a work item. */
+  WorkItemPlanToMergeRequest = "WORK_ITEM_PLAN_TO_MERGE_REQUEST",
+  /** Session initiated from creating a merge request from a work item. */
+  WorkItemToMergeRequest = "WORK_ITEM_TO_MERGE_REQUEST",
+  /** Session initiated from updating the implementation of a work item. */
+  WorkItemUpdateImplementation = "WORK_ITEM_UPDATE_IMPLEMENTATION",
+  /** Session initiated from generating a workplan for a work item. */
+  WorkItemWorkplan = "WORK_ITEM_WORKPLAN",
+}
+
 /** The status of the workflow. */
 export enum DuoWorkflowStatus {
-  /** The workflow is created. */
+  /** Session is created, and the agent has not started yet. */
   Created = "CREATED",
-  /** The workflow is failed. */
+  /** Session ended with an error. */
   Failed = "FAILED",
-  /** The workflow is finished. */
+  /** Agent completed its work, and the session ended. */
   Finished = "FINISHED",
-  /** The workflow is input_required. */
+  /** Agent answered, and the session can be continued. The session did not end, is not waiting for a user, and has no error. */
+  Idle = "IDLE",
+  /** Agent waits for a message from a user: the answer to its question, or the next message in a chat. */
   InputRequired = "INPUT_REQUIRED",
-  /** The workflow is paused. */
+  /** Session is paused, and does not continue until it is resumed. */
   Paused = "PAUSED",
-  /** The workflow is plan_approval_required. */
+  /** Agent waits for a user to approve its plan. */
   PlanApprovalRequired = "PLAN_APPROVAL_REQUIRED",
-  /** The workflow is running. */
+  /** Agent is working. */
   Running = "RUNNING",
-  /** The workflow is stopped. */
+  /** Session was stopped before it finished, for example because a user canceled it. */
   Stopped = "STOPPED",
-  /** The workflow is tool_call_approval_required. */
+  /** Agent waits for a user to approve a tool call. */
   ToolCallApprovalRequired = "TOOL_CALL_APPROVAL_REQUIRED",
 }
 
 /** The status group of the flow session. */
 export enum DuoWorkflowStatusGroup {
-  /** Flow sessions with a status group of active. */
+  /** Agent is working, or is about to start. Statuses: `CREATED` and `RUNNING`. */
   Active = "ACTIVE",
-  /** Flow sessions with a status group of awaiting_input. */
+  /** Session waits for a user to answer or approve. Statuses: `INPUT_REQUIRED`, `PLAN_APPROVAL_REQUIRED`, and `TOOL_CALL_APPROVAL_REQUIRED`. */
   AwaitingInput = "AWAITING_INPUT",
-  /** Flow sessions with a status group of canceled. */
+  /** Session was stopped before it finished. Status: `STOPPED`. */
   Canceled = "CANCELED",
-  /** Flow sessions with a status group of completed. */
+  /** Agent answered or completed its work. Statuses: `FINISHED` and `IDLE`. */
   Completed = "COMPLETED",
-  /** Flow sessions with a status group of failed. */
+  /** Session ended with an error. Status: `FAILED`. */
   Failed = "FAILED",
-  /** Flow sessions with a status group of paused. */
+  /** Session is paused. Status: `PAUSED`. */
   Paused = "PAUSED",
 }
 
@@ -8964,12 +10887,40 @@ export enum DuoWorkflowToolCallApprovalSource {
   UserExplicit = "USER_EXPLICIT",
 }
 
+/** Kind of initiator that started a Duo Workflow session. */
+export enum DuoWorkflowTriggerSource {
+  /** Session started by another session. */
+  Flow = "FLOW",
+  /** Session started by a user action. */
+  Human = "HUMAN",
+  /** Session started by a flow schedule. */
+  Scheduled = "SCHEDULED",
+  /** Session started by the system without a user. */
+  System = "SYSTEM",
+  /** Session started by a functional verification check. */
+  Verification = "VERIFICATION",
+}
+
 /** Type of link between a GitLab Duo Agent Platform session and a work item. */
 export enum DuoWorkflowWorkItemLinkType {
   /** Link of type `created` between a session and a work item. */
   Created = "CREATED",
   /** Link of type `source` between a session and a work item. */
   Source = "SOURCE",
+}
+
+/** Type of link between two GitLab Duo Agent Platform sessions. */
+export enum DuoWorkflowWorkflowLinkType {
+  /** Link of type `source` between a session and another session. */
+  Source = "SOURCE",
+}
+
+/** Where a model used by GitLab Duo Agent Platform flows is hosted. */
+export enum DuoWorkflowsModelHosting {
+  /** Model served through GitLab-managed infrastructure. */
+  Gitlab = "GITLAB",
+  /** Model configured as a self-hosted model on the instance. */
+  SelfHosted = "SELF_HOSTED",
 }
 
 /** Values for sorting Duo Workflows. */
@@ -9017,6 +10968,22 @@ export type EchoCreateInput = {
   /** Messages to return to the user. */
   messages?: InputMaybe<Array<Scalars["String"]["input"]>>;
 };
+
+/** Default skin tone for emoji that have skin tone variants. */
+export enum EmojiSkinTone {
+  /** Dark skin tone. */
+  Dark = "DARK",
+  /** No skin tone. Emoji keep their default yellow. */
+  Default = "DEFAULT",
+  /** Light skin tone. */
+  Light = "LIGHT",
+  /** Medium skin tone. */
+  Medium = "MEDIUM",
+  /** Medium-dark skin tone. */
+  MediumDark = "MEDIUM_DARK",
+  /** Medium-light skin tone. */
+  MediumLight = "MEDIUM_LIGHT",
+}
 
 /** Autogenerated input type of EnableDevopsAdoptionNamespace */
 export type EnableDevopsAdoptionNamespaceInput = {
@@ -9512,6 +11479,13 @@ export type ExternalAuditEventDestinationUpdateInput = {
   name?: InputMaybe<Scalars["String"]["input"]>;
 };
 
+export type FindingCustomRiskScoresSetInput = {
+  /** UUID of the vulnerability finding. */
+  findingUuid: Scalars["String"]["input"];
+  /** Custom risk score for the finding, from 0.0 to 100.0. Rounded to one decimal place. Pass null to remove. */
+  riskScore?: InputMaybe<Scalars["Float"]["input"]>;
+};
+
 export type FindingDueDatesSetInput = {
   /** Due date for the finding. Pass null to remove. */
   dueDate?: InputMaybe<Scalars["Date"]["input"]>;
@@ -9543,6 +11517,24 @@ export enum FlowTypeSort {
   UsersCountAsc = "USERS_COUNT_ASC",
   /** Sort by unique users count in descending order. */
   UsersCountDesc = "USERS_COUNT_DESC",
+}
+
+/** Type of functional verification check. */
+export enum FunctionalVerificationCheckType {
+  /** Agentic Chat check. */
+  AgenticChat = "AGENTIC_CHAT",
+}
+
+/** State of a GitLab Duo Agent Platform functional verification check. */
+export enum FunctionalVerificationState {
+  /** Verification run finished but failed. */
+  Failed = "FAILED",
+  /** No verification run has been started yet. */
+  NotRun = "NOT_RUN",
+  /** Verification run finished successfully. */
+  Passed = "PASSED",
+  /** Verification run is in progress. */
+  Running = "RUNNING",
 }
 
 /** Action to trigger on multiple Geo registries */
@@ -9593,8 +11585,6 @@ export enum GeoRegistryClass {
   AbuseReportUploadRegistry = "ABUSE_REPORT_UPLOAD_REGISTRY",
   /** Geo::AchievementUploadRegistry registry class */
   AchievementUploadRegistry = "ACHIEVEMENT_UPLOAD_REGISTRY",
-  /** Geo::AiVectorizableFileUploadRegistry registry class */
-  AiVectorizableFileUploadRegistry = "AI_VECTORIZABLE_FILE_UPLOAD_REGISTRY",
   /** Geo::AlertManagementMetricImageUploadRegistry registry class */
   AlertManagementMetricImageUploadRegistry = "ALERT_MANAGEMENT_METRIC_IMAGE_UPLOAD_REGISTRY",
   /** Geo::AppearanceUploadRegistry registry class */
@@ -9617,6 +11607,8 @@ export enum GeoRegistryClass {
   DesignManagementActionUploadRegistry = "DESIGN_MANAGEMENT_ACTION_UPLOAD_REGISTRY",
   /** Geo::DesignManagementRepositoryRegistry registry class */
   DesignManagementRepositoryRegistry = "DESIGN_MANAGEMENT_REPOSITORY_REGISTRY",
+  /** Geo::DuoWorkflowsSessionFileRegistry registry class */
+  DuoWorkflowsSessionFileRegistry = "DUO_WORKFLOWS_SESSION_FILE_REGISTRY",
   /** Geo::GroupUploadRegistry registry class */
   GroupUploadRegistry = "GROUP_UPLOAD_REGISTRY",
   /** Geo::GroupWikiRepositoryRegistry registry class */
@@ -9663,7 +11655,10 @@ export enum GeoRegistryClass {
   SupplyChainAttestationRegistry = "SUPPLY_CHAIN_ATTESTATION_REGISTRY",
   /** Geo::TerraformStateVersionRegistry registry class */
   TerraformStateVersionRegistry = "TERRAFORM_STATE_VERSION_REGISTRY",
-  /** Geo::UploadRegistry registry class */
+  /**
+   * Geo::UploadRegistry registry class. Deprecated in GitLab 19.7: Use the registry class for each upload type, such as `PROJECT_UPLOAD_REGISTRY`.
+   * @deprecated Use the registry class for each upload type, such as `PROJECT_UPLOAD_REGISTRY`. Deprecated in GitLab 19.7.
+   */
   UploadRegistry = "UPLOAD_REGISTRY",
   /** Geo::UserPermissionExportUploadUploadRegistry registry class */
   UserPermissionExportUploadUploadRegistry = "USER_PERMISSION_EXPORT_UPLOAD_UPLOAD_REGISTRY",
@@ -9677,6 +11672,16 @@ export enum GeoRegistryClass {
   VulnerabilityExportUploadRegistry = "VULNERABILITY_EXPORT_UPLOAD_REGISTRY",
   /** Geo::VulnerabilityRemediationUploadRegistry registry class */
   VulnerabilityRemediationUploadRegistry = "VULNERABILITY_REMEDIATION_UPLOAD_REGISTRY",
+}
+
+/** Type of a link related to the model record of a Geo registry */
+export enum GeoRegistryLinkType {
+  /** Documentation of the record's feature. */
+  ModelDocs = "MODEL_DOCS",
+  /** Geo troubleshooting documentation. */
+  Troubleshooting = "TROUBLESHOOTING",
+  /** Page of the resource that owns the record. */
+  ViewModel = "VIEW_MODEL",
 }
 
 /** Values for sorting Geo registries */
@@ -9703,10 +11708,40 @@ export type GitlabSubscriptionActivateInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
 };
 
-/** Type of budget cap that caused a user to be blocked */
+/** Reason a user could not be added to a spend profile. */
+export enum GitlabSubscriptionSpendProfileMemberErrorReason {
+  /** User ID is not valid. */
+  InvalidEntityId = "INVALID_ENTITY_ID",
+  /** User is in another spend profile. Pass `moveFromOtherProfiles: true` to move them. */
+  InOtherSpendProfile = "IN_OTHER_SPEND_PROFILE",
+  /** Other reason. See `message` for details. */
+  Other = "OTHER",
+}
+
+/** Reason a user is blocked from using GitLab Credits */
 export enum GitlabSubscriptionUsageBlockedCapType {
+  /**
+   * Blocked by the flat per-user daily cap. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  DailyFlatUserCap = "DAILY_FLAT_USER_CAP",
+  /**
+   * Blocked by a per-user daily override cap. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  DailyUserOverrideCap = "DAILY_USER_OVERRIDE_CAP",
   /** Blocked by the flat per-user cap. */
   FlatUserCap = "FLAT_USER_CAP",
+  /**
+   * Blocked because the user used all their included credits for the month. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  IncludedCreditsExhausted = "INCLUDED_CREDITS_EXHAUSTED",
+  /**
+   * Blocked by the shared cap of the user's spend profile. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  SpendProfileSharedCap = "SPEND_PROFILE_SHARED_CAP",
   /** Blocked by a per-user override cap. */
   UserOverrideCap = "USER_OVERRIDE_CAP",
 }
@@ -9867,6 +11902,168 @@ export type GoogleCloudNodePoolLabel = {
   /** Value of the label. */
   value: Scalars["String"]["input"];
 };
+
+/** Autogenerated input type of GovernPolicyCreate */
+export type GovernPolicyCreateInput = {
+  /** Actions the policy takes. No more than 1000 actions. */
+  actions?: InputMaybe<Array<Scalars["JSON"]["input"]>>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Description of the policy. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the group whose policy store to use. Exactly one of `organizationId` or `groupPath` is required. */
+  groupPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /** Lifecycle state of the policy. */
+  lifecycleState?: InputMaybe<Scalars["String"]["input"]>;
+  /** Enforcement mode of the policy. */
+  mode?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the policy. */
+  name: Scalars["String"]["input"];
+  /** Global ID of the organization whose policy store to use. Exactly one of `organizationId` or `groupPath` is required. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+  /** Authored scope of the policy. Mutually exclusive with scopeRego. */
+  policyScope?: InputMaybe<Scalars["JSON"]["input"]>;
+  /** Rules of the policy, at least one. No more than 1000 rules. */
+  rules: Array<Scalars["JSON"]["input"]>;
+  /** Rego expression scoping the policy. Mutually exclusive with policyScope. */
+  scopeRego?: InputMaybe<Scalars["String"]["input"]>;
+  /** Trigger the policy responds to. */
+  triggerType: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of GovernPolicyDelete */
+export type GovernPolicyDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the group whose policy store to use. Exactly one of `organizationId` or `groupPath` is required. */
+  groupPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /** ID of the policy to delete. */
+  id: Scalars["String"]["input"];
+  /** Global ID of the organization whose policy store to use. Exactly one of `organizationId` or `groupPath` is required. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+};
+
+/** Enforcement mode of the policy at the time of an evaluation. */
+export enum GovernPolicyEvaluationMode {
+  /** Policy was in `audit` mode when it was evaluated. */
+  Audit = "AUDIT",
+  /** Policy was in `enforce` mode when it was evaluated. */
+  Enforce = "ENFORCE",
+  /** Policy was in `warn` mode when it was evaluated. */
+  Warn = "WARN",
+}
+
+/** Trigger that started a policy evaluation. */
+export enum GovernPolicyEvaluationTriggerType {
+  /** Evaluation was triggered by the `ai_agent.before_tool_call` operation. */
+  AiAgentBeforeToolCall = "AI_AGENT_BEFORE_TOOL_CALL",
+  /** Evaluation was triggered by the `deployment_promoted` operation. */
+  DeploymentPromoted = "DEPLOYMENT_PROMOTED",
+  /** Evaluation was triggered by the `deployment_requested` operation. */
+  DeploymentRequested = "DEPLOYMENT_REQUESTED",
+  /** Evaluation was triggered by the `environment_advanced` operation. */
+  EnvironmentAdvanced = "ENVIRONMENT_ADVANCED",
+  /** Evaluation was triggered by the `project.after_create` operation. */
+  ProjectAfterCreate = "PROJECT_AFTER_CREATE",
+  /** Evaluation was triggered by the `project.after_transfer` operation. */
+  ProjectAfterTransfer = "PROJECT_AFTER_TRANSFER",
+  /** Evaluation was triggered by the `project.before_settings_update` operation. */
+  ProjectBeforeSettingsUpdate = "PROJECT_BEFORE_SETTINGS_UPDATE",
+  /** Evaluation was triggered by the `project.scheduled_settings_drift_check` operation. */
+  ProjectScheduledSettingsDriftCheck = "PROJECT_SCHEDULED_SETTINGS_DRIFT_CHECK",
+}
+
+/** Verdict a policy evaluation produced. */
+export enum GovernPolicyEvaluationVerdict {
+  /** Evaluation produced a `allow` verdict. */
+  Allow = "ALLOW",
+  /** Evaluation produced a `deny` verdict. */
+  Deny = "DENY",
+  /** Evaluation produced a `require_approval` verdict. */
+  RequireApproval = "REQUIRE_APPROVAL",
+}
+
+/** Reason the impact of a saved policy cannot be analyzed. */
+export enum GovernPolicyImpactUnavailableReason {
+  /** Scope declares an inclusion that names nothing. */
+  EmptyScope = "EMPTY_SCOPE",
+  /** Rules mix several kinds. */
+  MixedRuleTypes = "MIXED_RULE_TYPES",
+  /** Scope combines several inclusion dimensions without matching any of them. */
+  MultiDimensionScope = "MULTI_DIMENSION_SCOPE",
+  /** Scope is written in Rego. */
+  RegoScope = "REGO_SCOPE",
+  /** Scope uses security attributes. */
+  SecurityAttributeScope = "SECURITY_ATTRIBUTE_SCOPE",
+  /** Rules are not setting validation rules. Other rule kinds need the policy engine. */
+  UnsupportedRuleType = "UNSUPPORTED_RULE_TYPE",
+  /** Policy was saved without violation details for its rules. */
+  ViolationDetailsUnavailable = "VIOLATION_DETAILS_UNAVAILABLE",
+}
+
+/** Lifecycle states to list Policy Store policies by. */
+export enum GovernPolicyLifecycleStateFilter {
+  /** Only `active` policies. */
+  Active = "ACTIVE",
+  /** Policies in every lifecycle state. */
+  All = "ALL",
+  /** Only `disabled` policies. */
+  Disabled = "DISABLED",
+}
+
+/** Autogenerated input type of GovernPolicyUpdate */
+export type GovernPolicyUpdateInput = {
+  /** Actions the policy takes. No more than 1000 actions. */
+  actions?: InputMaybe<Array<Scalars["JSON"]["input"]>>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Description of the policy. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the group whose policy store to use. Exactly one of `organizationId` or `groupPath` is required. */
+  groupPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /** Lifecycle state of the policy. */
+  lifecycleState?: InputMaybe<Scalars["String"]["input"]>;
+  /** Enforcement mode of the policy. */
+  mode?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the policy. */
+  name?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the organization whose policy store to use. Exactly one of `organizationId` or `groupPath` is required. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+  /** ID of the policy. */
+  policyId: Scalars["String"]["input"];
+  /** Authored scope of the policy. Mutually exclusive with scopeRego. */
+  policyScope?: InputMaybe<Scalars["JSON"]["input"]>;
+  /** Rules of the policy, at least one when supplied. No more than 1000 rules. */
+  rules?: InputMaybe<Array<Scalars["JSON"]["input"]>>;
+  /** Rego expression scoping the policy. Mutually exclusive with policyScope. */
+  scopeRego?: InputMaybe<Scalars["String"]["input"]>;
+  /** Trigger the policy responds to. */
+  triggerType?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** How policies in the policy store govern a project setting. */
+export enum GovernSettingPreviewState {
+  /**
+   * Enforced policy blocks a settings change that leaves the setting noncompliant. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Locked = "LOCKED",
+  /**
+   * Enforced policy checks the setting but does not block a settings change. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Monitored = "MONITORED",
+  /**
+   * Policy could not be evaluated. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Undecided = "UNDECIDED",
+  /**
+   * Policy in warn mode flags a noncompliant value. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  Warn = "WARN",
+}
 
 /** Attributes for a granular scope of an access token. */
 export type GranularScopeInput = {
@@ -10113,7 +12310,7 @@ export type GroupSecretsPermissionUpdateInput = {
   expiredAt?: InputMaybe<Scalars["ISO8601Date"]["input"]>;
   /** Group to which the permissions are added. */
   groupPath: Scalars["ID"]["input"];
-  /** User/MemberRole/Role/Group that is provided access. */
+  /** User/MemberRole/Role that is provided access. */
   principal: PrincipalInput;
 };
 
@@ -10161,12 +12358,34 @@ export type GroupUpdateInput = {
    */
   aiAuditEventsStorageEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
+   * Indicates whether the AI Governance dashboard for GitLab Duo Agent Platform is turned on for the group. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  aiGovernanceDapDashboardEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Indicates whether the AI Governance dashboard for external agents is turned on for the group. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  aiGovernanceExternalAgentsDashboardEnabled?: InputMaybe<
+    Scalars["Boolean"]["input"]
+  >;
+  /**
+   * Indicates whether MCP auditing is turned on for the group. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  aiGovernanceMcpAuditingEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
    * Indicates whether built-in project templates are available for new projects in the group. Introduced in GitLab 19.0: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.0.
    */
   builtInProjectTemplatesEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Indicates whether Duo Agent Platform auto mode is enabled for the group. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  duoAutoModeEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
    * Indicates whether GitLab Duo features are enabled for the group. Introduced in GitLab 16.10: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 16.10.
@@ -10180,10 +12399,32 @@ export type GroupUpdateInput = {
    */
   lockAiAuditEventsStorageEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
+   * Indicates whether the `aiGovernanceDapDashboardEnabled` setting is enforced for all subgroups and projects. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  lockAiGovernanceDapDashboardEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Indicates whether the `aiGovernanceExternalAgentsDashboardEnabled` setting is enforced for all subgroups and projects. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  lockAiGovernanceExternalAgentsDashboardEnabled?: InputMaybe<
+    Scalars["Boolean"]["input"]
+  >;
+  /**
+   * Indicates whether the `aiGovernanceMcpAuditingEnabled` setting is enforced for all subgroups and projects. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  lockAiGovernanceMcpAuditingEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
    * Indicates if the built-in project templates enabled setting is enforced for all subgroups. Introduced in GitLab 19.0: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.0.
    */
   lockBuiltInProjectTemplatesEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Indicates if the Duo Agent Platform auto mode setting is enforced for all subgroups. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  lockDuoAutoModeEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
    * Indicates if the GitLab Duo features enabled setting is enforced for all subgroups. Introduced in GitLab 16.10: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 16.10.
@@ -10400,6 +12641,14 @@ export type ImportSourceUserRetryFailedReassignmentInput = {
   id: Scalars["ImportSourceUserID"]["input"];
 };
 
+/** Autogenerated input type of ImportSourceUserRevoke */
+export type ImportSourceUserRevokeInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the mapping of a user on source instance to a user on destination instance. */
+  id: Scalars["ImportSourceUserID"]["input"];
+};
+
 export enum ImportSourceUserStatus {
   /** An import source user mapping that is awaiting approval. */
   AwaitingApproval = "AWAITING_APPROVAL",
@@ -10415,6 +12664,8 @@ export enum ImportSourceUserStatus {
   ReassignmentInProgress = "REASSIGNMENT_IN_PROGRESS",
   /** An import source user mapping that is rejected. */
   Rejected = "REJECTED",
+  /** An import source user mapping that is revoked. */
+  Revoked = "REVOKED",
 }
 
 /** Autogenerated input type of ImportSourceUserUndoKeepAsPlaceholder */
@@ -11066,7 +13317,7 @@ export type IterationCadenceCreateInput = {
   iterationsInAdvance?: InputMaybe<Scalars["Int"]["input"]>;
   /** Whether the iteration cadence should roll over issues to the next iteration or not. */
   rollOver?: InputMaybe<Scalars["Boolean"]["input"]>;
-  /** Timestamp of the automation start date. */
+  /** Automation start date. */
   startDate?: InputMaybe<Scalars["Time"]["input"]>;
   /** Title of the iteration cadence. */
   title?: InputMaybe<Scalars["String"]["input"]>;
@@ -11098,7 +13349,7 @@ export type IterationCadenceUpdateInput = {
   iterationsInAdvance?: InputMaybe<Scalars["Int"]["input"]>;
   /** Whether the iteration cadence should roll over issues to the next iteration or not. */
   rollOver?: InputMaybe<Scalars["Boolean"]["input"]>;
-  /** Timestamp of the automation start date. */
+  /** Automation start date. */
   startDate?: InputMaybe<Scalars["Time"]["input"]>;
   /** Title of the iteration cadence. */
   title?: InputMaybe<Scalars["String"]["input"]>;
@@ -11425,6 +13676,8 @@ export enum LicensedFeature {
   BranchRuleSquashOptions = "BRANCH_RULE_SQUASH_OPTIONS",
   /** Built in project templates enabled feature. */
   BuiltInProjectTemplatesEnabled = "BUILT_IN_PROJECT_TEMPLATES_ENABLED",
+  /** Business logic feature. */
+  BusinessLogic = "BUSINESS_LOGIC",
   /** Ci cd catalog publish restriction feature. */
   CiCdCatalogPublishRestriction = "CI_CD_CATALOG_PUBLISH_RESTRICTION",
   /** Ci cd projects feature. */
@@ -11433,6 +13686,8 @@ export enum LicensedFeature {
   CiComponentUsagesInProjects = "CI_COMPONENT_USAGES_IN_PROJECTS",
   /** Ci job analytics for projects feature. */
   CiJobAnalyticsForProjects = "CI_JOB_ANALYTICS_FOR_PROJECTS",
+  /** Ci parallel test balancing feature. */
+  CiParallelTestBalancing = "CI_PARALLEL_TEST_BALANCING",
   /** Ci pipeline cancellation restrictions feature. */
   CiPipelineCancellationRestrictions = "CI_PIPELINE_CANCELLATION_RESTRICTIONS",
   /** Ci project subscriptions feature. */
@@ -11571,6 +13826,8 @@ export enum LicensedFeature {
   GenerateTestFile = "GENERATE_TEST_FILE",
   /** Generic alert fingerprinting feature. */
   GenericAlertFingerprinting = "GENERIC_ALERT_FINGERPRINTING",
+  /** Github continuous sync feature. */
+  GithubContinuousSync = "GITHUB_CONTINUOUS_SYNC",
   /** Github integration feature. */
   GithubIntegration = "GITHUB_INTEGRATION",
   /** Git two factor enforcement feature. */
@@ -11675,8 +13932,6 @@ export enum LicensedFeature {
   MaintenanceMode = "MAINTENANCE_MODE",
   /** Mcp server feature. */
   McpServer = "MCP_SERVER",
-  /** Measure comment temperature feature. */
-  MeasureCommentTemperature = "MEASURE_COMMENT_TEMPERATURE",
   /** Member lock feature. */
   MemberLock = "MEMBER_LOCK",
   /** Merge pipelines feature. */
@@ -11813,6 +14068,8 @@ export enum LicensedFeature {
   SecretDetectionValidityChecks = "SECRET_DETECTION_VALIDITY_CHECKS",
   /** Secret push protection feature. */
   SecretPushProtection = "SECRET_PUSH_PROTECTION",
+  /** Secret scanning for source code feature. */
+  SecretScanningForSourceCode = "SECRET_SCANNING_FOR_SOURCE_CODE",
   /** Security attributes feature. */
   SecurityAttributes = "SECURITY_ATTRIBUTES",
   /** Security configuration in ui feature. */
@@ -11839,6 +14096,8 @@ export enum LicensedFeature {
   SemanticCodeSearch = "SEMANTIC_CODE_SEARCH",
   /** Send emails from admin area feature. */
   SendEmailsFromAdminArea = "SEND_EMAILS_FROM_ADMIN_AREA",
+  /** Skillguard feature. */
+  Skillguard = "SKILLGUARD",
   /** Smartcard auth feature. */
   SmartcardAuth = "SMARTCARD_AUTH",
   /** Ssh certificates feature. */
@@ -11877,6 +14136,10 @@ export enum LicensedFeature {
   VulnerabilityFindingSignatures = "VULNERABILITY_FINDING_SIGNATURES",
   /** Wip limits feature. */
   WipLimits = "WIP_LIMITS",
+  /** Workforce hierarchies feature. */
+  WorkforceHierarchies = "WORKFORCE_HIERARCHIES",
+  /** Work item association enforcement feature. */
+  WorkItemAssociationEnforcement = "WORK_ITEM_ASSOCIATION_ENFORCEMENT",
   /** Work item status feature. */
   WorkItemStatus = "WORK_ITEM_STATUS",
   /** Zentao issues integration feature. */
@@ -12078,7 +14341,7 @@ export type MavenVirtualRegistryCreateInput = {
   /** Description of the virtual registry. */
   description?: InputMaybe<Scalars["String"]["input"]>;
   /** Full path of the group with which the resource is associated. */
-  groupPath?: InputMaybe<Scalars["ID"]["input"]>;
+  groupPath: Scalars["ID"]["input"];
   /** Name of virtual registry. */
   name: Scalars["String"]["input"];
 };
@@ -12271,7 +14534,7 @@ export type MemberRoleDeleteInput = {
 export enum MemberRolePermission {
   /** Create, edit, and delete custom agents and flows in the AI catalog. */
   AdminAiCatalogItem = "ADMIN_AI_CATALOG_ITEM",
-  /** Enable, disable, and configure custom agents and flows from the AI catalog for a project. */
+  /** Enable, disable, and configure items from the AI catalog for a project. */
   AdminAiCatalogItemConsumer = "ADMIN_AI_CATALOG_ITEM_CONSUMER",
   /** Create, read, update, and delete CI/CD variables. */
   AdminCicdVariables = "ADMIN_CICD_VARIABLES",
@@ -12283,7 +14546,7 @@ export enum MemberRolePermission {
   AdminIntegrations = "ADMIN_INTEGRATIONS",
   /** Allows approval of merge requests. */
   AdminMergeRequest = "ADMIN_MERGE_REQUEST",
-  /** Create, read, update, and delete protected branches for a project. */
+  /** Create, read, update, and delete protected branches and branch rules for a project. Branch rules must target a branch name or pattern. */
   AdminProtectedBranch = "ADMIN_PROTECTED_BRANCH",
   /** Create, read, update, and delete protected environments */
   AdminProtectedEnvironments = "ADMIN_PROTECTED_ENVIRONMENTS",
@@ -12291,7 +14554,7 @@ export enum MemberRolePermission {
   AdminPushRules = "ADMIN_PUSH_RULES",
   /** Create, view, edit, and delete group or project Runners. Includes configuring Runner settings. */
   AdminRunners = "ADMIN_RUNNERS",
-  /** Manage the security categories and attributes belonging to a top-level group. Also requires the `read_security_attribute` permission. */
+  /** Manage the security categories and attributes. Also requires the `read_security_attribute` permission. */
   AdminSecurityAttributes = "ADMIN_SECURITY_ATTRIBUTES",
   /** Execute terraform commands, lock/unlock terraform state files, and remove file versions. */
   AdminTerraformState = "ADMIN_TERRAFORM_STATE",
@@ -12303,22 +14566,30 @@ export enum MemberRolePermission {
   ApplySecurityScanProfiles = "APPLY_SECURITY_SCAN_PROFILES",
   /** Allows archiving of projects. */
   ArchiveProject = "ARCHIVE_PROJECT",
+  /** Ability to archive or unarchive a subgroup. This ability does not allow archiving top-level groups. Archiving closes the open cross-fork merge requests of its projects and, unless the keep_fork_relationship_on_archive feature flag is enabled, unlinks the projects from their fork networks. Unarchiving does not restore either. */
+  ArchiveSubgroup = "ARCHIVE_SUBGROUP",
   /** Create security scan profiles. */
   CreateSecurityScanProfiles = "CREATE_SECURITY_SCAN_PROFILES",
   /** Delete security scan profiles. */
   DeleteSecurityScanProfiles = "DELETE_SECURITY_SCAN_PROFILES",
   /** Delete packages and package files in the package registry. */
   DestroyPackage = "DESTROY_PACKAGE",
+  /** Dismiss vulnerabilities, with an optional comment and dismissal reason. Also requires the `read_vulnerability` permission. */
+  DismissVulnerability = "DISMISS_VULNERABILITY",
   /** Manage deploy tokens at the group or project level. */
   ManageDeployTokens = "MANAGE_DEPLOY_TOKENS",
   /** Create, read, update, and delete group access tokens. When creating a token, users with this custom permission must select a role for that token that has the same or fewer permissions as the default role used as the base for the custom role. */
   ManageGroupAccessTokens = "MANAGE_GROUP_ACCESS_TOKENS",
-  /** Configure merge request settings at the group or project level. Group actions include managing merge checks and approval settings. Project actions include managing MR configurations, approval rules and settings, and branch targets. In order to enable Suggested reviewers, the "Manage project access tokens" custom permission needs to be enabled. */
+  /** Configure merge request settings at the group or project level. Group actions include managing merge checks and approval settings. Project actions include viewing branch rules, creating and deleting rules for all branches or all protected branches, and managing MR configurations, approval rules and settings, external status checks, squash options, and branch targets. In order to enable Suggested reviewers, the "Manage project access tokens" custom permission needs to be enabled. */
   ManageMergeRequestSettings = "MANAGE_MERGE_REQUEST_SETTINGS",
   /** Create, read, update, and delete project access tokens. When creating a token, users with this custom permission must select a role for that token that has the same or fewer permissions as the default role used as the base for the custom role. */
   ManageProjectAccessTokens = "MANAGE_PROJECT_ACCESS_TOKENS",
   /** Allows linking security policy projects. */
   ManageSecurityPolicyLink = "MANAGE_SECURITY_POLICY_LINK",
+  /** Grants the ability to pull images from the container registry */
+  PullContainerImage = "PULL_CONTAINER_IMAGE",
+  /** Grants the ability to push images to the container registry */
+  PushContainerImage = "PUSH_CONTAINER_IMAGE",
   /** Read CI/CD details for runners and jobs in the Admin Area. */
   ReadAdminCicd = "READ_ADMIN_CICD",
   /** Read group details in the Admin Area. */
@@ -12331,19 +14602,23 @@ export enum MemberRolePermission {
   ReadAdminSubscription = "READ_ADMIN_SUBSCRIPTION",
   /** Read the user list and user details in the Admin area. */
   ReadAdminUsers = "READ_ADMIN_USERS",
-  /** Read GitLab Duo Agent Platform artifacts, including audit events and session metadata, that are exposed through the agent artifacts dashboard. */
+  /** Read GitLab Duo Agent Platform artifacts that are exposed through the agent artifacts dashboard, including audit events and session metadata. Also read the full content of sessions, including shell output and local file contents. This does not include conversations with the default GitLab Duo agent or a custom agent, or sessions you start from Slack. */
   ReadAgentArtifacts = "READ_AGENT_ARTIFACTS",
   /** Allows read-only access to the source code in the user interface. Does not allow users to edit or download repository archives, clone or pull repositories, view source code in an IDE, or view merge requests for private projects. You can download individual files because read-only access inherently grants the ability to make a local copy of the file. */
   ReadCode = "READ_CODE",
   /** Read compliance capabilities including adherence, violations, and frameworks for groups and projects. */
   ReadComplianceDashboard = "READ_COMPLIANCE_DASHBOARD",
+  /** Allows read-only access to container registry repository and tag protection rules, including immutable tag rules. */
+  ReadContainerRegistryProtectionRule = "READ_CONTAINER_REGISTRY_PROTECTION_RULE",
   /** Read CRM contact. */
   ReadCrmContact = "READ_CRM_CONTACT",
   /** Allows read-only access to the dependencies and licenses. */
   ReadDependency = "READ_DEPENDENCY",
+  /** Allows read-only access to package protection rules in the package registry. */
+  ReadPackageProtectionRule = "READ_PACKAGE_PROTECTION_RULE",
   /** Allows read-only access to group or project runners, including the runner fleet dashboard. */
   ReadRunners = "READ_RUNNERS",
-  /** Allows read-only access to the security categories and attributes that belong to a top-level group. */
+  /** Allows read-only access to the security categories and attributes. */
   ReadSecurityAttribute = "READ_SECURITY_ATTRIBUTE",
   /** Read security scan profiles. */
   ReadSecurityScanProfiles = "READ_SECURITY_SCAN_PROFILES",
@@ -12359,13 +14634,17 @@ export enum MemberRolePermission {
   UpdateSecurityScanProfiles = "UPDATE_SECURITY_SCAN_PROFILES",
   /** Update security AI workflow settings such as SAST Vulnerability Resolution. Also requires the `read_vulnerability` permission. */
   UpdateSecAiWorkflowSettings = "UPDATE_SEC_AI_WORKFLOW_SETTINGS",
+  /** Change the severity of vulnerabilities, with a required comment. Also requires the `read_vulnerability` permission. */
+  UpdateVulnerabilitySeverity = "UPDATE_VULNERABILITY_SEVERITY",
+  /** Confirm, resolve, or revert vulnerabilities to Needs triage. Does not include dismissing vulnerabilities. Also requires the `read_vulnerability` permission. */
+  UpdateVulnerabilityStatus = "UPDATE_VULNERABILITY_STATUS",
 }
 
 /** Member role standard permission */
 export enum MemberRoleStandardPermission {
   /** Create, edit, and delete custom agents and flows in the AI catalog. */
   AdminAiCatalogItem = "ADMIN_AI_CATALOG_ITEM",
-  /** Enable, disable, and configure custom agents and flows from the AI catalog for a project. */
+  /** Enable, disable, and configure items from the AI catalog for a project. */
   AdminAiCatalogItemConsumer = "ADMIN_AI_CATALOG_ITEM_CONSUMER",
   /** Create, read, update, and delete CI/CD variables. */
   AdminCicdVariables = "ADMIN_CICD_VARIABLES",
@@ -12377,7 +14656,7 @@ export enum MemberRoleStandardPermission {
   AdminIntegrations = "ADMIN_INTEGRATIONS",
   /** Allows approval of merge requests. */
   AdminMergeRequest = "ADMIN_MERGE_REQUEST",
-  /** Create, read, update, and delete protected branches for a project. */
+  /** Create, read, update, and delete protected branches and branch rules for a project. Branch rules must target a branch name or pattern. */
   AdminProtectedBranch = "ADMIN_PROTECTED_BRANCH",
   /** Create, read, update, and delete protected environments */
   AdminProtectedEnvironments = "ADMIN_PROTECTED_ENVIRONMENTS",
@@ -12385,7 +14664,7 @@ export enum MemberRoleStandardPermission {
   AdminPushRules = "ADMIN_PUSH_RULES",
   /** Create, view, edit, and delete group or project Runners. Includes configuring Runner settings. */
   AdminRunners = "ADMIN_RUNNERS",
-  /** Manage the security categories and attributes belonging to a top-level group. Also requires the `read_security_attribute` permission. */
+  /** Manage the security categories and attributes. Also requires the `read_security_attribute` permission. */
   AdminSecurityAttributes = "ADMIN_SECURITY_ATTRIBUTES",
   /** Execute terraform commands, lock/unlock terraform state files, and remove file versions. */
   AdminTerraformState = "ADMIN_TERRAFORM_STATE",
@@ -12397,35 +14676,47 @@ export enum MemberRoleStandardPermission {
   ApplySecurityScanProfiles = "APPLY_SECURITY_SCAN_PROFILES",
   /** Allows archiving of projects. */
   ArchiveProject = "ARCHIVE_PROJECT",
+  /** Ability to archive or unarchive a subgroup. This ability does not allow archiving top-level groups. Archiving closes the open cross-fork merge requests of its projects and, unless the keep_fork_relationship_on_archive feature flag is enabled, unlinks the projects from their fork networks. Unarchiving does not restore either. */
+  ArchiveSubgroup = "ARCHIVE_SUBGROUP",
   /** Create security scan profiles. */
   CreateSecurityScanProfiles = "CREATE_SECURITY_SCAN_PROFILES",
   /** Delete security scan profiles. */
   DeleteSecurityScanProfiles = "DELETE_SECURITY_SCAN_PROFILES",
   /** Delete packages and package files in the package registry. */
   DestroyPackage = "DESTROY_PACKAGE",
+  /** Dismiss vulnerabilities, with an optional comment and dismissal reason. Also requires the `read_vulnerability` permission. */
+  DismissVulnerability = "DISMISS_VULNERABILITY",
   /** Manage deploy tokens at the group or project level. */
   ManageDeployTokens = "MANAGE_DEPLOY_TOKENS",
   /** Create, read, update, and delete group access tokens. When creating a token, users with this custom permission must select a role for that token that has the same or fewer permissions as the default role used as the base for the custom role. */
   ManageGroupAccessTokens = "MANAGE_GROUP_ACCESS_TOKENS",
-  /** Configure merge request settings at the group or project level. Group actions include managing merge checks and approval settings. Project actions include managing MR configurations, approval rules and settings, and branch targets. In order to enable Suggested reviewers, the "Manage project access tokens" custom permission needs to be enabled. */
+  /** Configure merge request settings at the group or project level. Group actions include managing merge checks and approval settings. Project actions include viewing branch rules, creating and deleting rules for all branches or all protected branches, and managing MR configurations, approval rules and settings, external status checks, squash options, and branch targets. In order to enable Suggested reviewers, the "Manage project access tokens" custom permission needs to be enabled. */
   ManageMergeRequestSettings = "MANAGE_MERGE_REQUEST_SETTINGS",
   /** Create, read, update, and delete project access tokens. When creating a token, users with this custom permission must select a role for that token that has the same or fewer permissions as the default role used as the base for the custom role. */
   ManageProjectAccessTokens = "MANAGE_PROJECT_ACCESS_TOKENS",
   /** Allows linking security policy projects. */
   ManageSecurityPolicyLink = "MANAGE_SECURITY_POLICY_LINK",
-  /** Read GitLab Duo Agent Platform artifacts, including audit events and session metadata, that are exposed through the agent artifacts dashboard. */
+  /** Grants the ability to pull images from the container registry */
+  PullContainerImage = "PULL_CONTAINER_IMAGE",
+  /** Grants the ability to push images to the container registry */
+  PushContainerImage = "PUSH_CONTAINER_IMAGE",
+  /** Read GitLab Duo Agent Platform artifacts that are exposed through the agent artifacts dashboard, including audit events and session metadata. Also read the full content of sessions, including shell output and local file contents. This does not include conversations with the default GitLab Duo agent or a custom agent, or sessions you start from Slack. */
   ReadAgentArtifacts = "READ_AGENT_ARTIFACTS",
   /** Allows read-only access to the source code in the user interface. Does not allow users to edit or download repository archives, clone or pull repositories, view source code in an IDE, or view merge requests for private projects. You can download individual files because read-only access inherently grants the ability to make a local copy of the file. */
   ReadCode = "READ_CODE",
   /** Read compliance capabilities including adherence, violations, and frameworks for groups and projects. */
   ReadComplianceDashboard = "READ_COMPLIANCE_DASHBOARD",
+  /** Allows read-only access to container registry repository and tag protection rules, including immutable tag rules. */
+  ReadContainerRegistryProtectionRule = "READ_CONTAINER_REGISTRY_PROTECTION_RULE",
   /** Read CRM contact. */
   ReadCrmContact = "READ_CRM_CONTACT",
   /** Allows read-only access to the dependencies and licenses. */
   ReadDependency = "READ_DEPENDENCY",
+  /** Allows read-only access to package protection rules in the package registry. */
+  ReadPackageProtectionRule = "READ_PACKAGE_PROTECTION_RULE",
   /** Allows read-only access to group or project runners, including the runner fleet dashboard. */
   ReadRunners = "READ_RUNNERS",
-  /** Allows read-only access to the security categories and attributes that belong to a top-level group. */
+  /** Allows read-only access to the security categories and attributes. */
   ReadSecurityAttribute = "READ_SECURITY_ATTRIBUTE",
   /** Read security scan profiles. */
   ReadSecurityScanProfiles = "READ_SECURITY_SCAN_PROFILES",
@@ -12441,6 +14732,10 @@ export enum MemberRoleStandardPermission {
   UpdateSecurityScanProfiles = "UPDATE_SECURITY_SCAN_PROFILES",
   /** Update security AI workflow settings such as SAST Vulnerability Resolution. Also requires the `read_vulnerability` permission. */
   UpdateSecAiWorkflowSettings = "UPDATE_SEC_AI_WORKFLOW_SETTINGS",
+  /** Change the severity of vulnerabilities, with a required comment. Also requires the `read_vulnerability` permission. */
+  UpdateVulnerabilitySeverity = "UPDATE_VULNERABILITY_SEVERITY",
+  /** Confirm, resolve, or revert vulnerabilities to Needs triage. Does not include dismissing vulnerabilities. Also requires the `read_vulnerability` permission. */
+  UpdateVulnerabilityStatus = "UPDATE_VULNERABILITY_STATUS",
 }
 
 /** Autogenerated input type of MemberRoleToUserAssign */
@@ -12544,10 +14839,7 @@ export type MergeAccessLevelInput = {
   accessLevel?: InputMaybe<Scalars["Int"]["input"]>;
   /** Group associated with the access level. */
   groupId?: InputMaybe<Scalars["GroupID"]["input"]>;
-  /**
-   * Custom member role associated with the access level. Introduced in GitLab 19.2: Status: Experiment.
-   * @deprecated Status: Experiment. Introduced in GitLab 19.2.
-   */
+  /** Custom member role associated with the access level. */
   memberRoleId?: InputMaybe<Scalars["MemberRoleID"]["input"]>;
   /** User associated with the access level. */
   userId?: InputMaybe<Scalars["UserID"]["input"]>;
@@ -12589,6 +14881,48 @@ export type MergeRequestBypassSecurityPolicyInput = {
   securityPolicyIds: Array<Scalars["ID"]["input"]>;
 };
 
+/** Resolution of one file with conflicts: either a side for each conflict, or the resolved content. */
+export type MergeRequestConflictFileResolutionInput = {
+  /** Full resolved content of the file. */
+  content?: InputMaybe<Scalars["String"]["input"]>;
+  /** Path of the file on the source branch, as `ourPath` in `MergeRequest.conflictFiles` returns it. */
+  ourPath: Scalars["String"]["input"];
+  /** Side to keep for every conflict in the file. Maximum is 1000 sections. */
+  sections?: InputMaybe<Array<MergeRequestConflictSectionResolutionInput>>;
+  /** Path of the file on the target branch, as `theirPath` in `MergeRequest.conflictFiles` returns it. */
+  theirPath: Scalars["String"]["input"];
+};
+
+/** Side to keep for one conflict in a file. */
+export type MergeRequestConflictSectionResolutionInput = {
+  /** Side of the conflict to keep. */
+  resolution: MergeRequestConflictSide;
+  /** ID of the section, as `sectionId` in `MergeRequest.conflictFiles` returns it. */
+  sectionId: Scalars["String"]["input"];
+};
+
+/** Side of a conflict to keep. */
+export enum MergeRequestConflictSide {
+  /** Keep the lines of the source branch, as `ourLines` of the section lists them. */
+  Ours = "OURS",
+  /** Keep the lines of the target branch, as `theirLines` of the section lists them. */
+  Theirs = "THEIRS",
+}
+
+/** Status of conflict file availability for a merge request. */
+export enum MergeRequestConflictStatus {
+  /** Source or target branch is missing, or diff refs are incomplete. */
+  BranchMissing = "BRANCH_MISSING",
+  /** Merge request has conflicts. conflictFiles may still be null if files cannot be fetched (for example, binary files). */
+  HasConflicts = "HAS_CONFLICTS",
+  /** Merge request can be merged; no conflicts exist. */
+  NoConflicts = "NO_CONFLICTS",
+  /** Current user cannot push to the source branch. */
+  NoPushAccess = "NO_PUSH_ACCESS",
+  /** Mergeability has not been checked yet; conflicts cannot be determined. */
+  Unchecked = "UNCHECKED",
+}
+
 /** Autogenerated input type of MergeRequestCreate */
 export type MergeRequestCreateInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -12597,8 +14931,13 @@ export type MergeRequestCreateInput = {
   description?: InputMaybe<Scalars["String"]["input"]>;
   /** Labels of the merge request. */
   labels?: InputMaybe<Array<Scalars["String"]["input"]>>;
-  /** Date after which the merge request can be merged. */
+  /** Date and time after which the merge request can be merged. */
   mergeAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /**
+   * Date and time before which the merge request can be merged. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  mergeBefore?: InputMaybe<Scalars["Time"]["input"]>;
   /** Project full path the merge request is associated with. */
   projectPath: Scalars["ID"]["input"];
   /** Indicates if the source branch of the merge request will be deleted after merge. */
@@ -12640,7 +14979,7 @@ export type MergeRequestDestroyWorkItemRelationsInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Global IDs of the relations to remove. */
-  ids: Array<Scalars["MergeRequestsClosingIssuesID"]["input"]>;
+  ids: Array<Scalars["MergeRequestIssueID"]["input"]>;
   /** IID of the merge request to mutate. */
   iid: Scalars["String"]["input"];
   /** Project the merge request to mutate is in. */
@@ -12655,10 +14994,38 @@ export enum MergeRequestNewState {
   Open = "OPEN",
 }
 
+/** Autogenerated input type of MergeRequestPipelineCreate */
+export type MergeRequestPipelineCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** IID of the merge request to create the pipeline for. */
+  iid: Scalars["String"]["input"];
+  /** CI/CD inputs for the pipeline. Maximum of 1000 inputs. */
+  inputs?: InputMaybe<Array<CiInputsInput>>;
+  /** Full path of the project. */
+  projectPath: Scalars["ID"]["input"];
+  /** CI/CD variables for the pipeline. Maximum of 1000 variables. */
+  variables?: InputMaybe<Array<CiVariableInput>>;
+};
+
 /** Autogenerated input type of MergeRequestRequestChanges */
 export type MergeRequestRequestChangesInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** IID of the merge request to mutate. */
+  iid: Scalars["String"]["input"];
+  /** Project the merge request to mutate is in. */
+  projectPath: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of MergeRequestResolveConflicts */
+export type MergeRequestResolveConflictsInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Message of the merge commit. Defaults to the message the web UI uses. */
+  commitMessage?: InputMaybe<Scalars["String"]["input"]>;
+  /** Resolution of every file in `MergeRequest.conflictFiles`. `MergeRequest.conflictFiles` is paginated, so read every page to resolve every file. Maximum is 1000 files. */
+  files: Array<MergeRequestConflictFileResolutionInput>;
   /** IID of the merge request to mutate. */
   iid: Scalars["String"]["input"];
   /** Project the merge request to mutate is in. */
@@ -12683,6 +15050,8 @@ export enum MergeRequestReviewState {
   RequestedChanges = "REQUESTED_CHANGES",
   /** Merge request reviewer has reviewed. */
   Reviewed = "REVIEWED",
+  /** GitLab Duo Code Review failed to complete its review. Only the GitLab Duo Code Review bot can have this state. */
+  ReviewFailed = "REVIEW_FAILED",
   /** Merge request reviewer has started a review. */
   ReviewStarted = "REVIEW_STARTED",
   /** Merge request reviewer removed their approval of the changes. */
@@ -12695,6 +15064,11 @@ export enum MergeRequestReviewState {
 export type MergeRequestReviewerRereviewInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Level of the GitLab Duo Code Review Flow review to run when the user is the GitLab Duo Code Review bot. Ignored for other users, and where Standard reviews are not available for the project. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  duoCodeReviewLevel?: InputMaybe<DuoCodeReviewLevel>;
   /** IID of the merge request to mutate. */
   iid: Scalars["String"]["input"];
   /** Project the merge request to mutate is in. */
@@ -12704,6 +15078,128 @@ export type MergeRequestReviewerRereviewInput = {
    *
    */
   userId: Scalars["UserID"]["input"];
+};
+
+/** Merge request risk assessment outcome for an area. */
+export enum MergeRequestRiskAreaResultStatus {
+  /** Area was assessed. */
+  Assessed = "ASSESSED",
+  /** Area was skipped because the area definition is not valid. */
+  Skipped = "SKIPPED",
+}
+
+/** Status of a merge request risk assessment. */
+export enum MergeRequestRiskAssessmentStatus {
+  /** Assessment has completed. */
+  Completed = "COMPLETED",
+  /** Assessment could not be completed. */
+  Failed = "FAILED",
+  /** Assessment is running. */
+  Running = "RUNNING",
+}
+
+/** Layer that defines merge request risk assessment criteria. */
+export enum MergeRequestRiskCriteriaLayer {
+  /** Group criteria. */
+  Group = "GROUP",
+  /** Instance criteria. */
+  Instance = "INSTANCE",
+  /** Project criteria. */
+  Project = "PROJECT",
+}
+
+/** Risk level of a merge request or of an area it touches. */
+export enum MergeRequestRiskLevel {
+  /** Critical risk. */
+  Critical = "CRITICAL",
+  /** High risk. */
+  High = "HIGH",
+  /** Low risk. */
+  Low = "LOW",
+  /** Medium risk. */
+  Medium = "MEDIUM",
+}
+
+/** Autogenerated input type of MergeRequestSavedViewCreate */
+export type MergeRequestSavedViewCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Merge request filters stored in the saved view. */
+  filters?: InputMaybe<MergeRequestSavedViewFilterInput>;
+  /** Name of the saved view. */
+  name: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of MergeRequestSavedViewDelete */
+export type MergeRequestSavedViewDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the saved view. */
+  id: Scalars["MergeRequestsSavedViewID"]["input"];
+};
+
+/** Merge request filter values that can be stored in a saved view. */
+export type MergeRequestSavedViewFilterInput = {
+  /** Usernames of the approvers. */
+  approvedBy?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Usernames of users assigned to the merge request. */
+  assigneeUsernames?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Username of the author. */
+  authorUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Limit results to draft merge requests. */
+  draft?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Labels applied to the merge request. */
+  labelName?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Merge requests merged after the timestamp. */
+  mergedAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests merged before the timestamp. */
+  mergedBefore?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Title of the milestone. */
+  milestoneTitle?: InputMaybe<Scalars["String"]["input"]>;
+  /** Filter values to exclude. */
+  not?: InputMaybe<MergeRequestSavedViewNegatedFilterInput>;
+  /** Username of the reviewer. */
+  reviewerUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Sort order for the merge requests. */
+  sort?: InputMaybe<MergeRequestSort>;
+  /** Source branch names. */
+  sourceBranches?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Merge request state. */
+  state?: InputMaybe<MergeRequestState>;
+  /** Target branch names. */
+  targetBranches?: InputMaybe<Array<Scalars["String"]["input"]>>;
+};
+
+/** Merge request filter values to exclude in a saved view. */
+export type MergeRequestSavedViewNegatedFilterInput = {
+  /** Usernames of approvers to exclude. */
+  approvedBy?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Usernames of assignees to exclude. */
+  assigneeUsernames?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Username of the author to exclude. */
+  authorUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Labels to exclude. */
+  labelName?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Title of the milestone to exclude. */
+  milestoneTitle?: InputMaybe<Scalars["String"]["input"]>;
+  /** Username of the reviewer to exclude. */
+  reviewerUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Source branch names to exclude. */
+  sourceBranches?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Target branch names to exclude. */
+  targetBranches?: InputMaybe<Array<Scalars["String"]["input"]>>;
+};
+
+/** Autogenerated input type of MergeRequestSavedViewUpdate */
+export type MergeRequestSavedViewUpdateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Merge request filters stored in the saved view. */
+  filters?: InputMaybe<MergeRequestSavedViewFilterInput>;
+  /** Global ID of the saved view. */
+  id: Scalars["MergeRequestsSavedViewID"]["input"];
+  /** Name of the saved view. */
+  name?: InputMaybe<Scalars["String"]["input"]>;
 };
 
 /** Autogenerated input type of MergeRequestSetAssignees */
@@ -12807,7 +15303,7 @@ export type MergeRequestSetReviewersInput = {
   operationMode?: InputMaybe<MutationOperationMode>;
   /** Project the merge request to mutate is in. */
   projectPath: Scalars["ID"]["input"];
-  /** Usernames of reviewers to assign. Replaces existing reviewers by default. */
+  /** Usernames of reviewers to assign. Replaces existing reviewers by default. Usernames that do not match a visible user are reported in `errors` and not assigned. */
   reviewerUsernames: Array<Scalars["String"]["input"]>;
 };
 
@@ -12927,8 +15423,18 @@ export type MergeRequestUpdateInput = {
   description?: InputMaybe<Scalars["String"]["input"]>;
   /** IID of the merge request to mutate. */
   iid: Scalars["String"]["input"];
-  /** Date after which the merge request can be merged. */
+  /**
+   * Value of `lockVersion` when the object was last read. If its title or description changed after that, updates that change the title or description fail and return the current object. If omitted, no check is performed. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  lockVersion?: InputMaybe<Scalars["Int"]["input"]>;
+  /** Date and time after which the merge request can be merged. To remove the merge schedule, set `mergeAfter` and `mergeBefore` to `null`. */
   mergeAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /**
+   * Date and time before which the merge request can be merged. Set to `null` to remove the end time. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  mergeBefore?: InputMaybe<Scalars["Time"]["input"]>;
   /** Override all requested changes. Can only be set by users who have permissionto merge this merge request. */
   overrideRequestedChanges?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Project the merge request to mutate is in. */
@@ -12954,6 +15460,122 @@ export enum MergeRequestWorkItemLinkType {
   /** Work item is related to the merge request but will not be closed. */
   Related = "RELATED",
 }
+
+/** Autogenerated input type of MergeRequestsCsvExport */
+export type MergeRequestsCsvExportInput = {
+  /** Usernames of the approvers. */
+  approvedBy?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Usernames of possible approvers. */
+  approver?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Username of the assignee. */
+  assigneeUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Usernames of users assigned to the merge request. */
+  assigneeUsernames?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Filter by assignee presence. Incompatible with assigneeUsernames and assigneeUsername. */
+  assigneeWildcardId?: InputMaybe<AssigneeWildcardId>;
+  /** Username of the author. */
+  authorUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Path of the blob changed in merge request.
+   * Requires state, targetBranches, and createdAfter arguments. Introduced in GitLab 17.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 17.7.
+   */
+  blobPath?: InputMaybe<Scalars["String"]["input"]>;
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Merge requests closed after the date. */
+  closedAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests closed before the date. */
+  closedBefore?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests created after the timestamp. */
+  createdAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests created before the timestamp. */
+  createdBefore?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests deployed after the timestamp. */
+  deployedAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests deployed before the timestamp. */
+  deployedBefore?: InputMaybe<Scalars["Time"]["input"]>;
+  /** ID of the deployment. */
+  deploymentId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Limit result to draft merge requests. */
+  draft?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Environment merge requests have been deployed to. */
+  environmentName?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Username of the reviewer to ignore when searching by reviewer state. Introduced in GitLab 18.0: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 18.0.
+   */
+  ignoredReviewerUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Array of IIDs of merge requests, for example `[1, 2]`. */
+  iids?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Specify the fields to perform the search in.
+   * Defaults to `[TITLE, DESCRIPTION]`. Requires the `search` argument.'
+   *
+   */
+  in?: InputMaybe<Array<IssuableSearchableField>>;
+  /** Labels applied to the merge request. */
+  labelName?: InputMaybe<Array<InputMaybe<Scalars["String"]["input"]>>>;
+  /**
+   * Array of label names. All resolved merge requests will have all of these labels. Deprecated in GitLab 17.1: Use `labelName`.
+   * @deprecated Use `labelName`. Deprecated in GitLab 17.1.
+   */
+  labels?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Merge requests merged after the date. */
+  mergedAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests merged before the date. */
+  mergedBefore?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Username of the merger. */
+  mergedBy?: InputMaybe<Scalars["String"]["input"]>;
+  /** Title of the milestone. Incompatible with milestoneWildcardId. */
+  milestoneTitle?: InputMaybe<Scalars["String"]["input"]>;
+  /** Filter issues by milestone ID wildcard. Incompatible with milestoneTitle. */
+  milestoneWildcardId?: InputMaybe<MilestoneWildcardId>;
+  /** Filter by your reaction emoji. */
+  myReactionEmoji?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * List of negated arguments.
+   * Warning: this argument is experimental and a subject to change in future.
+   *
+   */
+  not?: InputMaybe<MergeRequestsResolverNegatedParams>;
+  /** List of arguments with inclusive OR. */
+  or?: InputMaybe<UnionedMergeRequestFilterInput>;
+  /** Full project path. */
+  projectPath: Scalars["ID"]["input"];
+  /** Filter by release tag. */
+  releaseTag?: InputMaybe<Scalars["String"]["input"]>;
+  /** Reviewer state of the merge request. */
+  reviewState?: InputMaybe<MergeRequestReviewState>;
+  /** Reviewer states of the merge request. */
+  reviewStates?: InputMaybe<Array<MergeRequestReviewState>>;
+  /** Username of the reviewer. */
+  reviewerUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Filter by reviewer presence. Incompatible with reviewerUsername. */
+  reviewerWildcardId?: InputMaybe<ReviewerWildcardId>;
+  /** Search query for title or description. */
+  search?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Array of source branch names.
+   * All resolved merge requests will have one of these branches as their source.
+   *
+   */
+  sourceBranches?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Merge request state. If provided, all resolved merge requests will have the state. */
+  state?: InputMaybe<MergeRequestState>;
+  /** Merge requests the current user is subscribed to. */
+  subscribed?: InputMaybe<SubscriptionStatus>;
+  /**
+   * Array of target branch names.
+   * All resolved merge requests will have one of these branches as their target.
+   *
+   */
+  targetBranches?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /** Merge requests updated after the timestamp. */
+  updatedAfter?: InputMaybe<Scalars["Time"]["input"]>;
+  /** Merge requests updated before the timestamp. */
+  updatedBefore?: InputMaybe<Scalars["Time"]["input"]>;
+};
 
 /** Values for merge request dashboard list type */
 export enum MergeRequestsDashboardListType {
@@ -13071,6 +15693,8 @@ export enum MergeabilityCheckIdentifier {
   MergeRequestBlocked = "MERGE_REQUEST_BLOCKED",
   /** Checks whether the merge is blocked due to a scheduled merge time */
   MergeTime = "MERGE_TIME",
+  /** Checks whether the merge request has a Closes or Related link to a work item. */
+  MissingLinkedWorkItem = "MISSING_LINKED_WORK_ITEM",
   /** Checks whether the merge request needs to be rebased */
   NeedRebase = "NEED_REBASE",
   /** Checks whether the merge request is approved */
@@ -13426,6 +16050,8 @@ export type NegatedBoardIssueInput = {
   assigneeUsername?: InputMaybe<Array<InputMaybe<Scalars["String"]["input"]>>>;
   /** Filter by author username. */
   authorUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Filter by author usernames (maximum is 100 usernames). */
+  authorUsernames?: InputMaybe<Array<Scalars["String"]["input"]>>;
   /**
    * Filter by negated custom fields. Introduced in GitLab 18.4: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 18.4.
@@ -13477,6 +16103,8 @@ export type NegatedComplianceFrameworkFilters = {
 export type NegatedEpicBoardIssueInput = {
   /** Filter by author username. */
   authorUsername?: InputMaybe<Scalars["String"]["input"]>;
+  /** Filter by author usernames (maximum is 100 usernames). */
+  authorUsernames?: InputMaybe<Array<Scalars["String"]["input"]>>;
   /**
    * Filter by negated custom fields. Introduced in GitLab 18.4: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 18.4.
@@ -13688,7 +16316,7 @@ export type OncallRotationDestroyInput = {
 
 /** The rotation length of the on-call rotation */
 export type OncallRotationLengthInputType = {
-  /** Rotation length of the on-call rotation. */
+  /** Rotation length of the on-call rotation. Must be at most one year: 8760 hours, 365 days, or 52 weeks. */
   length: Scalars["Int"]["input"];
   /** Unit of the rotation length of the on-call rotation. */
   unit: OncallRotationUnitEnum;
@@ -13786,13 +16414,232 @@ export enum OpenTelemetryMetricType {
   SumType = "SUM_TYPE",
 }
 
+/** Cause of an Orbit access state that has more than one cause. */
+export enum OrbitAccessReason {
+  /**
+   * Access comes from the free-beta program. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Beta = "BETA",
+  /**
+   * Trial ran out of credits before its end date. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  CreditsExhausted = "CREDITS_EXHAUSTED",
+  /**
+   * Group is on a Free plan on GitLab.com. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  FreePlan = "FREE_PLAN",
+  /**
+   * Group has no Orbit access under the promo gate. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  NoAccess = "NO_ACCESS",
+  /**
+   * Instance has no Orbit license. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  NoLicense = "NO_LICENSE",
+  /**
+   * Access comes from the plan license. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Plan = "PLAN",
+  /**
+   * Access comes from the Orbit promo add-on. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  PromoAddOn = "PROMO_ADD_ON",
+  /**
+   * Trial reached its end date. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialExpired = "TRIAL_EXPIRED",
+}
+
+/** Access state of a group for Orbit. */
+export enum OrbitAccessState {
+  /**
+   * Group has Orbit access; see reason for the source. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Licensed = "LICENSED",
+  /**
+   * Orbit service is not set up on this instance. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  NotConfigured = "NOT_CONFIGURED",
+  /**
+   * Orbit trial is running. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialActive = "TRIAL_ACTIVE",
+  /**
+   * Group can start an Orbit trial. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialEligible = "TRIAL_ELIGIBLE",
+  /**
+   * Orbit trial has ended; see reason for the cause. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialEnded = "TRIAL_ENDED",
+  /**
+   * Group is not eligible for an Orbit trial. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialNotEligible = "TRIAL_NOT_ELIGIBLE",
+  /**
+   * Trial status could not be read from CustomersDot. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialStatusUnavailable = "TRIAL_STATUS_UNAVAILABLE",
+  /**
+   * Group has no Orbit access; see reason for the cause. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Unlicensed = "UNLICENSED",
+}
+
+/** Pages that can show the Orbit discovery card. */
+export enum OrbitDiscoveryCardPage {
+  /** Overview page of a project. The card is shown on this page only when the `orbit_discovery_card_project_overview` feature flag is enabled. */
+  ProjectOverview = "PROJECT_OVERVIEW",
+}
+
+/** Autogenerated input type of OrbitExcludedGroupCreate */
+export type OrbitExcludedGroupCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group to exclude. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** Autogenerated input type of OrbitExcludedGroupDestroy */
+export type OrbitExcludedGroupDestroyInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group to remove from exclusions. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** Indexing phase of Orbit data. */
+export enum OrbitIndexingPhase {
+  /** Indexing failed. */
+  Error = "ERROR",
+  /** Indexing has not started. */
+  NotStarted = "NOT_STARTED",
+  /** Indexing is complete. */
+  Ready = "READY",
+  /** Indexing is in progress. */
+  Syncing = "SYNCING",
+  /** Indexing phase is unknown. */
+  Unknown = "UNKNOWN",
+}
+
+/** Indexing state of Orbit data. */
+export enum OrbitIndexingState {
+  /** Indexing failed. */
+  Failed = "FAILED",
+  /** Indexing is in progress. */
+  Indexing = "INDEXING",
+  /** Indexing has not started. */
+  NotStarted = "NOT_STARTED",
+  /** Indexing is complete. */
+  Ready = "READY",
+  /** Indexing state is unknown. */
+  Unknown = "UNKNOWN",
+}
+
+/** Autogenerated input type of OrbitInstanceStartTrial */
+export type OrbitInstanceStartTrialInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Health state of the Orbit service or of one of its components. */
+export enum OrbitServiceState {
+  /** Works with reduced capacity. */
+  Degraded = "DEGRADED",
+  /** Works as expected. */
+  Healthy = "HEALTHY",
+  /** Schema migration is in progress. */
+  Migrating = "MIGRATING",
+  /** Does not work. */
+  Unhealthy = "UNHEALTHY",
+  /** Health is unknown, for example because Orbit is unreachable. */
+  Unknown = "UNKNOWN",
+}
+
+/** Autogenerated input type of OrbitStartTrial */
+export type OrbitStartTrialInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** State of the Orbit trial for a top-level group. */
+export enum OrbitTrialState {
+  /**
+   * Trial is active. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Active = "ACTIVE",
+  /**
+   * Group can start a trial. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Eligible = "ELIGIBLE",
+  /**
+   * Trial expired or used all its credits. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Ended = "ENDED",
+  /**
+   * Group cannot start a trial. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  NotEligible = "NOT_ELIGIBLE",
+}
+
+/** Reason the current user cannot turn Orbit on for a group. */
+export enum OrbitTurnOnDenialReason {
+  /**
+   * User lacks permission to turn Orbit on for the group. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Forbidden = "FORBIDDEN",
+  /**
+   * Group must purchase Orbit before it can be turned on, because no trial can start. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  PurchaseRequired = "PURCHASE_REQUIRED",
+  /**
+   * Trial has ended, so Orbit can no longer be turned on. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialEnded = "TRIAL_ENDED",
+  /**
+   * Group must start a trial before Orbit can be turned on. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  TrialRequired = "TRIAL_REQUIRED",
+  /**
+   * Trial status could not be read from CustomersDot. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Unavailable = "UNAVAILABLE",
+}
+
 /** Autogenerated input type of OrbitUpdate */
 export type OrbitUpdateInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Whether to enable or disable the Knowledge Graph for the group. */
+  /** Whether to turn Orbit on or off for the top-level group. */
   enabled: Scalars["Boolean"]["input"];
-  /** Full path of the group to update. */
+  /** Full path of the top-level group to update. */
   groupPath: Scalars["ID"]["input"];
 };
 
@@ -13988,15 +16835,15 @@ export enum OrganizationState {
    */
   DeletionInProgress = "DELETION_IN_PROGRESS",
   /**
-   * Read Only organization. Introduced in GitLab 19.2: Status: Experiment.
+   * Maintenance organization. Introduced in GitLab 19.2: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.2.
    */
-  ReadOnly = "READ_ONLY",
+  Maintenance = "MAINTENANCE",
   /**
-   * Read Only Initialization organization. Introduced in GitLab 19.2: Status: Experiment.
+   * Maintenance Initialization organization. Introduced in GitLab 19.2: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.2.
    */
-  ReadOnlyInitialization = "READ_ONLY_INITIALIZATION",
+  MaintenanceInitialization = "MAINTENANCE_INITIALIZATION",
   /**
    * Soft Deleted organization. Introduced in GitLab 19.0: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.0.
@@ -14023,6 +16870,11 @@ export type OrganizationUpdateInput = {
   name?: InputMaybe<Scalars["String"]["input"]>;
   /** Path for the organization. */
   path?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Opt the organization in to or out of the Policy Store experiment. Opting in returns an error when the experiment is not available to the organization; opting out is always accepted. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  policyStoreExperimentEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Visibility for the organization. */
   visibility?: InputMaybe<OrganizationVisibility>;
 };
@@ -14039,6 +16891,40 @@ export enum OrganizationUserAccessLevel {
    * @deprecated Status: Experiment. Introduced in GitLab 16.11.
    */
   Owner = "OWNER",
+}
+
+/** Autogenerated input type of OrganizationUserCreate */
+export type OrganizationUserCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the organization to add the user to. */
+  organizationId: Scalars["OrganizationsOrganizationID"]["input"];
+  /** Type to add the organization user with. */
+  userType: OrganizationUserType;
+  /** Username of the user to add to the organization. */
+  username: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of OrganizationUserDelete */
+export type OrganizationUserDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the organization user to delete. */
+  id: Scalars["OrganizationsOrganizationUserID"]["input"];
+};
+
+/** Type of an organization user */
+export enum OrganizationUserType {
+  /**
+   * Organization administrator. Introduced in GitLab 19.3: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.3.
+   */
+  Admin = "ADMIN",
+  /**
+   * Regular organization user. Introduced in GitLab 19.3: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.3.
+   */
+  User = "USER",
 }
 
 /** Autogenerated input type of OrganizationUserUpdate */
@@ -14146,6 +17032,16 @@ export enum PackageMetadataAdvisorySource {
   TrivyDb = "TRIVY_DB",
 }
 
+/** Advisory sync state of the instance for a package type. */
+export enum PackageMetadataAdvisorySyncState {
+  /** Administrator did not enable the package type. */
+  Disabled = "DISABLED",
+  /** Package type is enabled, and the instance has synced advisory data for it. */
+  Ready = "READY",
+  /** Package type is enabled, but the instance has no synced advisory data for it yet, or a full sync is in progress. */
+  Syncing = "SYNCING",
+}
+
 /** Values for sorting package */
 export enum PackageSort {
   /** Ordered by created_at in ascending order. */
@@ -14210,6 +17106,8 @@ export enum PackageTypeEnum {
   Rpm = "RPM",
   /** Packages from the Rubygems package manager */
   Rubygems = "RUBYGEMS",
+  /** Packages from the Swift package manager */
+  Swift = "SWIFT",
   /** Packages from the Terraform Module package manager */
   TerraformModule = "TERRAFORM_MODULE",
 }
@@ -14265,6 +17163,8 @@ export enum PackagesProtectionRulePackageType {
   Nuget = "NUGET",
   /** Packages of the PyPI format. */
   Pypi = "PYPI",
+  /** Packages of the RubyGems format. */
+  Rubygems = "RUBYGEMS",
   /** Packages of the Terraform module format. */
   TerraformModule = "TERRAFORM_MODULE",
 }
@@ -14720,10 +17620,20 @@ export enum PolicyType {
 export enum PolicyViolationErrorType {
   /** Represents error which occurs when pipeline is misconfigured and does not include necessary artifacts to evaluate a policy. */
   ArtifactsMissing = "ARTIFACTS_MISSING",
+  /** Represents error which occurs when a policy could not be evaluated within the specified timeframe, so approvals are required for the policy. */
+  EvaluationSkipped = "EVALUATION_SKIPPED",
+  /** Represents error which occurs when a policy could not be evaluated because the latest pipeline failed. */
+  PipelineFailed = "PIPELINE_FAILED",
   /** Represents error which occurs when a security scan job did not complete successfully (e.g., was canceled or failed), preventing policy evaluation. */
   ScanNotSucceeded = "SCAN_NOT_SUCCEEDED",
   /** Represents mismatch between the scans of the source and target pipelines. */
   ScanRemoved = "SCAN_REMOVED",
+  /** Represents error which occurs when the results of a security scan are no longer available because its results expired or were deleted, preventing policy evaluation. */
+  ScanResultsUnavailable = "SCAN_RESULTS_UNAVAILABLE",
+  /** Represents error which occurs when the SBOM reports required by a policy could not be found on the target branch. */
+  TargetPipelineMissing = "TARGET_PIPELINE_MISSING",
+  /** Represents error which occurs when the scans enforced by a policy could not be found in the target branch pipelines. */
+  TargetScanMissing = "TARGET_SCAN_MISSING",
   /** Represents unknown error. */
   Unknown = "UNKNOWN",
 }
@@ -14744,20 +17654,16 @@ export enum PolicyViolations {
   DismissedInMr = "DISMISSED_IN_MR",
 }
 
-/** Representation of who is provided access to. For eg: User/Role/MemberRole/Group. */
+/** Representation of who is provided access to. For eg: User/Role/MemberRole. */
 export type PrincipalInput = {
-  /** Full path of the group principal. Only used when type is GROUP. */
-  groupPath?: InputMaybe<Scalars["ID"]["input"]>;
-  /** ID of the principal. Required unless group_path is provided for Group type. */
-  id?: InputMaybe<Scalars["Int"]["input"]>;
+  /** ID of the principal. */
+  id: Scalars["Int"]["input"];
   /** Type of the principal. */
   type: PrincipalType;
 };
 
 /** Types of principal that can have secrets permissions */
 export enum PrincipalType {
-  /** group. */
-  Group = "GROUP",
   /** member role. */
   MemberRole = "MEMBER_ROLE",
   /** predefined role. */
@@ -14774,6 +17680,13 @@ export type ProcessUserBillablePromotionRequestInput = {
   status: MemberApprovalStatusType;
   /** Global ID of user to be promoted. */
   userId: Scalars["UserID"]["input"];
+};
+
+export type ProgressFilterInput = {
+  /** Minimum progress of the work item, inclusive. Must be between 0 and 100. */
+  greaterThanOrEqualTo?: InputMaybe<Scalars["Int"]["input"]>;
+  /** Maximum progress of the work item, inclusive. Must be between 0 and 100. */
+  lessThanOrEqualTo?: InputMaybe<Scalars["Int"]["input"]>;
 };
 
 /** Values for the archived argument */
@@ -14831,6 +17744,8 @@ export type ProjectCiCdSettingsUpdateInput = {
 export enum ProjectComplianceControlStatus {
   /** Fail */
   Fail = "FAIL",
+  /** Not applicable */
+  NotApplicable = "NOT_APPLICABLE",
   /** Pass */
   Pass = "PASS",
   /** Pending */
@@ -14961,6 +17876,18 @@ export type ProjectSavedReplyUpdateInput = {
   name: Scalars["String"]["input"];
 };
 
+/** Autogenerated input type of ProjectSecretCreateFromLeakedToken */
+export type ProjectSecretCreateFromLeakedTokenInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Description of the project secret. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the project secret. */
+  name: Scalars["String"]["input"];
+  /** Global ID of the secret detection vulnerability whose leaked token to rotate. */
+  vulnerabilityId: Scalars["VulnerabilityID"]["input"];
+};
+
 /** Autogenerated input type of ProjectSecretCreate */
 export type ProjectSecretCreateInput = {
   /** Branches that can access the secret. */
@@ -15043,7 +17970,7 @@ export enum ProjectSecretsManagerStatus {
 export type ProjectSecretsPermissionDeleteInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** User/MemberRole/Role/Group whose access is being removed. */
+  /** User/MemberRole/Role whose access is being removed. */
   principal: PrincipalInput;
   /** Project from which the permissions are removed. */
   projectPath: Scalars["ID"]["input"];
@@ -15057,7 +17984,7 @@ export type ProjectSecretsPermissionUpdateInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Expiration date for Secret Permission (optional). */
   expiredAt?: InputMaybe<Scalars["ISO8601Date"]["input"]>;
-  /** User/MemberRole/Role/Group that is provided access. */
+  /** User/MemberRole/Role that is provided access. */
   principal: PrincipalInput;
   /** Project to which the permissions are added. */
   projectPath: Scalars["ID"]["input"];
@@ -15148,8 +18075,27 @@ export type ProjectSettingsUpdateInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 19.2.
    */
   aiAuditEventsStorageEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Indicates whether the AI Governance dashboard for GitLab Duo Agent Platform is turned on for the project. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  aiGovernanceDapDashboardEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Indicates whether the AI Governance dashboard for external agents is turned on for the project. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  aiGovernanceExternalAgentsDashboardEnabled?: InputMaybe<
+    Scalars["Boolean"]["input"]
+  >;
+  /**
+   * Indicates whether MCP auditing is turned on for the project. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  aiGovernanceMcpAuditingEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Indicates whether Duo Agent Platform auto mode is enabled for the project. */
+  duoAutoModeEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Settings for excluding files from Duo context. */
   duoContextExclusionSettings?: InputMaybe<DuoContextExclusionSettingsInput>;
   /** Indicates whether GitLab Duo features are enabled for the project. */
@@ -15249,9 +18195,9 @@ export type ProjectSubscriptionDeleteInput = {
 export type ProjectSyncForkInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Full path of the project to initialize. */
+  /** Full path of the fork to update. */
   projectPath: Scalars["ID"]["input"];
-  /** Ref of the fork to fetch into. */
+  /** Branch of the fork to merge the upstream default branch into. */
   targetBranch: Scalars["String"]["input"];
 };
 
@@ -15399,10 +18345,7 @@ export type PushAccessLevelInput = {
   deployKeyId?: InputMaybe<Scalars["DeployKeyID"]["input"]>;
   /** Group associated with the access level. */
   groupId?: InputMaybe<Scalars["GroupID"]["input"]>;
-  /**
-   * Custom member role associated with the access level. Introduced in GitLab 19.2: Status: Experiment.
-   * @deprecated Status: Experiment. Introduced in GitLab 19.2.
-   */
+  /** Custom member role associated with the access level. */
   memberRoleId?: InputMaybe<Scalars["MemberRoleID"]["input"]>;
   /** User associated with the access level. */
   userId?: InputMaybe<Scalars["UserID"]["input"]>;
@@ -15438,6 +18381,8 @@ export type RefreshFindingTokenStatusInput = {
 export type RefreshSecurityFindingTokenStatusInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project the finding belongs to. Required when authenticating with a fine-grained access token. */
+  projectPath?: InputMaybe<Scalars["ID"]["input"]>;
   /** UUID of the Security::Finding whose token status should be refreshed (MR context). */
   securityFindingUuid: Scalars["String"]["input"];
 };
@@ -15694,6 +18639,14 @@ export enum ResourceGroupsProcessMode {
   Unordered = "UNORDERED",
 }
 
+/** Action taken on a resource label event. */
+export enum ResourceLabelEventAction {
+  /** Add action. */
+  Add = "ADD",
+  /** Remove action. */
+  Remove = "REMOVE",
+}
+
 /** Autogenerated input type of RestorePagesDeployment */
 export type RestorePagesDeploymentInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -15722,13 +18675,13 @@ export enum ReviewerWildcardId {
 
 /** Risk rating levels based on score ranges */
 export enum RiskRating {
-  /** Critical risk (76–100). */
+  /** Critical risk (76-100). */
   Critical = "CRITICAL",
-  /** High risk (51–75). */
+  /** High risk (51-75). */
   High = "HIGH",
-  /** Low risk (0–25). */
+  /** Low risk (0-25). */
   Low = "LOW",
-  /** Medium risk (26–50). */
+  /** Medium risk (26-50). */
   Medium = "MEDIUM",
   /** Unknown risk level. */
   Unknown = "UNKNOWN",
@@ -15798,7 +18751,7 @@ export type RunnerCreateInput = {
   runnerType: CiRunnerType;
   /** Tags associated with the runner. */
   tagList?: InputMaybe<Array<Scalars["String"]["input"]>>;
-  /** Token expiration time (ISO 8601 format). Must be between 5 minutes and 15 days in the future, and cannot exceed instance/group/project limits. */
+  /** Token expiration time (ISO 8601 format). Must be between 5 minutes and 21 days in the future, and cannot exceed instance/group/project limits. */
   tokenExpiresAt?: InputMaybe<Scalars["Time"]["input"]>;
   /**
    * Deadline for token rotation (ISO 8601 format). Requires tokenExpiresAt. Must be <= tokenExpiresAt. Setting both to the same value disables token rotation. Introduced in GitLab 18.10: Status: Experiment.
@@ -16039,10 +18992,30 @@ export enum ScanProfileTriggerType {
   /** Merge request pipeline */
   MergeRequestPipeline = "MERGE_REQUEST_PIPELINE",
   /**
+   * SAST false positive. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  SastFalsePositive = "SAST_FALSE_POSITIVE",
+  /**
+   * SAST vulnerability resolution. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  SastVulnerabilityResolution = "SAST_VULNERABILITY_RESOLUTION",
+  /**
    * SBOM ingested. Introduced in GitLab 19.2: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.2.
    */
   SbomIngested = "SBOM_INGESTED",
+  /**
+   * Secret detection false positive. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  SecretDetectionFalsePositive = "SECRET_DETECTION_FALSE_POSITIVE",
+  /**
+   * Vulnerability enrichment. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  VulnerabilityEnrichment = "VULNERABILITY_ENRICHMENT",
 }
 
 /** The status of the security scan */
@@ -16083,30 +19056,6 @@ export enum SearchType {
   Zoekt = "ZOEKT",
 }
 
-/** Autogenerated input type of SecretPermissionDelete */
-export type SecretPermissionDeleteInput = {
-  /** A unique identifier for the client performing the mutation. */
-  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Whose permission to be deleted. */
-  principal: PrincipalInput;
-  /** Project permissions for the secret. */
-  projectPath: Scalars["ID"]["input"];
-};
-
-/** Autogenerated input type of SecretPermissionUpdate */
-export type SecretPermissionUpdateInput = {
-  /** A unique identifier for the client performing the mutation. */
-  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Expiration date for Secret Permission (optional). */
-  expiredAt?: InputMaybe<Scalars["ISO8601Date"]["input"]>;
-  /** Permissions to be provided. ['create', 'update', 'read', 'delete']. */
-  permissions: Array<Scalars["String"]["input"]>;
-  /** User/MemberRole/Role/Group that is provided access. */
-  principal: PrincipalInput;
-  /** Project to which the permissions are added. */
-  projectPath: Scalars["ID"]["input"];
-};
-
 /** Status of secret rotation */
 export enum SecretRotationStatus {
   /** Rotation is due within 7 days. */
@@ -16133,15 +19082,30 @@ export enum SecretStatus {
 
 /** Actions that can be performed on secrets */
 export enum SecretsManagementAction {
+  /** Create secrets without updating existing ones. */
+  Create = "CREATE",
   /** Delete secrets. */
   Delete = "DELETE",
   /** Read secrets. */
   Read = "READ",
   /** Read secret values. */
   ReadValue = "READ_VALUE",
-  /** Create and update secrets. */
+  /** Update existing secrets. */
+  Update = "UPDATE",
+  /**
+   * Create and update secrets. Deprecated in GitLab 19.6: Use `CREATE` and `UPDATE`. Planned for removal in GitLab 20.0.
+   * @deprecated Use `CREATE` and `UPDATE`. Planned for removal in GitLab 20.0. Deprecated in GitLab 19.6.
+   */
   Write = "WRITE",
 }
+
+/** Autogenerated input type of SecretsManagerEnableAddOn */
+export type SecretsManagerEnableAddOnInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group to enable the Secrets Manager add-on for. */
+  groupPath: Scalars["ID"]["input"];
+};
 
 /** Reason a Secrets Manager entitlement is blocked. */
 export enum SecretsManagerEntitlementBlockedReason {
@@ -16206,6 +19170,32 @@ export enum SecretsManagerEntitlementState {
   TrialEligible = "TRIAL_ELIGIBLE",
 }
 
+/** Autogenerated input type of SecretsManagerInstanceEnableAddOn */
+export type SecretsManagerInstanceEnableAddOnInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of SecretsManagerInstanceRefreshEntitlement */
+export type SecretsManagerInstanceRefreshEntitlementInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of SecretsManagerInstanceStartTrial */
+export type SecretsManagerInstanceStartTrialInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Autogenerated input type of SecretsManagerRefreshEntitlement */
+export type SecretsManagerRefreshEntitlementInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group to refresh the Secrets Manager entitlement for. */
+  groupPath: Scalars["ID"]["input"];
+};
+
 /** Autogenerated input type of SecretsManagerStartTrial */
 export type SecretsManagerStartTrialInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -16230,6 +19220,40 @@ export enum SecretsManagerWriteDenialReason {
   TrialExpired = "TRIAL_EXPIRED",
   /** A trial must be started before writes are allowed. */
   TrialRequired = "TRIAL_REQUIRED",
+}
+
+/** Autogenerated input type of SecurityAiFlowFeedbackCreate */
+export type SecurityAiFlowFeedbackCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Reasons for the feedback. Only allowed when the sentiment is `DISAGREE`. Maximum 5 reasons. */
+  reasons?: InputMaybe<Array<SecurityAiFlowFeedbackReason>>;
+  /** Sentiment of the feedback. */
+  sentiment: SecurityAiFlowFeedbackSentiment;
+  /** Global ID of the vulnerability whose latest AI assessment the feedback is about. */
+  vulnerabilityId: Scalars["VulnerabilityID"]["input"];
+};
+
+/** Reasons for disagreeing with a security AI flow result. */
+export enum SecurityAiFlowFeedbackReason {
+  /** Confidence score of the AI flow does not match the result. */
+  ConfidenceMiscalibrated = "CONFIDENCE_MISCALIBRATED",
+  /** Explanation of the AI flow is inaccurate. */
+  ExplanationInaccurate = "EXPLANATION_INACCURATE",
+  /** AI flow ignored the data flow of the finding. */
+  IgnoredDataFlow = "IGNORED_DATA_FLOW",
+  /** Other reason. */
+  Other = "OTHER",
+  /** Verdict of the AI flow is wrong. */
+  VerdictWrong = "VERDICT_WRONG",
+}
+
+/** Sentiment of feedback on a security AI flow result. */
+export enum SecurityAiFlowFeedbackSentiment {
+  /** User agrees with the AI flow result. */
+  Agree = "AGREE",
+  /** User disagrees with the AI flow result. */
+  Disagree = "DISAGREE",
 }
 
 /** Mode for bulk updating security attributes */
@@ -16358,6 +19382,18 @@ export type SecurityCategoryUpdateInput = {
   namespaceId: Scalars["NamespaceID"]["input"];
 };
 
+/** Autogenerated input type of SecurityFindingConfirm */
+export type SecurityFindingConfirmInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Comment that explains why the finding was confirmed (maximum 50,000 characters). */
+  comment?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project the finding belongs to. */
+  projectPath: Scalars["ID"]["input"];
+  /** UUID of the finding to be confirmed. */
+  uuid: Scalars["String"]["input"];
+};
+
 /** Autogenerated input type of SecurityFindingCreateIssue */
 export type SecurityFindingCreateIssueInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -16372,6 +19408,8 @@ export type SecurityFindingCreateIssueInput = {
 export type SecurityFindingCreateMergeRequestInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project the finding belongs to. Required when authenticating with a fine-grained access token. */
+  projectPath?: InputMaybe<Scalars["ID"]["input"]>;
   /** UUID of the security finding to be used to create a merge request. */
   uuid: Scalars["String"]["input"];
 };
@@ -16380,6 +19418,8 @@ export type SecurityFindingCreateMergeRequestInput = {
 export type SecurityFindingCreateVulnerabilityInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project the finding belongs to. Required when authenticating with a fine-grained access token. */
+  projectPath?: InputMaybe<Scalars["ID"]["input"]>;
   /** UUID of the security finding to be used to create a vulnerability. */
   uuid: Scalars["String"]["input"];
 };
@@ -16388,10 +19428,12 @@ export type SecurityFindingCreateVulnerabilityInput = {
 export type SecurityFindingDismissInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Comment why finding should be dismissed. */
+  /** Comment why finding should be dismissed (maximum 50,000 characters). */
   comment?: InputMaybe<Scalars["String"]["input"]>;
   /** Reason why finding should be dismissed. */
   dismissalReason?: InputMaybe<VulnerabilityDismissalReason>;
+  /** Full path of the project the finding belongs to. Required when authenticating with a fine-grained access token. */
+  projectPath?: InputMaybe<Scalars["ID"]["input"]>;
   /** UUID of the finding to be dismissed. */
   uuid: Scalars["String"]["input"];
 };
@@ -16420,12 +19462,26 @@ export type SecurityFindingJiraIssueFormUrlCreateInput = {
   uuid: Scalars["String"]["input"];
 };
 
+/** Autogenerated input type of SecurityFindingResolve */
+export type SecurityFindingResolveInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Comment that explains why the finding was resolved (maximum 50,000 characters). */
+  comment?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project the finding belongs to. */
+  projectPath: Scalars["ID"]["input"];
+  /** UUID of the finding to be resolved. */
+  uuid: Scalars["String"]["input"];
+};
+
 /** Autogenerated input type of SecurityFindingRevertToDetected */
 export type SecurityFindingRevertToDetectedInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Comment that explains why finding was reverted to detected status. */
+  /** Comment that explains why the finding was reverted to detected status (maximum 50,000 characters). */
   comment?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project the finding belongs to. Required when authenticating with a fine-grained access token. */
+  projectPath?: InputMaybe<Scalars["ID"]["input"]>;
   /** UUID of the finding to be dismissed. */
   uuid: Scalars["String"]["input"];
 };
@@ -16434,6 +19490,8 @@ export type SecurityFindingRevertToDetectedInput = {
 export type SecurityFindingSeverityOverrideInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project the finding belongs to. Required when authenticating with a fine-grained access token. */
+  projectPath?: InputMaybe<Scalars["ID"]["input"]>;
   /** New severity value for the finding. */
   severity: VulnerabilitySeverity;
   /** UUID of the finding to modify. */
@@ -16535,6 +19593,8 @@ export type SecurityRefsUntrackInput = {
 export enum SecurityReportTypeEnum {
   /** API FUZZING scan report */
   ApiFuzzing = "API_FUZZING",
+  /** BUSINESS LOGIC scan report */
+  BusinessLogic = "BUSINESS_LOGIC",
   /** CLUSTER IMAGE SCANNING scan report */
   ClusterImageScanning = "CLUSTER_IMAGE_SCANNING",
   /** CONTAINER SCANNING scan report */
@@ -16553,22 +19613,67 @@ export enum SecurityReportTypeEnum {
   SastIac = "SAST_IAC",
   /** SECRET DETECTION scan report */
   SecretDetection = "SECRET_DETECTION",
+  /** Skill Analyzer scan report. */
+  SkillAnalyzer = "SKILL_ANALYZER",
+}
+
+/** Whether credits were measured for a Business Logic scan estimate. */
+export enum SecurityScanEstimateState {
+  /** Credits were not measured for the model or effort. */
+  NotMeasured = "NOT_MEASURED",
+  /** Credits were measured for the model and effort. */
+  Range = "RANGE",
+}
+
+/** Controls GitLab Advanced SAST diff-based scanning. */
+export enum SecurityScanProfileAdvancedSastPartialScan {
+  /**
+   * Enable diff-based scanning. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  Differential = "DIFFERENTIAL",
+  /**
+   * Disable diff-based scanning. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  Disabled = "DISABLED",
 }
 
 /** Autogenerated input type of SecurityScanProfileAttach */
 export type SecurityScanProfileAttachInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Group IDs to attach the profile to. */
+  /** Group IDs to attach the profile to. Applies the profile to all subgroups and projects in the specified group. Errors for these projects are not returned. */
   groupIds?: InputMaybe<Array<Scalars["GroupID"]["input"]>>;
+  /** How to attach the profile relative to existing profiles of the same scan type. Defaults to `SET`. */
+  mode?: InputMaybe<SecurityScanProfileAttachMode>;
   /** Project IDs to attach the profile to. */
   projectIds?: InputMaybe<Array<Scalars["ProjectID"]["input"]>>;
-  /** Security scan profile ID to attach. */
+  /** Security scan profile ID to attach. For a default profile, use its identifier. For example, `gid://gitlab/Security::ScanProfile/sast`. */
   securityScanProfileId: Scalars["SecurityScanProfileID"]["input"];
 };
 
+/** Attach mode for security scan profiles */
+export enum SecurityScanProfileAttachMode {
+  /** Adds the profile alongside existing profiles of the same type. */
+  Append = "APPEND",
+  /** Attaches the profile only to projects that have no profile of the same type. */
+  FillProfileGaps = "FILL_PROFILE_GAPS",
+  /** Attaches the profile only to projects that have no profile of the same type and no scan coverage for that type. */
+  FillScanGaps = "FILL_SCAN_GAPS",
+  /** Replaces existing profiles of the same type, only on projects that already have one. */
+  Replace = "REPLACE",
+  /** Attaches the profile to all target projects and removes other profiles of the same type. */
+  Set = "SET",
+}
+
 /** Auto-remediation configuration for a dependency scanning post-processing scan profile. */
 export type SecurityScanProfileAutoRemediationInput = {
+  /**
+   * Whether to batch updates into one merge request per lockfile. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  batchUpdates?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
    * Minimum number of days after a package is released before it can be used. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
@@ -16580,10 +19685,20 @@ export type SecurityScanProfileAutoRemediationInput = {
    */
   enabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
+   * Maximum number of dependency updates in one batch merge request. Further updates wait for the next run. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  maxUpdatesPerBatch?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
    * Maximum number of open auto-remediation merge requests at once. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
    */
   openMergeRequestsLimit?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Runner tags applied to the auto-remediation job. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  runnerTags?: InputMaybe<Array<Scalars["String"]["input"]>>;
   /**
    * Minimum vulnerability severity that triggers an automated upgrade. Findings below this threshold are skipped. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
@@ -16599,15 +19714,30 @@ export type SecurityScanProfileAutoRemediationInput = {
 /** Typed configuration for a scan profile trigger. Exactly one member may be set, and it must match the scan profile type. */
 export type SecurityScanProfileConfigurationInput = {
   /**
+   * Configuration for a dependency scanning scan profile. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  dependencyScanning?: InputMaybe<SecurityScanProfileDependencyScanningConfigurationInput>;
+  /**
    * Configuration for a dependency scanning post-processing scan profile. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
    */
   dependencyScanningPostProcessing?: InputMaybe<SecurityScanProfileDependencyScanningPostProcessingConfigurationInput>;
   /**
+   * Configuration for a SAST scan profile. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  sast?: InputMaybe<SecurityScanProfileSastConfigurationInput>;
+  /**
    * Configuration for a secret detection scan profile. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
    */
   secretDetection?: InputMaybe<SecurityScanProfileSecretDetectionConfigurationInput>;
+  /**
+   * Configuration for a triage and remediation scan profile. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  triageAndRemediation?: InputMaybe<SecurityScanProfileTriageAndRemediationConfigurationInput>;
 };
 
 /** Autogenerated input type of SecurityScanProfileCreate */
@@ -16636,6 +19766,161 @@ export type SecurityScanProfileDeleteInput = {
   id: Scalars["SecurityScanProfileID"]["input"];
 };
 
+/** Dependency resolution job that can be disabled. */
+export enum SecurityScanProfileDependencyResolutionJob {
+  /**
+   * Gradle dependency resolution job. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Gradle = "GRADLE",
+  /**
+   * Maven dependency resolution job. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Maven = "MAVEN",
+  /**
+   * Python dependency resolution job. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Python = "PYTHON",
+}
+
+/** Configuration for a dependency scanning scan profile. */
+export type SecurityScanProfileDependencyScanningConfigurationInput = {
+  /**
+   * CA certificate bundle to trust. The bundle is added to the system's certificates and used by other tools during the scan. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  additionalCaCertBundle?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Version tag of the dependency scanning analyzer image. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  analyzerImageVersion?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Vulnerability scanning API initial delay in seconds before downloading scan results, from 1 to 120. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  apiScanDownloadDelay?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Vulnerability scanning API request timeout in seconds, from 5 to 300. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  apiTimeout?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Resolution jobs to disable. By default, all available resolution jobs are enabled. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  disabledResolutionJobs?: InputMaybe<
+    Array<SecurityScanProfileDependencyResolutionJob>
+  >;
+  /**
+   * Enable manifest fallback for dependency scanning. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  enableManifestFallback?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Enable the vulnerability analysis of generated SBOMs. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  enableVulnerabilityScan?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Glob paths excluded from the scan. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  excludedPaths?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Additional command-line options passed to Gradle during dependency resolution. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  gradleCliOpts?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Image used by the Gradle dependency resolution job. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  gradleResolutionImage?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Include development and test dependencies when scanning a supported file. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  includeDevDependencies?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Additional arguments passed to Maven during dependency resolution. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  mavenArgs?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Version of maven-dependency-plugin used during resolution. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  mavenDependencyPluginVersion?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Image used by the Maven dependency resolution job. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  mavenResolutionImage?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Specifies the directory depth the analyzer should scan. A value of -1 scans all directories. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  maxDepth?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Path to install Python packages for analysis. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  pipDependencyPath?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Additional URLs of Python package indexes to use in addition to pipIndexUrl. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  pipExtraIndexUrl?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Base URL of the Python Package Index. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  pipIndexUrl?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Custom pip manifest file name pattern to use for dependency resolution and manifest scanning. The pattern matches file names only, not directory paths. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  pipManifestFileNamePattern?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Custom pipcompile lockfile file name pattern to use when analyzing. The pattern matches file names only, not directory paths. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  pipcompileLockfileFileNamePattern?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Image used by the Python dependency resolution job. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  pythonResolutionImage?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Runner tags to set on the jobs the profile injects. Maximum of 20 tags, up to 255 characters each. Commas and CI/CD variable references are not allowed. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  runnerTags?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Ignore hidden directories when searching for supported files. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  searchIgnoreHiddenDirs?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Prefix for the container registry from which the analyzer image is pulled. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  secureAnalyzersPrefix?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Logging level used by the analyzer. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  secureLogLevel?: InputMaybe<SecurityScanProfileSecureLogLevel>;
+  /**
+   * Enable static reachability. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  staticReachabilityEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+};
+
 /** Configuration for a dependency scanning post-processing scan profile. */
 export type SecurityScanProfileDependencyScanningPostProcessingConfigurationInput =
   {
@@ -16650,13 +19935,46 @@ export type SecurityScanProfileDependencyScanningPostProcessingConfigurationInpu
 export type SecurityScanProfileDetachInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Group IDs to detach the profile from. */
+  /** Group IDs to detach the profile from. Detaches the profile from all subgroups and projects in the specified group. Errors for these projects are not returned. */
   groupIds?: InputMaybe<Array<Scalars["GroupID"]["input"]>>;
   /** Project IDs to detach the profile from. */
   projectIds?: InputMaybe<Array<Scalars["ProjectID"]["input"]>>;
-  /** Security scan profile ID to detach. */
+  /** Security scan profile ID to detach. Must be the ID of a profile, or the identifier of a default profile, such as `gid://gitlab/Security::ScanProfile/sast`. */
   securityScanProfileId: Scalars["SecurityScanProfileID"]["input"];
 };
+
+/** False positive assessment a finding must carry to be acted on. */
+export enum SecurityScanProfileFalsePositiveConfidence {
+  /**
+   * Restrict to findings assessed as likely false positives. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  LikelyFalsePositive = "LIKELY_FALSE_POSITIVE",
+  /**
+   * Restrict to findings assessed as likely not false positives. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  LikelyNotFalsePositive = "LIKELY_NOT_FALSE_POSITIVE",
+}
+
+/** Minimum confidence level of findings reported by GitLab Secret Scanning. */
+export enum SecurityScanProfileGssMinConfidence {
+  /**
+   * Report only findings of high confidence. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  High = "HIGH",
+  /**
+   * Report findings of any confidence. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  Low = "LOW",
+  /**
+   * Report findings of medium or high confidence. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  Medium = "MEDIUM",
+}
 
 /** Suffix appended to the analyzer image name. */
 export enum SecurityScanProfileImageSuffix {
@@ -16672,13 +19990,147 @@ export enum SecurityScanProfileImageSuffix {
   Fips = "FIPS",
 }
 
+/** Autogenerated input type of SecurityScanProfileRun */
+export type SecurityScanProfileRunInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the project to scan. */
+  projectPath: Scalars["ID"]["input"];
+};
+
+/** Whether a triage and remediation capability runs automatically or on demand. */
+export enum SecurityScanProfileRunMode {
+  /**
+   * Run automatically as findings appear. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  Auto = "AUTO",
+  /**
+   * Run only when triggered by a user. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  Manual = "MANUAL",
+}
+
+/** Configuration for a SAST scan profile. */
+export type SecurityScanProfileSastConfigurationInput = {
+  /**
+   * Controls GitLab Advanced SAST diff-based scanning. Use 'differential' to enable, 'false' to disable. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  advancedSastPartialScan?: InputMaybe<SecurityScanProfileAdvancedSastPartialScan>;
+  /**
+   * Tag of the analyzer image to use. Warning: Setting this value overrides the pinned image tag for all SAST analyzers, which can cause analyzer failures if they require specific versions. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  analyzerImageTag?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Analyzers excluded from the scan. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  excludedAnalyzers?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Glob paths excluded from the scan. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  excludedPaths?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Whether GitLab Advanced SAST incremental scanning is enabled. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  gitlabAdvSastIncrScan?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Suffix appended to the analyzer image name. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  imageSuffix?: InputMaybe<SecurityScanProfileImageSuffix>;
+  /**
+   * Runner tags to set on the jobs the profile injects. Maximum of 20 tags, up to 255 characters each. Commas and CI/CD variable references are not allowed. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  runnerTags?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Prefix for the container registry from which the analyzer image is pulled. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  secureAnalyzersPrefix?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Configuration for the SAST false positive detection trigger of a triage and remediation scan profile. */
+export type SecurityScanProfileSastFalsePositiveInput = {
+  /**
+   * CWE identifiers to restrict false positive detection to. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  cweClasses?: InputMaybe<Array<Scalars["CweIdentifier"]["input"]>>;
+  /**
+   * Whether false positive detection runs automatically or only when triggered by a user. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  runMode?: InputMaybe<SecurityScanProfileRunMode>;
+  /**
+   * Minimum vulnerability severity that triggers false positive detection. Findings below this threshold are skipped. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  severityLevel?: InputMaybe<VulnerabilitySeverity>;
+};
+
+/** Configuration for the SAST vulnerability resolution trigger of a triage and remediation scan profile. */
+export type SecurityScanProfileSastVulnerabilityResolutionInput = {
+  /**
+   * CWE identifiers to restrict resolution to. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  cweClasses?: InputMaybe<Array<Scalars["CweIdentifier"]["input"]>>;
+  /**
+   * Restricts resolution to findings carrying the given false positive assessment. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  falsePositiveConfidence?: InputMaybe<SecurityScanProfileFalsePositiveConfidence>;
+  /**
+   * Maximum number of open merge requests resolution may have at once, from 0 to 100. Null means no limit. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  openMergeRequestsLimit?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Whether resolution runs automatically or only when triggered by a user. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  runMode?: InputMaybe<SecurityScanProfileRunMode>;
+  /**
+   * Minimum vulnerability severity that triggers a resolution attempt. Findings below this threshold are skipped. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  severityLevel?: InputMaybe<VulnerabilitySeverity>;
+};
+
 /** Configuration for a secret detection scan profile. */
 export type SecurityScanProfileSecretDetectionConfigurationInput = {
+  /**
+   * Whether to run the GitLab Secret Scanning analyzer instead of the default analyzer. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  enableGss?: InputMaybe<Scalars["Boolean"]["input"]>;
   /**
    * Glob paths excluded from the scan. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
    */
   excludedPaths?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
+   * Version tag of the GitLab Secret Scanning analyzer image. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  gssAnalyzerVersion?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Whether GitLab Secret Scanning detects generic secrets. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  gssEnableGenericSecrets?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /**
+   * Minimum confidence level of findings reported by GitLab Secret Scanning. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  gssMinConfidence?: InputMaybe<SecurityScanProfileGssMinConfidence>;
   /**
    * Whether to scan the full git history instead of only the current state. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
@@ -16700,10 +20152,87 @@ export type SecurityScanProfileSecretDetectionConfigurationInput = {
    */
   rulesetGitReference?: InputMaybe<Scalars["String"]["input"]>;
   /**
+   * Runner tags to set on the jobs the profile injects. Maximum of 20 tags, up to 255 characters each. Commas and CI/CD variable references are not allowed. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  runnerTags?: InputMaybe<Array<Scalars["String"]["input"]>>;
+  /**
    * Prefix for the container registry from which the analyzer image is pulled. Introduced in GitLab 19.3: Status: Experiment.
    * @deprecated Status: Experiment. Introduced in GitLab 19.3.
    */
   secureAnalyzersPrefix?: InputMaybe<Scalars["String"]["input"]>;
+};
+
+/** Configuration for the secret detection false positive detection trigger of a triage and remediation scan profile. */
+export type SecurityScanProfileSecretDetectionFalsePositiveInput = {
+  /**
+   * Whether false positive detection runs automatically or only when triggered by a user. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  runMode?: InputMaybe<SecurityScanProfileRunMode>;
+  /**
+   * Minimum vulnerability severity that triggers false positive detection. Findings below this threshold are skipped. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  severityLevel?: InputMaybe<VulnerabilitySeverity>;
+};
+
+/** Logging level used by the analyzer. */
+export enum SecurityScanProfileSecureLogLevel {
+  /**
+   * Debug messages and above. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Debug = "DEBUG",
+  /**
+   * Error messages and above. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Error = "ERROR",
+  /**
+   * Fatal messages only. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Fatal = "FATAL",
+  /**
+   * Informational messages and above. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Info = "INFO",
+  /**
+   * Warning messages and above. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  Warn = "WARN",
+}
+
+/** Configuration for a triage and remediation scan profile trigger. Exactly one member may be set, and it must match the trigger type it is attached to. */
+export type SecurityScanProfileTriageAndRemediationConfigurationInput = {
+  /**
+   * Configuration for the SAST false positive detection trigger. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  sastFalsePositive?: InputMaybe<SecurityScanProfileSastFalsePositiveInput>;
+  /**
+   * Configuration for the SAST vulnerability resolution trigger. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  sastVulnerabilityResolution?: InputMaybe<SecurityScanProfileSastVulnerabilityResolutionInput>;
+  /**
+   * Configuration for the SBOM ingested trigger. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  sbomIngested?: InputMaybe<SecurityScanProfileDependencyScanningPostProcessingConfigurationInput>;
+  /**
+   * Configuration for the secret detection false positive detection trigger. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  secretDetectionFalsePositive?: InputMaybe<SecurityScanProfileSecretDetectionFalsePositiveInput>;
+  /**
+   * Configuration for the vulnerability enrichment trigger. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  vulnerabilityEnrichment?: InputMaybe<SecurityScanProfileVulnerabilityEnrichmentInput>;
 };
 
 /** A trigger, with optional configuration, for a scan profile. */
@@ -16719,6 +20248,8 @@ export type SecurityScanProfileTriggerInput = {
 
 /** Scan profile type */
 export enum SecurityScanProfileType {
+  /** Business logic. Available only when the Experiment and beta features setting and the `bl_security_analyzer` feature flag are enabled for the top-level group. On GitLab Self-Managed and GitLab Dedicated, the instance-level setting applies instead of the group setting. Otherwise, scan profiles are hidden and cannot be created or updated. */
+  BusinessLogic = "BUSINESS_LOGIC",
   /** Container scanning */
   ContainerScanning = "CONTAINER_SCANNING",
   /** Dependency scanning */
@@ -16732,6 +20263,16 @@ export enum SecurityScanProfileType {
   Sast = "SAST",
   /** Secret detection */
   SecretDetection = "SECRET_DETECTION",
+  /**
+   * Skill Analyzer. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  SkillAnalyzer = "SKILL_ANALYZER",
+  /**
+   * Triage and remediation. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  TriageAndRemediation = "TRIAGE_AND_REMEDIATION",
 }
 
 /** Autogenerated input type of SecurityScanProfileUpdate */
@@ -16769,10 +20310,60 @@ export enum SecurityScanProfileUpgradePolicy {
   Patch = "PATCH",
 }
 
+/** Kind of value a scan profile configuration variable takes. */
+export enum SecurityScanProfileVariableValueType {
+  /**
+   * True or false. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  Boolean = "BOOLEAN",
+  /**
+   * One of the values listed in the variable options. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  Enum = "ENUM",
+  /**
+   * Whole number. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  Integer = "INTEGER",
+  /**
+   * Any number of values listed in the variable options. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  MultiSelect = "MULTI_SELECT",
+  /**
+   * Single string. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  String = "STRING",
+  /**
+   * List of strings. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  StringList = "STRING_LIST",
+}
+
+/** Configuration for the vulnerability enrichment trigger of a triage and remediation scan profile. */
+export type SecurityScanProfileVulnerabilityEnrichmentInput = {
+  /**
+   * Whether enrichment runs automatically or only when triggered by a user. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  runMode?: InputMaybe<SecurityScanProfileRunMode>;
+  /**
+   * Minimum vulnerability severity that triggers enrichment. Findings below this threshold are skipped. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  severityLevel?: InputMaybe<VulnerabilitySeverity>;
+};
+
 /** The type of the security scanner */
 export enum SecurityScannerType {
   /** API fuzzing scanner */
   ApiFuzzing = "API_FUZZING",
+  /** Business logic scanner */
+  BusinessLogic = "BUSINESS_LOGIC",
   /** Cluster image scanning scanner */
   ClusterImageScanning = "CLUSTER_IMAGE_SCANNING",
   /** Container scanning scanner */
@@ -16791,13 +20382,15 @@ export enum SecurityScannerType {
   SastIac = "SAST_IAC",
   /** Secret detection scanner */
   SecretDetection = "SECRET_DETECTION",
+  /** Skill Analyzer scanner. */
+  SkillAnalyzer = "SKILL_ANALYZER",
 }
 
 /** Return vulnerabilities scoped to certain types of refs. */
 export enum SecurityTrackedRefScope {
-  /** Returns all tracked refs. This is the same as omitting the filter. */
+  /** Returns results on all tracked refs, including refs that are not default branches. */
   AllRefs = "ALL_REFS",
-  /** Returns vulnerabilities that are on a default branch. */
+  /** Returns only results on default branches. */
   DefaultBranches = "DEFAULT_BRANCHES",
 }
 
@@ -16829,6 +20422,16 @@ export type SecurityTrainingUpdateInput = {
   projectPath: Scalars["ID"]["input"];
   /** ID of the provider. */
   providerId: Scalars["SecurityTrainingProviderID"]["input"];
+};
+
+/** Autogenerated input type of SecurityUpdateTrackedContextQuota */
+export type SecurityUpdateTrackedContextQuotaInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Organization to update the quota for. */
+  organizationId: Scalars["OrganizationsOrganizationID"]["input"];
+  /** New tracked security context quota limit for the organization. */
+  quota: Scalars["Int"]["input"];
 };
 
 /** State of a Sentry error */
@@ -17097,6 +20700,14 @@ export enum SharedRunnersSetting {
   Enabled = "ENABLED",
 }
 
+/** Values for the navigation mode of the left sidebar */
+export enum SidebarNavigationMode {
+  /** Show pinned items and all navigation categories. */
+  AllCategories = "ALL_CATEGORIES",
+  /** Show only pinned items. */
+  Compact = "COMPACT",
+}
+
 /** Type of a snippet blob input action */
 export enum SnippetBlobActionEnum {
   /** Create a snippet blob. */
@@ -17113,8 +20724,13 @@ export enum SnippetBlobActionEnum {
 export type SnippetBlobActionInputType = {
   /** Type of input action. */
   action: SnippetBlobActionEnum;
-  /** Snippet file content. */
+  /**
+   * Snippet file content. Deprecated in GitLab 19.7: Use `contentFile`.
+   * @deprecated Use `contentFile`. Deprecated in GitLab 19.7.
+   */
   content?: InputMaybe<Scalars["String"]["input"]>;
+  /** Snippet file content, provided as a UTF-8 encoded file upload. */
+  contentFile?: InputMaybe<Scalars["Upload"]["input"]>;
   /** Path of the snippet file. */
   filePath: Scalars["String"]["input"];
   /** Previous path of the snippet file. */
@@ -17186,6 +20802,84 @@ export enum SourceUserSort {
   /** Status of the mapping by descending order. */
   StatusDesc = "STATUS_DESC",
 }
+
+/** Autogenerated input type of SpendProfileCreate */
+export type SpendProfileCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Indicates whether to create the default spend profile. Cannot be changed later. */
+  isDefault?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Name of the spend profile. Must be unique in the subscription or instance. */
+  name: Scalars["String"]["input"];
+  /** Path of the top-level group. Required on GitLab.com unless `organizationId` is given. Omit on GitLab Self-Managed and GitLab Dedicated. */
+  namespacePath?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the organization. GitLab.com only. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+  /** Cap on the credits the members of the spend profile use together. */
+  sharedCap?: InputMaybe<Scalars["Float"]["input"]>;
+  /** Indicates whether the shared cap is enabled. */
+  sharedCapEnabled: Scalars["Boolean"]["input"];
+};
+
+/** Autogenerated input type of SpendProfileDelete */
+export type SpendProfileDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the spend profile. */
+  id: Scalars["String"]["input"];
+  /** Path of the top-level group. Required on GitLab.com unless `organizationId` is given. Omit on GitLab Self-Managed and GitLab Dedicated. */
+  namespacePath?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the organization. GitLab.com only. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+};
+
+/** Autogenerated input type of SpendProfileMembersAdd */
+export type SpendProfileMembersAddInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the spend profile. */
+  id: Scalars["String"]["input"];
+  /** Indicates whether to move users who are in another spend profile. When false, the request fails and lists them in `memberErrors`. */
+  moveFromOtherProfiles?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** Path of the top-level group. Required on GitLab.com unless `organizationId` is given. Omit on GitLab Self-Managed and GitLab Dedicated. */
+  namespacePath?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the organization. GitLab.com only. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+  /** Global IDs of the users to add, at most 200. On GitLab.com, the users must be members of the top-level group, or of the organization when `organizationId` is given. */
+  userIds: Array<Scalars["UserID"]["input"]>;
+};
+
+/** Autogenerated input type of SpendProfileMembersRemove */
+export type SpendProfileMembersRemoveInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the spend profile. */
+  id: Scalars["String"]["input"];
+  /** Path of the top-level group. Required on GitLab.com unless `organizationId` is given. Omit on GitLab Self-Managed and GitLab Dedicated. */
+  namespacePath?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the organization. GitLab.com only. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+  /** Global IDs of the users to remove, at most 500. */
+  userIds: Array<Scalars["UserID"]["input"]>;
+};
+
+/** Autogenerated input type of SpendProfileUpdate */
+export type SpendProfileUpdateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** ID of the spend profile. */
+  id: Scalars["String"]["input"];
+  /** Name of the spend profile. Must be unique in the subscription or instance. */
+  name?: InputMaybe<Scalars["String"]["input"]>;
+  /** Path of the top-level group. Required on GitLab.com unless `organizationId` is given. Omit on GitLab Self-Managed and GitLab Dedicated. */
+  namespacePath?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the organization. GitLab.com only. */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
+  /** Cap on the credits the members of the spend profile use together. Pass null to clear the cap, allowed only when `sharedCapEnabled` is false. */
+  sharedCap?: InputMaybe<Scalars["Float"]["input"]>;
+  /** Indicates whether the shared cap is enabled. */
+  sharedCapEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
+};
 
 /** Options for default squash behaviour for merge requests */
 export enum SquashOptionSetting {
@@ -17271,6 +20965,22 @@ export type TagDeleteInput = {
   projectPath: Scalars["ID"]["input"];
 };
 
+/** Values for sorting repository tags. */
+export enum TagSort {
+  /** Name by ascending order. */
+  NameAsc = "NAME_ASC",
+  /** Name by descending order. */
+  NameDesc = "NAME_DESC",
+  /** Tag creation date by ascending order. */
+  UpdatedAsc = "UPDATED_ASC",
+  /** Tag creation date by descending order. */
+  UpdatedDesc = "UPDATED_DESC",
+  /** Sort tags in ascending Git version order. */
+  VersionAsc = "VERSION_ASC",
+  /** Sort tags in descending Git version order. */
+  VersionDesc = "VERSION_DESC",
+}
+
 /** Toggles a single task list item checkbox instead of replacing the full Markdown source. */
 export type TaskListToggleInput = {
   /** Indicates the state the task list item should be toggled to. */
@@ -17283,6 +20993,14 @@ export type TaskListToggleInput = {
 
 /** Autogenerated input type of TerraformStateDelete */
 export type TerraformStateDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the Terraform state. */
+  id: Scalars["TerraformStateID"]["input"];
+};
+
+/** Autogenerated input type of TerraformStateDeletePermanently */
+export type TerraformStateDeletePermanentlyInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Global ID of the Terraform state. */
@@ -17340,6 +21058,14 @@ export enum TerraformStateProtectionRuleAllowedFrom {
   CiOnProtectedBranchOnly = "CI_ON_PROTECTED_BRANCH_ONLY",
 }
 
+/** Autogenerated input type of TerraformStateRestore */
+export type TerraformStateRestoreInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the Terraform state. */
+  id: Scalars["TerraformStateID"]["input"];
+};
+
 /** Autogenerated input type of TerraformStateUnlock */
 export type TerraformStateUnlockInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -17387,6 +21113,8 @@ export enum TimeboxReportErrorReason {
   PriorityAsc = "PRIORITY_ASC",
   /** Priority by descending order. */
   PriorityDesc = "PRIORITY_DESC",
+  /** There are too many data points to chart. */
+  TooManyDataPoints = "TOO_MANY_DATA_POINTS",
   /** There are too many events. */
   TooManyEvents = "TOO_MANY_EVENTS",
   /** This type does not support timebox reports. */
@@ -17477,6 +21205,18 @@ export type TimelineEventUpdateInput = {
   occurredAt?: InputMaybe<Scalars["Time"]["input"]>;
   /** Tags for the incident timeline event. */
   timelineEventTagNames?: InputMaybe<Array<Scalars["String"]["input"]>>;
+};
+
+/** Autogenerated input type of TimelogCategoryCreate */
+export type TimelogCategoryCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Description of the timelog category. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Name of the timelog category. */
+  name: Scalars["String"]["input"];
+  /** Namespace for the timelog category. */
+  namespaceId: Scalars["NamespaceID"]["input"];
 };
 
 /** Autogenerated input type of TimelogCreate */
@@ -17578,6 +21318,12 @@ export enum TodoActionEnum {
   MergeTrainRemoved = "merge_train_removed",
   /** Todo action name for okr_checkin_requested. */
   OkrCheckinRequested = "okr_checkin_requested",
+  /** Todo action name for orbit_access_granted. */
+  OrbitAccessGranted = "orbit_access_granted",
+  /** Todo action name for review_approved. */
+  ReviewApproved = "review_approved",
+  /** Todo action name for review_changes_requested. */
+  ReviewChangesRequested = "review_changes_requested",
   /** Todo action name for review_requested. */
   ReviewRequested = "review_requested",
   /** Todo action name for review_submitted. */
@@ -17596,6 +21342,11 @@ export enum TodoActionEnum {
 export type TodoCreateInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Global ID of a comment on the target to associate with the to-do item. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  noteId?: InputMaybe<Scalars["NoteID"]["input"]>;
   /** Global ID of the to-do item's parent. Issues, merge requests, designs, and epics are supported. */
   targetId: Scalars["TodoableID"]["input"];
 };
@@ -17802,6 +21553,35 @@ export enum TrainingUrlRequestStatus {
   Pending = "PENDING",
 }
 
+/** Whether the AI flow behind a triage and remediation capability is enabled */
+export enum TriageAndRemediationFlowStatus {
+  /**
+   * Flow is enabled. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  Available = "AVAILABLE",
+  /**
+   * Flow is available but not enabled. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  FlowNotEnabled = "FLOW_NOT_ENABLED",
+  /**
+   * Flow is not available. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  FlowUnavailable = "FLOW_UNAVAILABLE",
+  /**
+   * Foundational flows are disabled. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  FoundationalFlowsDisabled = "FOUNDATIONAL_FLOWS_DISABLED",
+  /**
+   * Capability has no AI flow, so nothing needs to be configured. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  NotApplicable = "NOT_APPLICABLE",
+}
+
 export enum TypeEnum {
   /** Snippet created independent of any project. */
   Personal = "personal",
@@ -17900,6 +21680,11 @@ export type UpdateAiToolRuleInput = {
   backgroundAccess?: InputMaybe<AiBackgroundToolPermission>;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Permission mode for External surfaces for GitLab Duo, such as GitLab Duo in Slack. Rejected when the `duo_tool_governance_messaging_surface` feature flag is disabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  externalSurfaceAccess?: InputMaybe<AiToolPermission>;
   /** Full path of the root namespace to update the tool rule for. */
   fullPath: Scalars["ID"]["input"];
   /** Permission mode for local or IDE surface. */
@@ -17908,6 +21693,11 @@ export type UpdateAiToolRuleInput = {
   projectPath?: InputMaybe<Scalars["ID"]["input"]>;
   /** Tool name string identifying the tool to update. For example, "create_issue". */
   toolId: Scalars["String"]["input"];
+  /**
+   * Access types to clear so they fall back to their defaults. The rule is deleted when every access type is unset. Introduced in GitLab 19.5: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.5.
+   */
+  unsetAccessTypes?: InputMaybe<Array<AiToolAccessType>>;
   /** Permission mode for web surface. */
   webAccess?: InputMaybe<AiToolPermission>;
 };
@@ -18041,7 +21831,7 @@ export type UpdateContainerProtectionRepositoryRuleInput = {
   minimumAccessLevelForDelete?: InputMaybe<ContainerProtectionRepositoryRuleAccessLevel>;
   /** Minimum GitLab access level required to push container images to the container repository. Valid values include `MAINTAINER`, `OWNER`, or `ADMIN`. If the value is `nil`, the default minimum access level is `DEVELOPER`. */
   minimumAccessLevelForPush?: InputMaybe<ContainerProtectionRepositoryRuleAccessLevel>;
-  /** Container repository path pattern protected by the protection rule. Must start with the project’s full path. For example: `my-project/*-prod-*`. Wildcard character `*` is allowed anywhere after the project’s full path. */
+  /** Container repository path pattern protected by the protection rule. Must start with the project's full path. For example: `my-project/*-prod-*`. Wildcard character `*` is allowed anywhere after the project's full path. */
   repositoryPathPattern?: InputMaybe<Scalars["String"]["input"]>;
 };
 
@@ -18063,13 +21853,19 @@ export type UpdateContainerProtectionTagRuleInput = {
 export type UpdateCustomDashboardInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Dashboard layout/config. */
-  config?: InputMaybe<CustomDashboardConfigInput>;
-  /** Dashboard description. */
+  /** Dashboard config, validated against the analytics dashboard JSON schema. */
+  config?: InputMaybe<Scalars["JSON"]["input"]>;
+  /**
+   * Dashboard description. Deprecated in GitLab 19.6: Use `config.description`.
+   * @deprecated Use `config.description`. Deprecated in GitLab 19.6.
+   */
   description?: InputMaybe<Scalars["String"]["input"]>;
   /** Global ID of the dashboard to update. */
   id: Scalars["AnalyticsCustomDashboardsDashboardID"]["input"];
-  /** Dashboard name. */
+  /**
+   * Dashboard name. Deprecated in GitLab 19.6: Use `config.title`.
+   * @deprecated Use `config.title`. Deprecated in GitLab 19.6.
+   */
   name?: InputMaybe<Scalars["String"]["input"]>;
 };
 
@@ -18149,7 +21945,7 @@ export type UpdateDuoWorkflowToolCallApprovalsInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Glob pattern to approve for matching tool call arguments. */
   pattern?: InputMaybe<Scalars["String"]["input"]>;
-  /** Arguments for the tool call. */
+  /** Arguments for the tool call as a JSON-encoded string. */
   toolCallArgs?: InputMaybe<Scalars["JSON"]["input"]>;
   /** Name of the tool to approve. */
   toolName: Scalars["String"]["input"];
@@ -18250,6 +22046,11 @@ export type UpdateIssueInput = {
   iid: Scalars["String"]["input"];
   /** IDs of labels to be set. Replaces existing issue labels. */
   labelIds?: InputMaybe<Array<Scalars["ID"]["input"]>>;
+  /**
+   * Value of `lockVersion` when the object was last read. If its title or description changed after that, updates that change the title or description fail and return the current object. If omitted, no check is performed. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  lockVersion?: InputMaybe<Scalars["Int"]["input"]>;
   /** Indicates discussion is locked on the issue. */
   locked?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** ID of the milestone to assign to the issue. Accepts either a global ID, for example `"gid://gitlab/Milestone/42"`, or a numeric ID, for example `"42"`. On update milestone will be removed if set to null. */
@@ -18294,7 +22095,7 @@ export type UpdateNamespacePackageSettingsInput = {
   auditEventsEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** When generic_duplicates_allowed is false, you can publish duplicate packages with names that match this regex. Otherwise, this setting has no effect. */
+  /** When generic_duplicates_allowed is false, you can publish duplicate packages with names or versions that match this regex. When generic_duplicates_allowed is true, duplicate packages with names or versions that match this regex are rejected. */
   genericDuplicateExceptionRegex?: InputMaybe<
     Scalars["UntrustedRegexp"]["input"]
   >;
@@ -18310,7 +22111,7 @@ export type UpdateNamespacePackageSettingsInput = {
   lockRubygemsPackageRequestsForwarding?: InputMaybe<
     Scalars["Boolean"]["input"]
   >;
-  /** When maven_duplicates_allowed is false, you can publish duplicate packages with names that match this regex. Otherwise, this setting has no effect. */
+  /** When maven_duplicates_allowed is false, you can publish duplicate packages with names or versions that match this regex. When maven_duplicates_allowed is true, duplicate packages with names or versions that match this regex are rejected. */
   mavenDuplicateExceptionRegex?: InputMaybe<
     Scalars["UntrustedRegexp"]["input"]
   >;
@@ -18322,7 +22123,7 @@ export type UpdateNamespacePackageSettingsInput = {
   namespacePath: Scalars["ID"]["input"];
   /** Indicates whether npm package forwarding is allowed for the namespace. */
   npmPackageRequestsForwarding?: InputMaybe<Scalars["Boolean"]["input"]>;
-  /** When nuget_duplicates_allowed is false, you can publish duplicate packages with names that match this regex. Otherwise, this setting has no effect.  */
+  /** When nuget_duplicates_allowed is false, you can publish duplicate packages with names or versions that match this regex. When nuget_duplicates_allowed is true, duplicate packages with names or versions that match this regex are rejected. */
   nugetDuplicateExceptionRegex?: InputMaybe<
     Scalars["UntrustedRegexp"]["input"]
   >;
@@ -18332,9 +22133,15 @@ export type UpdateNamespacePackageSettingsInput = {
   nugetSymbolServerEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Indicates whether PyPI package forwarding is allowed for the namespace. */
   pypiPackageRequestsForwarding?: InputMaybe<Scalars["Boolean"]["input"]>;
+  /** When rubygems_duplicates_allowed is false, you can publish duplicate packages with names or versions that match this regex. When rubygems_duplicates_allowed is true, duplicate packages with names or versions that match this regex are rejected. */
+  rubygemsDuplicateExceptionRegex?: InputMaybe<
+    Scalars["UntrustedRegexp"]["input"]
+  >;
+  /** Indicates whether duplicate RubyGems packages are allowed for the namespace. */
+  rubygemsDuplicatesAllowed?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Indicates whether RubyGems package forwarding is allowed for the namespace. */
   rubygemsPackageRequestsForwarding?: InputMaybe<Scalars["Boolean"]["input"]>;
-  /** When terraform_module_duplicates_allowed is false, you can publish duplicate packages with names that match this regex. Otherwise, this setting has no effect. */
+  /** When terraform_module_duplicates_allowed is false, you can publish duplicate packages with names that match this regex. When terraform_module_duplicates_allowed is true, duplicate packages with names that match this regex are rejected. */
   terraformModuleDuplicateExceptionRegex?: InputMaybe<
     Scalars["UntrustedRegexp"]["input"]
   >;
@@ -18356,6 +22163,13 @@ export type UpdateNoteInput = {
 export type UpdatePackagesCleanupPolicyInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Number of days after which generic packages that have not been downloaded are deleted. `null` when disabled. The value is ignored unless the `packages_cleanup_delete_generic_not_downloaded` feature flag is enabled. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  deleteGenericPackagesNotDownloadedInDays?: InputMaybe<
+    Scalars["Int"]["input"]
+  >;
   /** Number of duplicated package files to retain. */
   keepNDuplicatedPackageFiles?: InputMaybe<PackagesCleanupKeepDuplicatedPackageFilesEnum>;
   /** Project path where the packages cleanup policy is located. */
@@ -18513,12 +22327,27 @@ export type UploadDeleteInput = {
 export type UpsertFlatUserCapInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Default per-user budget cap per UTC calendar day, applied to all users. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  dailyCap?: InputMaybe<Scalars["Float"]["input"]>;
+  /**
+   * Indicates whether the default per-user daily budget cap is enabled. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  dailyCapEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Default per-user budget cap applied to all users. */
-  flatUserCap: Scalars["Float"]["input"];
+  flatUserCap?: InputMaybe<Scalars["Float"]["input"]>;
   /** Whether the flat per-user budget cap is enabled. */
-  flatUserCapEnabled: Scalars["Boolean"]["input"];
+  flatUserCapEnabled?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Path of the top-level group namespace. Omit for self-managed instance scope. */
   namespacePath?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Global ID of the organization. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
 };
 
 /** Autogenerated input type of UpsertUserBudgetCapOverrides */
@@ -18527,6 +22356,11 @@ export type UpsertUserBudgetCapOverridesInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Path of the top-level group namespace. Omit for self-managed instance scope. */
   namespacePath?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Global ID of the organization. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  organizationId?: InputMaybe<Scalars["OrganizationsOrganizationID"]["input"]>;
   /** List of per-user budget cap overrides to upsert. */
   overrides: Array<BudgetCapUserOverrideInput>;
 };
@@ -18607,16 +22441,28 @@ export type UserCalloutCreateInput = {
   featureName: Scalars["String"]["input"];
 };
 
+/** Autogenerated input type of UserCalloutDelete */
+export type UserCalloutDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Feature name of the callout dismissal to delete. */
+  featureName: Scalars["String"]["input"];
+};
+
 /** Name of the feature that the callout is for. */
 export enum UserCalloutFeatureNameEnum {
   /** Callout feature name for active_user_count_threshold. */
   ActiveUserCountThreshold = "ACTIVE_USER_COUNT_THRESHOLD",
+  /** Callout feature name for analytics_dashboards_explore_intro_banner. */
+  AnalyticsDashboardsExploreIntroBanner = "ANALYTICS_DASHBOARDS_EXPLORE_INTRO_BANNER",
   /** Callout feature name for branch_rules_tip_callout. */
   BranchRulesTipCallout = "BRANCH_RULES_TIP_CALLOUT",
   /** Callout feature name for buy_pipeline_minutes_notification_dot. */
   BuyPipelineMinutesNotificationDot = "BUY_PIPELINE_MINUTES_NOTIFICATION_DOT",
   /** Callout feature name for canary_deployment. */
   CanaryDeployment = "CANARY_DEPLOYMENT",
+  /** Callout feature name for ci_catalog_release_alert. */
+  CiCatalogReleaseAlert = "CI_CATALOG_RELEASE_ALERT",
   /** Callout feature name for ci_deprecation_warning_for_types_keyword. */
   CiDeprecationWarningForTypesKeyword = "CI_DEPRECATION_WARNING_FOR_TYPES_KEYWORD",
   /** Callout feature name for ci_minutes_limit_alert_danger_stage. */
@@ -18629,6 +22475,8 @@ export enum UserCalloutFeatureNameEnum {
   ClusterSecurityWarning = "CLUSTER_SECURITY_WARNING",
   /** Callout feature name for duo_amazon_q_alert. */
   DuoAmazonQAlert = "DUO_AMAZON_Q_ALERT",
+  /** Callout feature name for duo_code_review_standard_promo. */
+  DuoCodeReviewStandardPromo = "DUO_CODE_REVIEW_STANDARD_PROMO",
   /** Callout feature name for duo_panel_auto_expanded. */
   DuoPanelAutoExpanded = "DUO_PANEL_AUTO_EXPANDED",
   /** Callout feature name for duo_panel_empty_state_auto_expanded. */
@@ -18645,10 +22493,6 @@ export enum UserCalloutFeatureNameEnum {
   FileTreeBrowserPopover = "FILE_TREE_BROWSER_POPOVER",
   /** Callout feature name for focused_vulnerability_reporting. */
   FocusedVulnerabilityReporting = "FOCUSED_VULNERABILITY_REPORTING",
-  /** Callout feature name for geo_enable_hashed_storage. */
-  GeoEnableHashedStorage = "GEO_ENABLE_HASHED_STORAGE",
-  /** Callout feature name for geo_migrate_hashed_storage. */
-  GeoMigrateHashedStorage = "GEO_MIGRATE_HASHED_STORAGE",
   /** Callout feature name for gke_cluster_integration. */
   GkeClusterIntegration = "GKE_CLUSTER_INTEGRATION",
   /** Callout feature name for gold_trial_billings. */
@@ -18675,6 +22519,10 @@ export enum UserCalloutFeatureNameEnum {
   NewUserSignupsCapReached = "NEW_USER_SIGNUPS_CAP_REACHED",
   /** Callout feature name for openssl_callout. */
   OpensslCallout = "OPENSSL_CALLOUT",
+  /** Callout feature name for orbit_discovery_card. */
+  OrbitDiscoveryCard = "ORBIT_DISCOVERY_CARD",
+  /** Callout feature name for organization_rollout_callout. */
+  OrganizationRolloutCallout = "ORGANIZATION_ROLLOUT_CALLOUT",
   /** Callout feature name for period_in_terraform_state_name_alert. */
   PeriodInTerraformStateNameAlert = "PERIOD_IN_TERRAFORM_STATE_NAME_ALERT",
   /** Callout feature name for personal_access_token_expiry. */
@@ -18693,14 +22541,22 @@ export enum UserCalloutFeatureNameEnum {
   ProfilePersonalAccessTokenExpiry = "PROFILE_PERSONAL_ACCESS_TOKEN_EXPIRY",
   /** Callout feature name for project_repository_limit_alert_warning_threshold. */
   ProjectRepositoryLimitAlertWarningThreshold = "PROJECT_REPOSITORY_LIMIT_ALERT_WARNING_THRESHOLD",
+  /** Callout feature name for rebased_2026_promo. */
+  Rebased_2026Promo = "REBASED_2026_PROMO",
   /** Callout feature name for registration_enabled_callout. */
   RegistrationEnabledCallout = "REGISTRATION_ENABLED_CALLOUT",
   /** Callout feature name for secrets_manager_nav_badge. */
   SecretsManagerNavBadge = "SECRETS_MANAGER_NAV_BADGE",
   /** Callout feature name for security_configuration_devops_alert. */
   SecurityConfigurationDevopsAlert = "SECURITY_CONFIGURATION_DEVOPS_ALERT",
+  /** Callout feature name for security_configuration_nav_indicator. */
+  SecurityConfigurationNavIndicator = "SECURITY_CONFIGURATION_NAV_INDICATOR",
   /** Callout feature name for security_configuration_upgrade_banner. */
   SecurityConfigurationUpgradeBanner = "SECURITY_CONFIGURATION_UPGRADE_BANNER",
+  /** Callout feature name for security_inventory_capabilities_new_label. */
+  SecurityInventoryCapabilitiesNewLabel = "SECURITY_INVENTORY_CAPABILITIES_NEW_LABEL",
+  /** Callout feature name for security_inventory_nav_indicator. */
+  SecurityInventoryNavIndicator = "SECURITY_INVENTORY_NAV_INDICATOR",
   /** Callout feature name for security_policy_protected_branch_modification. */
   SecurityPolicyProtectedBranchModification = "SECURITY_POLICY_PROTECTED_BRANCH_MODIFICATION",
   /** Callout feature name for security_scanner_profiles_announcement. */
@@ -18715,10 +22571,16 @@ export enum UserCalloutFeatureNameEnum {
   SuggestPopoverDismissed = "SUGGEST_POPOVER_DISMISSED",
   /** Callout feature name for tabs_position_highlight. */
   TabsPositionHighlight = "TABS_POSITION_HIGHLIGHT",
+  /** Callout feature name for tailored_navigation_default_pins_merged. */
+  TailoredNavigationDefaultPinsMerged = "TAILORED_NAVIGATION_DEFAULT_PINS_MERGED",
+  /** Callout feature name for tailored_navigation_onboarding. */
+  TailoredNavigationOnboarding = "TAILORED_NAVIGATION_ONBOARDING",
   /** Callout feature name for threat_monitoring_info. */
   ThreatMonitoringInfo = "THREAT_MONITORING_INFO",
   /** Callout feature name for transition_to_jihu_callout. */
   TransitionToJihuCallout = "TRANSITION_TO_JIHU_CALLOUT",
+  /** Callout feature name for triage_and_remediation_tab_new_label. */
+  TriageAndRemediationTabNewLabel = "TRIAGE_AND_REMEDIATION_TAB_NEW_LABEL",
   /** Callout feature name for trial_status_reminder_d3. */
   TrialStatusReminderD3 = "TRIAL_STATUS_REMINDER_D3",
   /** Callout feature name for trial_status_reminder_d14. */
@@ -18729,20 +22591,34 @@ export enum UserCalloutFeatureNameEnum {
   UnfinishedTagCleanupCallout = "UNFINISHED_TAG_CLEANUP_CALLOUT",
   /** Callout feature name for user_reached_limit_free_plan_alert. */
   UserReachedLimitFreePlanAlert = "USER_REACHED_LIMIT_FREE_PLAN_ALERT",
+  /** Callout feature name for use_gitlab_locally_homepage_widget. */
+  UseGitlabLocallyHomepageWidget = "USE_GITLAB_LOCALLY_HOMEPAGE_WIDGET",
   /** Callout feature name for verification_reminder. */
   VerificationReminder = "VERIFICATION_REMINDER",
   /** Callout feature name for virtual_registry_permission_change_alert. */
   VirtualRegistryPermissionChangeAlert = "VIRTUAL_REGISTRY_PERMISSION_CHANGE_ALERT",
   /** Callout feature name for vulnerability_archival. */
   VulnerabilityArchival = "VULNERABILITY_ARCHIVAL",
+  /** Callout feature name for vulnerability_management_bundle_trial_banner. */
+  VulnerabilityManagementBundleTrialBanner = "VULNERABILITY_MANAGEMENT_BUNDLE_TRIAL_BANNER",
   /** Callout feature name for vulnerability_report_limited_experience. */
   VulnerabilityReportLimitedExperience = "VULNERABILITY_REPORT_LIMITED_EXPERIENCE",
+  /** Callout feature name for web_hook_delivery_logging_callout. */
+  WebHookDeliveryLoggingCallout = "WEB_HOOK_DELIVERY_LOGGING_CALLOUT",
   /** Callout feature name for web_ide_alert_dismissed. */
   WebIdeAlertDismissed = "WEB_IDE_ALERT_DISMISSED",
   /** Callout feature name for web_ide_ci_environments_guidance. */
   WebIdeCiEnvironmentsGuidance = "WEB_IDE_CI_ENVIRONMENTS_GUIDANCE",
+  /** Callout feature name for work_item_board_view_popover. */
+  WorkItemBoardViewPopover = "WORK_ITEM_BOARD_VIEW_POPOVER",
+  /** Callout feature name for work_item_board_view_tip. */
+  WorkItemBoardViewTip = "WORK_ITEM_BOARD_VIEW_TIP",
+  /** Callout feature name for work_item_decision_log_popover. */
+  WorkItemDecisionLogPopover = "WORK_ITEM_DECISION_LOG_POPOVER",
   /** Callout feature name for work_item_epic_feedback. */
   WorkItemEpicFeedback = "WORK_ITEM_EPIC_FEEDBACK",
+  /** Callout feature name for work_item_test_case_migration. */
+  WorkItemTestCaseMigration = "WORK_ITEM_TEST_CASE_MIGRATION",
 }
 
 /** Autogenerated input type of UserCustomAttributeSet */
@@ -18777,6 +22653,16 @@ export enum UserEventFilter {
   Wiki = "WIKI",
 }
 
+/** First day of the week in calendars and date pickers. */
+export enum UserFirstDayOfWeek {
+  /** Monday. */
+  Monday = "MONDAY",
+  /** Saturday. */
+  Saturday = "SATURDAY",
+  /** Sunday. */
+  Sunday = "SUNDAY",
+}
+
 /** Autogenerated input type of UserGroupCalloutCreate */
 export type UserGroupCalloutCreateInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -18793,6 +22679,12 @@ export enum UserGroupCalloutFeatureName {
   AllSeatsUsedAlert = "ALL_SEATS_USED_ALERT",
   /** Callout feature name for approaching_seat_count_threshold. */
   ApproachingSeatCountThreshold = "APPROACHING_SEAT_COUNT_THRESHOLD",
+  /** Callout feature name for billing_retrial_card. */
+  BillingRetrialCard = "BILLING_RETRIAL_CARD",
+  /** Callout feature name for blsa_fable_selection_spotlight. */
+  BlsaFableSelectionSpotlight = "BLSA_FABLE_SELECTION_SPOTLIGHT",
+  /** Callout feature name for blsa_mythos_access_spotlight. */
+  BlsaMythosAccessSpotlight = "BLSA_MYTHOS_ACCESS_SPOTLIGHT",
   /** Callout feature name for ci_minutes_limit_alert_danger_stage. */
   CiMinutesLimitAlertDangerStage = "CI_MINUTES_LIMIT_ALERT_DANGER_STAGE",
   /** Callout feature name for ci_minutes_limit_alert_exceeded_stage. */
@@ -18801,18 +22693,22 @@ export enum UserGroupCalloutFeatureName {
   CiMinutesLimitAlertWarningStage = "CI_MINUTES_LIMIT_ALERT_WARNING_STAGE",
   /** Callout feature name for duo_code_review_enabled_by_default. */
   DuoCodeReviewEnabledByDefault = "DUO_CODE_REVIEW_ENABLED_BY_DEFAULT",
+  /** Callout feature name for duo_panel_request_painted_door. */
+  DuoPanelRequestPaintedDoor = "DUO_PANEL_REQUEST_PAINTED_DOOR",
   /** Callout feature name for end_of_trial_modal. */
   EndOfTrialModal = "END_OF_TRIAL_MODAL",
   /** Callout feature name for enforcement_at_limit_alert. */
   EnforcementAtLimitAlert = "ENFORCEMENT_AT_LIMIT_ALERT",
-  /** Callout feature name for expired_duo_enterprise_trial_widget. */
-  ExpiredDuoEnterpriseTrialWidget = "EXPIRED_DUO_ENTERPRISE_TRIAL_WIDGET",
-  /** Callout feature name for expired_duo_pro_trial_widget. */
-  ExpiredDuoProTrialWidget = "EXPIRED_DUO_PRO_TRIAL_WIDGET",
   /** Callout feature name for expired_trial_status_widget. */
   ExpiredTrialStatusWidget = "EXPIRED_TRIAL_STATUS_WIDGET",
+  /** Callout feature name for explore_premium_request_painted_door. */
+  ExplorePremiumRequestPaintedDoor = "EXPLORE_PREMIUM_REQUEST_PAINTED_DOOR",
   /** Callout feature name for free_group_limited_alert. */
   FreeGroupLimitedAlert = "FREE_GROUP_LIMITED_ALERT",
+  /** Callout feature name for gitlab_credits_expired_alert. */
+  GitlabCreditsExpiredAlert = "GITLAB_CREDITS_EXPIRED_ALERT",
+  /** Callout feature name for gitlab_credits_expiring_alert. */
+  GitlabCreditsExpiringAlert = "GITLAB_CREDITS_EXPIRING_ALERT",
   /** Callout feature name for namespace_over_storage_users_combined_alert. */
   NamespaceOverStorageUsersCombinedAlert = "NAMESPACE_OVER_STORAGE_USERS_COMBINED_ALERT",
   /** Callout feature name for namespace_storage_limit_alert_alert_threshold. */
@@ -18825,8 +22721,14 @@ export enum UserGroupCalloutFeatureName {
   NamespaceStoragePreEnforcementBanner = "NAMESPACE_STORAGE_PRE_ENFORCEMENT_BANNER",
   /** Callout feature name for namespace_user_cap_reached_alert. */
   NamespaceUserCapReachedAlert = "NAMESPACE_USER_CAP_REACHED_ALERT",
+  /** Callout feature name for orbit_turned_on_alert. */
+  OrbitTurnedOnAlert = "ORBIT_TURNED_ON_ALERT",
+  /** Callout feature name for organizations_available_alert. */
+  OrganizationsAvailableAlert = "ORGANIZATIONS_AVAILABLE_ALERT",
   /** Callout feature name for overage_seat_count_threshold. */
   OverageSeatCountThreshold = "OVERAGE_SEAT_COUNT_THRESHOLD",
+  /** Callout feature name for post_trial_usage_card. */
+  PostTrialUsageCard = "POST_TRIAL_USAGE_CARD",
   /** Callout feature name for preview_usage_quota_free_plan_alert. */
   PreviewUsageQuotaFreePlanAlert = "PREVIEW_USAGE_QUOTA_FREE_PLAN_ALERT",
   /** Callout feature name for preview_user_over_limit_free_plan_alert. */
@@ -18835,6 +22737,10 @@ export enum UserGroupCalloutFeatureName {
   ProjectRepositoryLimitAlertWarningThreshold = "PROJECT_REPOSITORY_LIMIT_ALERT_WARNING_THRESHOLD",
   /** Callout feature name for reached_seat_count_threshold. */
   ReachedSeatCountThreshold = "REACHED_SEAT_COUNT_THRESHOLD",
+  /** Callout feature name for scan_coverage_recommendation_banner. */
+  ScanCoverageRecommendationBanner = "SCAN_COVERAGE_RECOMMENDATION_BANNER",
+  /** Callout feature name for trial_first_steps_checklist. */
+  TrialFirstStepsChecklist = "TRIAL_FIRST_STEPS_CHECKLIST",
   /** Callout feature name for usage_quota_trial_alert. */
   UsageQuotaTrialAlert = "USAGE_QUOTA_TRIAL_ALERT",
   /** Callout feature name for user_reached_limit_free_plan_alert. */
@@ -18849,8 +22755,15 @@ export type UserPreferencesUpdateInput = {
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
   /** Default namespace context for Duo features when namespace can not be inferred. */
   duoDefaultNamespaceId?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Default skin tone for emoji that have skin tone variants. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  emojiSkinTone?: InputMaybe<EmojiSkinTone>;
   /** Status of the Web IDE Extension Marketplace opt-in for the user. */
   extensionsMarketplaceOptInStatus?: InputMaybe<ExtensionsMarketplaceOptInStatus>;
+  /** First day of the week in calendars and date pickers. Set to `null` to use the instance default. */
+  firstDayOfWeek?: InputMaybe<UserFirstDayOfWeek>;
   /** Sort order for issue lists. */
   issuesSort?: InputMaybe<IssueSort>;
   /** Governing and billing namespace for Orbit. */
@@ -18876,9 +22789,22 @@ export type UserPreferencesUpdateInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 17.2.
    */
   organizationGroupsProjectsSort?: InputMaybe<OrganizationGroupProjectSort>;
+  /**
+   * Whether to use the advanced editor for security policies. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  policyAdvancedEditor?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Sort order for projects. */
   projectsSort?: InputMaybe<ProjectSort>;
-  /** Use work item view instead of legacy issue view. */
+  /**
+   * Navigation mode of the left sidebar. Applies only when the `hide_unpinned_sidebar_items` feature flag is enabled; otherwise the sidebar shows all navigation categories. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  sidebarNavigationMode?: InputMaybe<SidebarNavigationMode>;
+  /**
+   * Use work item view instead of legacy issue view. Deprecated in GitLab 19.5: Work item view is always used.
+   * @deprecated Work item view is always used. Deprecated in GitLab 19.5.
+   */
   useWorkItemsView?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Determines whether the pipeline list shows ID or IID. */
   visibilityPipelineIdType?: InputMaybe<VisibilityPipelineIdType>;
@@ -18946,6 +22872,8 @@ export enum UserType {
   Human = "HUMAN",
   /** Import user */
   ImportUser = "IMPORT_USER",
+  /** Orbit bot */
+  OrbitBot = "ORBIT_BOT",
   /** Placeholder */
   Placeholder = "PLACEHOLDER",
   /** Project bot */
@@ -19253,6 +23181,26 @@ export type VulnerabilitiesRemoveAllFromProjectInput = {
   resolvedOnDefaultBranch?: InputMaybe<Scalars["Boolean"]["input"]>;
 };
 
+/** Whether the component a vulnerability is in requires authentication, used to filter vulnerabilities */
+export enum VulnerabilityAuthenticationFilter {
+  /** Component does not require authentication. */
+  NotRequired = "NOT_REQUIRED",
+  /** Component requires authentication. */
+  Required = "REQUIRED",
+  /** Authentication requirement is unknown. */
+  Unknown = "UNKNOWN",
+}
+
+/** Authorization required by the component a vulnerability is in, used to filter vulnerabilities */
+export enum VulnerabilityAuthorizationFilter {
+  /** Component requires elevated privileges. */
+  Elevated = "ELEVATED",
+  /** Component requires standard privileges. */
+  Standard = "STANDARD",
+  /** Authorization is unknown. */
+  Unknown = "UNKNOWN",
+}
+
 /** Autogenerated input type of VulnerabilityAutoRemediation */
 export type VulnerabilityAutoRemediationInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -19357,6 +23305,14 @@ export enum VulnerabilityDismissalReason {
   UsedInTests = "USED_IN_TESTS",
 }
 
+/** Vulnerability due date wildcard values */
+export enum VulnerabilityDueDateWildcardId {
+  /** Due date is assigned. */
+  Any = "ANY",
+  /** No due date is assigned. */
+  None = "NONE",
+}
+
 /** Bulk Duo workflows. */
 export enum VulnerabilityDuoWorkflow {
   /** Generate AI-assisted vulnerability resolutions. */
@@ -19421,6 +23377,26 @@ export enum VulnerabilityFindingTokenStatusState {
   Inactive = "INACTIVE",
   /** Token status is unknown. */
   Unknown = "UNKNOWN",
+}
+
+/** Feature that adds to a vulnerability resolution funnel without a step of its own. */
+export enum VulnerabilityFunnelFeatureName {
+  /** GitLab Duo fixes breaking changes in auto-remediation merge requests. */
+  DependencyBumpBreakingChanges = "DEPENDENCY_BUMP_BREAKING_CHANGES",
+}
+
+/** Step in the vulnerability resolution funnel. */
+export enum VulnerabilityFunnelStepKey {
+  /** Critical and High vulnerabilities detected in the date range. */
+  Detected = "DETECTED",
+  /** Subset with a resolution merge request created by an automated flow. */
+  MergeRequestsCreated = "MERGE_REQUESTS_CREATED",
+  /** Subset whose resolution merge request has been merged. */
+  MergeRequestsMerged = "MERGE_REQUESTS_MERGED",
+  /** Subset that has been resolved. */
+  Resolved = "RESOLVED",
+  /** Subset confirmed as true positives by AI false positive detection. */
+  TruePositives = "TRUE_POSITIVES",
 }
 
 /** Status of a step in the vulnerability resolution funnel. */
@@ -19489,6 +23465,38 @@ export type VulnerabilityLinkMergeRequestInput = {
   /** ID of the vulnerability. */
   vulnerabilityId: Scalars["VulnerabilityID"]["input"];
 };
+
+/** Autogenerated input type of VulnerabilityManagementBundleStartTrial */
+export type VulnerabilityManagementBundleStartTrialInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** State of the Vulnerability Management Bundle trial for a top-level group. */
+export enum VulnerabilityManagementBundleTrialState {
+  /**
+   * Trial is active. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  Active = "ACTIVE",
+  /**
+   * Group can start a trial. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  Eligible = "ELIGIBLE",
+  /**
+   * Trial expired or used all its credits. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  Ended = "ENDED",
+  /**
+   * Group cannot start a trial. Introduced in GitLab 19.8: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.8.
+   */
+  NotEligible = "NOT_ELIGIBLE",
+}
 
 /** `OwaspTop10` vulnerability categories for OWASP 2021 */
 export enum VulnerabilityOwasp2021Top10 {
@@ -19702,6 +23710,14 @@ export enum VulnerabilityReportType {
   SecretDetection = "SECRET_DETECTION",
 }
 
+/** Source that resolved a vulnerability. */
+export enum VulnerabilityResolutionSource {
+  /** Resolved by a merge request created by AI. */
+  Ai = "AI",
+  /** Resolved without a merged merge request created by AI. */
+  Human = "HUMAN",
+}
+
 /** Autogenerated input type of VulnerabilityResolve */
 export type VulnerabilityResolveInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -19739,6 +23755,34 @@ export type VulnerabilityScannerVendorInput = {
   /** Name of the vendor/maintainer. */
   name: Scalars["String"]["input"];
 };
+
+/** Security boundary of the component a vulnerability is in, used to filter vulnerabilities */
+export enum VulnerabilitySecurityBoundaryFilter {
+  /** Internal Only. */
+  InternalOnly = "INTERNAL_ONLY",
+  /** Isolated. */
+  Isolated = "ISOLATED",
+  /** Network Access. */
+  NetworkAccess = "NETWORK_ACCESS",
+  /** Partner Boundary. */
+  PartnerBoundary = "PARTNER_BOUNDARY",
+  /** Trusted Service. */
+  TrustedService = "TRUSTED_SERVICE",
+  /** Security boundary is unknown. */
+  Unknown = "UNKNOWN",
+  /** User Input. */
+  UserInput = "USER_INPUT",
+}
+
+/** Whether the component a vulnerability is in handles sensitive data, used to filter vulnerabilities */
+export enum VulnerabilitySensitiveDataFilter {
+  /** Component does not handle sensitive data. */
+  NotSensitive = "NOT_SENSITIVE",
+  /** Component handles sensitive data. */
+  Sensitive = "SENSITIVE",
+  /** Sensitive data handling is unknown. */
+  Unknown = "UNKNOWN",
+}
 
 /** The severity of the vulnerability */
 export enum VulnerabilitySeverity {
@@ -19789,6 +23833,22 @@ export type VulnerabilityUnlinkMergeRequestInput = {
   /** ID of the vulnerability. */
   vulnerabilityId: Scalars["VulnerabilityID"]["input"];
 };
+
+/** Validity state of a secret finding, derived from the token status and the current vendor support for the detecting analyzer. */
+export enum VulnerabilityValidityDisplayState {
+  /** Token was verified and is active. */
+  Active = "ACTIVE",
+  /** Token was verified and is inactive. */
+  Inactive = "INACTIVE",
+  /** Token type is only verified for findings from a different analyzer. */
+  NotCheckedByAnalyzer = "NOT_CHECKED_BY_ANALYZER",
+  /** No verifier exists for the token type. */
+  NoVendorSupport = "NO_VENDOR_SUPPORT",
+  /** Token type is supported but no check has completed yet. */
+  PendingVerification = "PENDING_VERIFICATION",
+  /** Token was checked but the vendor gave no verdict. */
+  Unknown = "UNKNOWN",
+}
 
 export enum VulnerabilityWorkflowErrorReason {
   /** Workflow execution is already running. */
@@ -19873,6 +23933,64 @@ export enum WeightWildcardId {
   None = "NONE",
 }
 
+/** Autogenerated input type of WikiPageCreate */
+export type WikiPageCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Content of the wiki page. */
+  content: Scalars["String"]["input"];
+  /** Format of the wiki page. */
+  format?: InputMaybe<WikiPageFormat>;
+  /** Global ID of the group the wiki page belongs to. */
+  namespaceId?: InputMaybe<Scalars["GroupID"]["input"]>;
+  /** Global ID of the project the wiki page belongs to. */
+  projectId?: InputMaybe<Scalars["ProjectID"]["input"]>;
+  /** Title of the wiki page. */
+  title: Scalars["String"]["input"];
+};
+
+/** Autogenerated input type of WikiPageDestroy */
+export type WikiPageDestroyInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the group the wiki page belongs to. */
+  namespaceId?: InputMaybe<Scalars["GroupID"]["input"]>;
+  /** Global ID of the project the wiki page belongs to. */
+  projectId?: InputMaybe<Scalars["ProjectID"]["input"]>;
+  /** Slug of the wiki page. */
+  slug: Scalars["String"]["input"];
+};
+
+/** Values for filtering wiki pages. */
+export enum WikiPageFilter {
+  /** All wiki pages, including templates and uploads. */
+  All = "ALL",
+  /** Wiki pages outside the `templates/` and `uploads/` directories. */
+  Pages = "PAGES",
+  /** Wiki pages in the `templates/` directory. */
+  Templates = "TEMPLATES",
+}
+
+/** Markup format used for a wiki page. */
+export enum WikiPageFormat {
+  /** AsciiDoc markup format. */
+  Asciidoc = "ASCIIDOC",
+  /** Markdown markup format. */
+  Markdown = "MARKDOWN",
+  /** Org markup format. */
+  Org = "ORG",
+  /** RDoc markup format. */
+  Rdoc = "RDOC",
+}
+
+/** Values for sorting wiki pages. */
+export enum WikiPageSort {
+  /** Path by ascending order. */
+  PathAsc = "PATH_ASC",
+  /** Path by descending order. */
+  PathDesc = "PATH_DESC",
+}
+
 /** Autogenerated input type of WikiPageSubscribe */
 export type WikiPageSubscribeInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -19881,6 +23999,24 @@ export type WikiPageSubscribeInput = {
   id: Scalars["WikiPageMetaID"]["input"];
   /** Desired state of the subscription. */
   subscribed: Scalars["Boolean"]["input"];
+};
+
+/** Autogenerated input type of WikiPageUpdate */
+export type WikiPageUpdateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** New content of the wiki page. */
+  content?: InputMaybe<Scalars["String"]["input"]>;
+  /** New format of the wiki page. */
+  format?: InputMaybe<WikiPageFormat>;
+  /** Global ID of the group the wiki page belongs to. */
+  namespaceId?: InputMaybe<Scalars["GroupID"]["input"]>;
+  /** Global ID of the project the wiki page belongs to. */
+  projectId?: InputMaybe<Scalars["ProjectID"]["input"]>;
+  /** Slug of the wiki page. */
+  slug: Scalars["String"]["input"];
+  /** New title of the wiki page. */
+  title?: InputMaybe<Scalars["String"]["input"]>;
 };
 
 /** Autogenerated input type of WorkItemAddClosingMergeRequest */
@@ -19906,6 +24042,58 @@ export type WorkItemAddLinkedItemsInput = {
   /** Global IDs of the items to link. Maximum number of IDs you can provide: 10. */
   workItemsIds: Array<Scalars["WorkItemID"]["input"]>;
 };
+
+/** Status of the asynchronous workplan generation flow for a work item. */
+export enum WorkItemAgentPlanGenerationStatus {
+  /** Indicates the flow was canceled by a user. */
+  Canceled = "CANCELED",
+  /** Indicates the flow finished successfully. */
+  Completed = "COMPLETED",
+  /** Indicates the flow ended without completing. */
+  Failed = "FAILED",
+  /** Indicates a workplan generation flow is in progress. */
+  Generating = "GENERATING",
+  /** Indicates the flow is waiting for user input. */
+  NeedsInput = "NEEDS_INPUT",
+  /** No workplan generation flow has run for the work item. */
+  NotStarted = "NOT_STARTED",
+}
+
+/** Status of the readiness score evaluation for a work item. */
+export enum WorkItemAgentPlanReadinessScoreStatus {
+  /** Indicates the flow was canceled before a score was saved. */
+  Canceled = "CANCELED",
+  /** Indicates a readiness score is available. While the workplan flow is running and has not written its plan yet, the previous score is still reported as `EVALUATED`. */
+  Evaluated = "EVALUATED",
+  /** Indicates the workplan flow is running, has already written its plan, and a new score is expected. */
+  Evaluating = "EVALUATING",
+  /** Indicates the flow failed after the plan was written, before a score was saved. */
+  Failed = "FAILED",
+  /** Indicates there is no score and the flow is not running, or it is running but has not written its plan yet. */
+  NotEvaluated = "NOT_EVALUATED",
+}
+
+/** Build state of a work item, derived from its Developer flow sessions and their merge requests. */
+export enum WorkItemAiSessionBuildState {
+  /** Indicates a session is waiting for user input. */
+  AwaitingInput = "AWAITING_INPUT",
+  /** Indicates the latest session was stopped, or every merge request the sessions created was closed. */
+  Canceled = "CANCELED",
+  /** Indicates a session is implementing the work item. */
+  Developing = "DEVELOPING",
+  /** Indicates the latest session failed. */
+  Failed = "FAILED",
+  /** Indicates every open merge request the sessions created has reviewers. */
+  InReview = "IN_REVIEW",
+  /** Indicates every merge request the sessions created that was not closed is merged. */
+  Merged = "MERGED",
+  /** Indicates the sessions finished without creating a merge request. */
+  NeedsAttention = "NEEDS_ATTENTION",
+  /** Indicates an open merge request the sessions created has no reviewers. */
+  ReadyForReview = "READY_FOR_REVIEW",
+  /** Indicates an update implementation session is running, or a session is updating an open merge request it started from. */
+  Updating = "UPDATING",
+}
 
 /** Action to apply to work item type availability */
 export enum WorkItemAvailabilityAction {
@@ -19973,7 +24161,7 @@ export type WorkItemBulkUpdateInput = {
    * @deprecated Status: Experiment. Introduced in GitLab 18.2.
    */
   confidential?: InputMaybe<Scalars["Boolean"]["input"]>;
-  /** Full path of the project or group (Premium and Ultimate only) containing the work items that will be updated. User paths are not supported. */
+  /** Full path of the project or group containing the work items that will be updated. User paths are not supported. */
   fullPath: Scalars["ID"]["input"];
   /**
    * Input for health status widget. Introduced in GitLab 18.2: Status: Experiment.
@@ -20107,6 +24295,16 @@ export type WorkItemCreateInput = {
   developmentWidget?: InputMaybe<WorkItemWidgetDevelopmentCreateInput>;
   /** Information required to resolve discussions in a noteable, when the work item is created. */
   discussionsToResolve?: InputMaybe<WorkItemResolveDiscussionsInput>;
+  /**
+   * Input for escalation policy widget. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  escalationPolicyWidget?: InputMaybe<WorkItemWidgetEscalationPolicyInput>;
+  /**
+   * Input for escalation status widget. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  escalationStatusWidget?: InputMaybe<WorkItemWidgetEscalationStatusInput>;
   /** Input for health status widget. */
   healthStatusWidget?: InputMaybe<WorkItemWidgetHealthStatusInput>;
   /** Input for hierarchy widget. */
@@ -20126,6 +24324,11 @@ export type WorkItemCreateInput = {
    * @deprecated Please use namespacePath instead. That will cover for both projects and groups. Deprecated in GitLab 15.10.
    */
   projectPath?: InputMaybe<Scalars["ID"]["input"]>;
+  /**
+   * Input for severity widget. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  severityWidget?: InputMaybe<WorkItemWidgetSeverityInput>;
   /** Input for start and due date widget. */
   startAndDueDateWidget?: InputMaybe<WorkItemWidgetStartAndDueDateUpdateInput>;
   /**
@@ -20146,6 +24349,128 @@ export type WorkItemCreateInput = {
   workItemTypeId: Scalars["WorkItemsTypeID"]["input"];
 };
 
+/** Autogenerated input type of WorkItemDecisionArchive */
+export type WorkItemDecisionArchiveInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the decision. */
+  id: Scalars["WorkItemsDecisionID"]["input"];
+};
+
+/** Autogenerated input type of WorkItemDecisionCreate */
+export type WorkItemDecisionCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Context of the decision. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the originating discussion thread. */
+  discussionId?: InputMaybe<Scalars["DiscussionID"]["input"]>;
+  /** Candidate options of the decision. Maximum of 5 options. Incompatible with resolution. */
+  options?: InputMaybe<Array<WorkItemDecisionOptionInput>>;
+  /** Question being decided. Required unless resolution is provided. */
+  question?: InputMaybe<Scalars["String"]["input"]>;
+  /** When present, records the decision as resolved at creation. Incompatible with options. */
+  resolution?: InputMaybe<WorkItemDecisionResolutionInput>;
+  /** URL of the comment, discussion, or external resource that prompted the decision. */
+  sourceLink?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the work item. */
+  workItemId: Scalars["WorkItemID"]["input"];
+};
+
+/** Autogenerated input type of WorkItemDecisionDelete */
+export type WorkItemDecisionDeleteInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the decision. */
+  id: Scalars["WorkItemsDecisionID"]["input"];
+};
+
+/** Attributes for a candidate option of a work item decision. */
+export type WorkItemDecisionOptionInput = {
+  /** Content of the decision option. */
+  content: Scalars["String"]["input"];
+  /** Reasoning behind the decision option. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Indicates the option is recommended by GitLab Duo. */
+  recommended?: InputMaybe<Scalars["Boolean"]["input"]>;
+};
+
+/** Attributes to update on an existing option of a work item decision. */
+export type WorkItemDecisionOptionUpdateInput = {
+  /** Content of the decision option. */
+  content?: InputMaybe<Scalars["String"]["input"]>;
+  /** Reasoning behind the decision option. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the decision option. */
+  id: Scalars["WorkItemsDecisionOptionID"]["input"];
+  /** Indicates the option is selected. Can only be updated on resolved decisions. */
+  selected?: InputMaybe<Scalars["Boolean"]["input"]>;
+};
+
+/** Attributes for recording a work item decision as resolved at creation. */
+export type WorkItemDecisionResolutionInput = {
+  /** Decision that was made, recorded as the selected option of the work item decision. */
+  decision: Scalars["String"]["input"];
+  /** Reasoning behind the decision. */
+  rationale?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the user who resolved the decision. Defaults to the current user. */
+  resolvedById?: InputMaybe<Scalars["UserID"]["input"]>;
+};
+
+/** Autogenerated input type of WorkItemDecisionResolve */
+export type WorkItemDecisionResolveInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the decision. */
+  id: Scalars["WorkItemsDecisionID"]["input"];
+  /** Reasoning for the resolution. */
+  resolutionRationale?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the comment that resolved the decision. */
+  resolvingNoteId?: InputMaybe<Scalars["NoteID"]["input"]>;
+  /** Content of a custom option, added as the only selected option of the decision while every existing option is deselected. Incompatible with selectedOptionIds. */
+  selectedOptionContent?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global IDs of the selected options. Maximum of 5 options. */
+  selectedOptionIds?: InputMaybe<
+    Array<Scalars["WorkItemsDecisionOptionID"]["input"]>
+  >;
+};
+
+/** State of a decision in the decision log of a work item */
+export enum WorkItemDecisionState {
+  /** Decision is open and awaiting resolution. */
+  Active = "ACTIVE",
+  /** Decision was resolved and later archived. */
+  Archived = "ARCHIVED",
+  /** Decision has been resolved. */
+  Resolved = "RESOLVED",
+}
+
+/** Autogenerated input type of WorkItemDecisionUpdate */
+export type WorkItemDecisionUpdateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Context of the decision. */
+  description?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the originating discussion thread. */
+  discussionId?: InputMaybe<Scalars["DiscussionID"]["input"]>;
+  /** Global ID of the decision. */
+  id: Scalars["WorkItemsDecisionID"]["input"];
+  /** Existing options of the decision to update. Maximum of 6 options. */
+  options?: InputMaybe<Array<WorkItemDecisionOptionUpdateInput>>;
+  /** Question being decided. */
+  question?: InputMaybe<Scalars["String"]["input"]>;
+  /** Reasoning for the resolution. Can only be updated on resolved decisions. */
+  resolutionRationale?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the user who resolved the decision. Can only be updated on resolved decisions. */
+  resolvedById?: InputMaybe<Scalars["UserID"]["input"]>;
+  /** Global ID of the comment that resolved the decision. Can only be updated on resolved decisions. */
+  resolvingNoteId?: InputMaybe<Scalars["NoteID"]["input"]>;
+  /** Content of the selected option. Unless exactly one option is selected, a new selected option with this content is added and any selected options are deselected. Can only be updated on resolved decisions. */
+  selectedOptionContent?: InputMaybe<Scalars["String"]["input"]>;
+  /** URL of the comment, discussion, or external resource that prompted the decision. */
+  sourceLink?: InputMaybe<Scalars["String"]["input"]>;
+};
+
 /** Autogenerated input type of WorkItemDelete */
 export type WorkItemDeleteInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -20160,7 +24485,7 @@ export type WorkItemDescriptionTemplateContentInput = {
   /** Name of the description template. */
   name: Scalars["String"]["input"];
   /** ID of the project the template belongs to. */
-  projectId: Scalars["Int"]["input"];
+  projectId: Scalars["BigInt"]["input"];
 };
 
 /** Values for sorting work item discussions */
@@ -20170,6 +24495,14 @@ export enum WorkItemDiscussionsSort {
   /** Created at in descending order. */
   CreatedDesc = "CREATED_DESC",
 }
+
+/** Autogenerated input type of WorkItemEnableAiPlanning */
+export type WorkItemEnableAiPlanningInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the work item. */
+  id: Scalars["WorkItemID"]["input"];
+};
 
 /** Autogenerated input type of WorkItemExport */
 export type WorkItemExportInput = {
@@ -20262,6 +24595,11 @@ export type WorkItemExportInput = {
   parentWildcardId?: InputMaybe<WorkItemParentWildcardId>;
   /** Full project path. */
   projectPath: Scalars["ID"]["input"];
+  /**
+   * Date filters relative to today, in the instance time zone. Cannot be combined with the matching absolute argument, such as `createdAfter`. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  relativeDateFilters?: InputMaybe<WorkItemRelativeDateFiltersInput>;
   /** Release tag associated with the work item's milestone (maximum is 100 tags). Ignored when parent is a group. */
   releaseTag?: InputMaybe<Array<Scalars["String"]["input"]>>;
   /** Filter by release tag wildcard. */
@@ -20299,9 +24637,17 @@ export type WorkItemExportInput = {
   workItemTypeIds?: InputMaybe<Array<Scalars["WorkItemsTypeID"]["input"]>>;
 };
 
+/** Autogenerated input type of WorkItemGenerateWorkplan */
+export type WorkItemGenerateWorkplanInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the work item to generate a workplan for. */
+  id: Scalars["WorkItemID"]["input"];
+};
+
 /** Autogenerated input type of WorkItemHierarchyAddChildrenItems */
 export type WorkItemHierarchyAddChildrenItemsInput = {
-  /** Global IDs of children work items. */
+  /** Global IDs of child work items (maximum is 1000). When the `work_item_hierarchy_add_children_limits` feature flag is enabled, a request can add at most 50 child items. */
   childrenIds: Array<Scalars["WorkItemID"]["input"]>;
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
@@ -20327,6 +24673,46 @@ export enum WorkItemRelatedLinkType {
   Related = "RELATED",
 }
 
+/** Date filters relative to today. Each date resolves to the start of that day in the instance time zone. */
+export type WorkItemRelativeDateFiltersInput = {
+  /** Work items closed on or after the date. */
+  closedAfter?: InputMaybe<WorkItemRelativeDateInput>;
+  /** Work items closed before the date. */
+  closedBefore?: InputMaybe<WorkItemRelativeDateInput>;
+  /** Work items created on or after the date. */
+  createdAfter?: InputMaybe<WorkItemRelativeDateInput>;
+  /** Work items created before the date. */
+  createdBefore?: InputMaybe<WorkItemRelativeDateInput>;
+  /** Work items due on or after the date. */
+  dueAfter?: InputMaybe<WorkItemRelativeDateInput>;
+  /** Work items due before the date. */
+  dueBefore?: InputMaybe<WorkItemRelativeDateInput>;
+  /** Work items updated on or after the date. */
+  updatedAfter?: InputMaybe<WorkItemRelativeDateInput>;
+  /** Work items updated before the date. */
+  updatedBefore?: InputMaybe<WorkItemRelativeDateInput>;
+};
+
+/** Date relative to today, in the instance time zone. */
+export type WorkItemRelativeDateInput = {
+  /** Number of units, from -9999 to 9999. Negative values are in the past, positive values are in the future, and 0 is today. */
+  amount: Scalars["Int"]["input"];
+  /** Unit of `amount`. */
+  unit: WorkItemRelativeDateUnit;
+};
+
+/** Unit of a relative date. */
+export enum WorkItemRelativeDateUnit {
+  /** Days. */
+  Day = "DAY",
+  /** Months. */
+  Month = "MONTH",
+  /** Weeks. */
+  Week = "WEEK",
+  /** Years. */
+  Year = "YEAR",
+}
+
 /** Autogenerated input type of WorkItemRemoveLinkedItems */
 export type WorkItemRemoveLinkedItemsInput = {
   /** A unique identifier for the client performing the mutation. */
@@ -20342,6 +24728,22 @@ export type WorkItemResolveDiscussionsInput = {
   discussionId?: InputMaybe<Scalars["String"]["input"]>;
   /** Global ID of the noteable where discussions will be resolved when the work item is created. Only `MergeRequestID` is supported at the moment. */
   noteableId: Scalars["NoteableID"]["input"];
+};
+
+/** Autogenerated input type of WorkItemResolveWorkplanQuestions */
+export type WorkItemResolveWorkplanQuestionsInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the work item whose workplan questions to resolve. */
+  id: Scalars["WorkItemID"]["input"];
+};
+
+/** Autogenerated input type of WorkItemResumeWorkplan */
+export type WorkItemResumeWorkplanInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the work item whose workplan generation to resume. */
+  id: Scalars["WorkItemID"]["input"];
 };
 
 /** Autogenerated input type of WorkItemSavedViewCreate */
@@ -20442,6 +24844,11 @@ export type WorkItemSavedViewFilterInput = {
   not?: InputMaybe<WorkItemSavedViewNegatedFilterInput>;
   /** Filter values for or filter. */
   or?: InputMaybe<WorkItemSavedViewUnionedFilterInput>;
+  /**
+   * Filter values for date filters relative to today. The saved view stores them unchanged, so its dates move forward each day. Cannot be combined with the matching absolute filter, such as `createdAfter`. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  relativeDateFilters?: InputMaybe<WorkItemRelativeDateFiltersInput>;
   /** Filter value for release tag filter (maximum is 100 tags). */
   releaseTag?: InputMaybe<Array<Scalars["String"]["input"]>>;
   /** Filter value for release tag wildcard id filter. */
@@ -20563,6 +24970,14 @@ export type WorkItemSavedViewUpdateInput = {
   private?: InputMaybe<Scalars["Boolean"]["input"]>;
   /** Sorting option associated with the saved view. */
   sort?: InputMaybe<WorkItemSort>;
+};
+
+/** Autogenerated input type of WorkItemSendToSoftwareFactory */
+export type WorkItemSendToSoftwareFactoryInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Global ID of the work item. */
+  id: Scalars["WorkItemID"]["input"];
 };
 
 /** Autogenerated input type of WorkItemSettingsUpdate */
@@ -20859,6 +25274,16 @@ export type WorkItemUpdateInput = {
   >;
   /** Input for description widget. */
   descriptionWidget?: InputMaybe<WorkItemWidgetDescriptionInput>;
+  /**
+   * Input for escalation policy widget. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  escalationPolicyWidget?: InputMaybe<WorkItemWidgetEscalationPolicyInput>;
+  /**
+   * Input for escalation status widget. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  escalationStatusWidget?: InputMaybe<WorkItemWidgetEscalationStatusInput>;
   /** Input for health status widget. */
   healthStatusWidget?: InputMaybe<WorkItemWidgetHealthStatusInput>;
   /** Input for hierarchy widget. */
@@ -20869,6 +25294,11 @@ export type WorkItemUpdateInput = {
   iterationWidget?: InputMaybe<WorkItemWidgetIterationInput>;
   /** Input for labels widget. */
   labelsWidget?: InputMaybe<WorkItemWidgetLabelsUpdateInput>;
+  /**
+   * Value of `lockVersion` when the object was last read. If its title or description changed after that, updates that change the title or description fail and return the current object. If omitted, no check is performed. Introduced in GitLab 19.7: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.7.
+   */
+  lockVersion?: InputMaybe<Scalars["Int"]["input"]>;
   /** Input for milestone widget. */
   milestoneWidget?: InputMaybe<WorkItemWidgetMilestoneInput>;
   /**
@@ -20887,6 +25317,11 @@ export type WorkItemUpdateInput = {
   notificationsWidget?: InputMaybe<WorkItemWidgetNotificationsUpdateInput>;
   /** Input for progress widget. */
   progressWidget?: InputMaybe<WorkItemWidgetProgressInput>;
+  /**
+   * Input for severity widget. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  severityWidget?: InputMaybe<WorkItemWidgetSeverityInput>;
   /** Input for start and due date widget. */
   startAndDueDateWidget?: InputMaybe<WorkItemWidgetStartAndDueDateUpdateInput>;
   /** Close or reopen a work item. */
@@ -20922,7 +25357,17 @@ export type WorkItemUserPreferenceUpdateInput = {
 
 export type WorkItemWidgetAgentPlanInput = {
   /** Content of the agent plan. */
-  content: Scalars["String"]["input"];
+  content?: InputMaybe<Scalars["String"]["input"]>;
+  /**
+   * Readiness score of the agent plan (0-100). Null when the score is not yet available. Only available when the `workplan` feature flag is enabled. Introduced in GitLab 19.3: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.3.
+   */
+  readinessScore?: InputMaybe<Scalars["Int"]["input"]>;
+  /**
+   * Markdown feedback explaining the readiness score. Only available when the `workplan` feature flag is enabled. Introduced in GitLab 19.4: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.4.
+   */
+  readinessScoreFeedback?: InputMaybe<Scalars["String"]["input"]>;
 };
 
 export type WorkItemWidgetAssigneesInput = {
@@ -20992,10 +25437,7 @@ export type WorkItemWidgetCustomFieldValueInputType = {
 export type WorkItemWidgetDescriptionInput = {
   /** Description of the work item. */
   description?: InputMaybe<Scalars["String"]["input"]>;
-  /**
-   * Toggle a single task list item instead of replacing the full description. Only supported when updating a work item, and only when the `work_items_task_list_toggle` feature flag is enabled. Introduced in GitLab 19.2: Status: Experiment.
-   * @deprecated Status: Experiment. Introduced in GitLab 19.2.
-   */
+  /** Toggle a single task list item instead of replacing the full description. Only supported when updating a work item. */
   taskListToggle?: InputMaybe<TaskListToggleInput>;
 };
 
@@ -21004,6 +25446,18 @@ export type WorkItemWidgetDevelopmentCreateInput = {
   linkType?: InputMaybe<MergeRequestWorkItemLinkType>;
   /** Global IDs of the merge requests to link. Maximum number of IDs you can provide: 100. */
   mergeRequestIds: Array<Scalars["MergeRequestID"]["input"]>;
+};
+
+export type WorkItemWidgetEscalationPolicyInput = {
+  /** Global ID of the escalation policy to assign to the work item. Policy will be removed if set to null. */
+  escalationPolicyId?: InputMaybe<
+    Scalars["IncidentManagementEscalationPolicyID"]["input"]
+  >;
+};
+
+export type WorkItemWidgetEscalationStatusInput = {
+  /** Escalation status of the work item. */
+  escalationStatus: IssueEscalationStatus;
 };
 
 export type WorkItemWidgetHealthStatusInput = {
@@ -21019,7 +25473,7 @@ export type WorkItemWidgetHierarchyCreateInput = {
 export type WorkItemWidgetHierarchyUpdateInput = {
   /** ID of the work item to be switched with. */
   adjacentWorkItemId?: InputMaybe<Scalars["WorkItemID"]["input"]>;
-  /** Global IDs of children work items. */
+  /** Global IDs of child work items (maximum is 1000). When the `work_item_hierarchy_add_children_limits` feature flag is enabled, a request can add at most 50 child items. */
   childrenIds?: InputMaybe<Array<Scalars["WorkItemID"]["input"]>>;
   /** Global ID of the parent work item. Use `null` to remove the association. */
   parentId?: InputMaybe<Scalars["WorkItemID"]["input"]>;
@@ -21073,6 +25527,11 @@ export type WorkItemWidgetProgressInput = {
   endValue?: InputMaybe<Scalars["Int"]["input"]>;
   /** Start value of the work item. */
   startValue?: InputMaybe<Scalars["Int"]["input"]>;
+};
+
+export type WorkItemWidgetSeverityInput = {
+  /** Severity of the work item. */
+  severity: IssuableSeverity;
 };
 
 export type WorkItemWidgetStartAndDueDateUpdateInput = {
@@ -21132,6 +25591,8 @@ export enum WorkItemWidgetType {
   CurrentUserTodos = "CURRENT_USER_TODOS",
   /** Custom Fields widget. */
   CustomFields = "CUSTOM_FIELDS",
+  /** Decision Log widget. */
+  DecisionLog = "DECISION_LOG",
   /** Description widget. */
   Description = "DESCRIPTION",
   /** Designs widget. */
@@ -21142,6 +25603,10 @@ export enum WorkItemWidgetType {
   EmailParticipants = "EMAIL_PARTICIPANTS",
   /** Error Tracking widget. */
   ErrorTracking = "ERROR_TRACKING",
+  /** Escalation Policy widget. */
+  EscalationPolicy = "ESCALATION_POLICY",
+  /** Escalation Status widget. */
+  EscalationStatus = "ESCALATION_STATUS",
   /** Health Status widget. */
   HealthStatus = "HEALTH_STATUS",
   /** Hierarchy widget. */
@@ -21164,8 +25629,12 @@ export enum WorkItemWidgetType {
   Participants = "PARTICIPANTS",
   /** Progress widget. */
   Progress = "PROGRESS",
+  /** Requester widget. */
+  Requester = "REQUESTER",
   /** Requirement Legacy widget. */
   RequirementLegacy = "REQUIREMENT_LEGACY",
+  /** Severity widget. */
+  Severity = "SEVERITY",
   /** Start And Due Date widget. */
   StartAndDueDate = "START_AND_DUE_DATE",
   /** Status widget. */
@@ -21278,6 +25747,11 @@ export type WorkItemsCsvExportInput = {
   parentWildcardId?: InputMaybe<WorkItemParentWildcardId>;
   /** Full project path. */
   projectPath: Scalars["ID"]["input"];
+  /**
+   * Date filters relative to today, in the instance time zone. Cannot be combined with the matching absolute argument, such as `createdAfter`. Introduced in GitLab 19.6: Status: Experiment.
+   * @deprecated Status: Experiment. Introduced in GitLab 19.6.
+   */
+  relativeDateFilters?: InputMaybe<WorkItemRelativeDateFiltersInput>;
   /** Release tag associated with the work item's milestone (maximum is 100 tags). Ignored when parent is a group. */
   releaseTag?: InputMaybe<Array<Scalars["String"]["input"]>>;
   /** Filter by release tag wildcard. */
@@ -21333,7 +25807,7 @@ export enum WorkItemsSavedViewsSort {
   CreatedDesc = "CREATED_DESC",
   /** Ordered by id. */
   Id = "ID",
-  /** Alphabetically by name in ascending order. */
+  /** By name in ascending order, using natural sort for numbers. */
   NameAsc = "NAME_ASC",
   /** Relative position by ascending order. If user is logged out, or explicitly subscribed is not passed, falls back to id sort. */
   RelativePosition = "RELATIVE_POSITION",
@@ -21383,6 +25857,58 @@ export enum WorkflowEnvironment {
    * @deprecated Renamed. Use `AMBIENT` instead. Deprecated in GitLab 18.6.
    */
   Web = "WEB",
+}
+
+/** Result of the latest workforce hierarchy sync. */
+export enum WorkforceLastSyncStatus {
+  /** Latest sync failed. */
+  Failed = "FAILED",
+  /** No sync has finished yet. */
+  NeverRun = "NEVER_RUN",
+  /** Latest sync succeeded. */
+  Success = "SUCCESS",
+}
+
+/** Autogenerated input type of WorkforceSyncCreate */
+export type WorkforceSyncCreateInput = {
+  /** A unique identifier for the client performing the mutation. */
+  clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
+  /** Full path of the top-level group to sync. */
+  groupPath: Scalars["ID"]["input"];
+};
+
+/** Reason a record could not be processed cleanly by a workforce hierarchy sync. */
+export enum WorkforceSyncDefectReason {
+  /** Email is used by more than one person. */
+  DuplicateEmail = "DUPLICATE_EMAIL",
+  /** Identifier is used by more than one record. */
+  DuplicateIdentifier = "DUPLICATE_IDENTIFIER",
+  /** Manager of the workforce unit is not in the report. */
+  ManagerNotFound = "MANAGER_NOT_FOUND",
+  /** Record has no identifier. */
+  MissingIdentifier = "MISSING_IDENTIFIER",
+  /** Record has no name. */
+  MissingName = "MISSING_NAME",
+  /** Person has no workforce unit. */
+  MissingUnit = "MISSING_UNIT",
+  /** Workforce unit is its own ancestor. */
+  ParentCycle = "PARENT_CYCLE",
+  /** Parent workforce unit is not in the report. */
+  ParentNotFound = "PARENT_NOT_FOUND",
+  /** Workforce unit of the person is not in the report. */
+  UnitNotFound = "UNIT_NOT_FOUND",
+  /** Value is longer than the limit. */
+  ValueTooLong = "VALUE_TOO_LONG",
+}
+
+/** Kind of record a workforce hierarchy sync defect is about. */
+export enum WorkforceSyncDefectSubjectKind {
+  /** Membership of a person in a workforce unit. */
+  Membership = "MEMBERSHIP",
+  /** Person. */
+  Person = "PERSON",
+  /** Workforce unit. */
+  WorkforceUnit = "WORKFORCE_UNIT",
 }
 
 /** Autogenerated input type of WorkspaceCreate */
@@ -21565,7 +26091,7 @@ export type ProjectTextReplaceInput = {
 export type VulnerabilitiesSeverityOverrideInput = {
   /** A unique identifier for the client performing the mutation. */
   clientMutationId?: InputMaybe<Scalars["String"]["input"]>;
-  /** Comment why vulnerability severity was changed (maximum 50,000 characters). */
+  /** Comment why vulnerability severity was changed. Cannot be blank (maximum 50,000 characters). */
   comment: Scalars["String"]["input"];
   /** New severity value for the severities. */
   severity: VulnerabilitySeverity;
@@ -21664,6 +26190,19 @@ export type GitLabPullRequestFragment = {
   } | null> | null;
 } & { " $fragmentName"?: "GitLabPullRequestFragment" };
 
+export type CreateGitLabNoteMutationVariables = Exact<{
+  input: CreateNoteInput;
+}>;
+
+export type CreateGitLabNoteMutation = {
+  __typename?: "Mutation";
+  createNote?: {
+    __typename?: "CreateNotePayload";
+    errors: Array<string>;
+    note?: { __typename?: "Note"; id: any } | null;
+  } | null;
+};
+
 export type AcceptGitLabMergeRequestMutationVariables = Exact<{
   input: MergeRequestAcceptInput;
 }>;
@@ -21691,6 +26230,59 @@ export type GetCurrentUserQuery = {
     avatarUrl?: string | null;
     username: string;
     name: string;
+  } | null;
+};
+
+export type GetGitLabMergeRequestDiscussionsQueryVariables = Exact<{
+  projectPath: Scalars["ID"]["input"];
+  iid: Scalars["String"]["input"];
+}>;
+
+export type GetGitLabMergeRequestDiscussionsQuery = {
+  __typename?: "Query";
+  project?: {
+    __typename?: "Project";
+    mergeRequest?: {
+      __typename?: "MergeRequest";
+      id: string;
+      discussions: {
+        __typename?: "DiscussionConnection";
+        pageInfo: { __typename?: "PageInfo"; hasNextPage: boolean };
+        nodes?: Array<{
+          __typename?: "Discussion";
+          id: any;
+          replyId: any;
+          resolvable: boolean;
+          resolved: boolean;
+          notes: {
+            __typename?: "NoteConnection";
+            pageInfo: { __typename?: "PageInfo"; hasNextPage: boolean };
+            nodes?: Array<{
+              __typename?: "Note";
+              id: any;
+              body: string;
+              system: boolean;
+              url?: string | null;
+              createdAt: any;
+              author?: {
+                __typename?: "UserCore";
+                name: string;
+                username: string;
+                avatarUrl?: string | null;
+                bot: boolean;
+              } | null;
+              position?: {
+                __typename?: "DiffPosition";
+                filePath: string;
+                newPath?: string | null;
+                newLine?: number | null;
+                oldLine?: number | null;
+              } | null;
+            } | null> | null;
+          };
+        } | null> | null;
+      };
+    } | null;
   } | null;
 };
 
@@ -21922,6 +26514,70 @@ export const GitLabPullRequestFragmentDoc = {
     },
   ],
 } as unknown as DocumentNode<GitLabPullRequestFragment, unknown>;
+export const CreateGitLabNoteDocument = {
+  kind: "Document",
+  definitions: [
+    {
+      kind: "OperationDefinition",
+      operation: "mutation",
+      name: { kind: "Name", value: "CreateGitLabNote" },
+      variableDefinitions: [
+        {
+          kind: "VariableDefinition",
+          variable: {
+            kind: "Variable",
+            name: { kind: "Name", value: "input" },
+          },
+          type: {
+            kind: "NonNullType",
+            type: {
+              kind: "NamedType",
+              name: { kind: "Name", value: "CreateNoteInput" },
+            },
+          },
+        },
+      ],
+      selectionSet: {
+        kind: "SelectionSet",
+        selections: [
+          {
+            kind: "Field",
+            name: { kind: "Name", value: "createNote" },
+            arguments: [
+              {
+                kind: "Argument",
+                name: { kind: "Name", value: "input" },
+                value: {
+                  kind: "Variable",
+                  name: { kind: "Name", value: "input" },
+                },
+              },
+            ],
+            selectionSet: {
+              kind: "SelectionSet",
+              selections: [
+                { kind: "Field", name: { kind: "Name", value: "errors" } },
+                {
+                  kind: "Field",
+                  name: { kind: "Name", value: "note" },
+                  selectionSet: {
+                    kind: "SelectionSet",
+                    selections: [
+                      { kind: "Field", name: { kind: "Name", value: "id" } },
+                    ],
+                  },
+                },
+              ],
+            },
+          },
+        ],
+      },
+    },
+  ],
+} as unknown as DocumentNode<
+  CreateGitLabNoteMutation,
+  CreateGitLabNoteMutationVariables
+>;
 export const AcceptGitLabMergeRequestDocument = {
   kind: "Document",
   definitions: [
@@ -22015,6 +26671,309 @@ export const GetCurrentUserDocument = {
     },
   ],
 } as unknown as DocumentNode<GetCurrentUserQuery, GetCurrentUserQueryVariables>;
+export const GetGitLabMergeRequestDiscussionsDocument = {
+  kind: "Document",
+  definitions: [
+    {
+      kind: "OperationDefinition",
+      operation: "query",
+      name: { kind: "Name", value: "GetGitLabMergeRequestDiscussions" },
+      variableDefinitions: [
+        {
+          kind: "VariableDefinition",
+          variable: {
+            kind: "Variable",
+            name: { kind: "Name", value: "projectPath" },
+          },
+          type: {
+            kind: "NonNullType",
+            type: { kind: "NamedType", name: { kind: "Name", value: "ID" } },
+          },
+        },
+        {
+          kind: "VariableDefinition",
+          variable: { kind: "Variable", name: { kind: "Name", value: "iid" } },
+          type: {
+            kind: "NonNullType",
+            type: {
+              kind: "NamedType",
+              name: { kind: "Name", value: "String" },
+            },
+          },
+        },
+      ],
+      selectionSet: {
+        kind: "SelectionSet",
+        selections: [
+          {
+            kind: "Field",
+            name: { kind: "Name", value: "project" },
+            arguments: [
+              {
+                kind: "Argument",
+                name: { kind: "Name", value: "fullPath" },
+                value: {
+                  kind: "Variable",
+                  name: { kind: "Name", value: "projectPath" },
+                },
+              },
+            ],
+            selectionSet: {
+              kind: "SelectionSet",
+              selections: [
+                {
+                  kind: "Field",
+                  name: { kind: "Name", value: "mergeRequest" },
+                  arguments: [
+                    {
+                      kind: "Argument",
+                      name: { kind: "Name", value: "iid" },
+                      value: {
+                        kind: "Variable",
+                        name: { kind: "Name", value: "iid" },
+                      },
+                    },
+                  ],
+                  selectionSet: {
+                    kind: "SelectionSet",
+                    selections: [
+                      { kind: "Field", name: { kind: "Name", value: "id" } },
+                      {
+                        kind: "Field",
+                        name: { kind: "Name", value: "discussions" },
+                        arguments: [
+                          {
+                            kind: "Argument",
+                            name: { kind: "Name", value: "first" },
+                            value: { kind: "IntValue", value: "100" },
+                          },
+                        ],
+                        selectionSet: {
+                          kind: "SelectionSet",
+                          selections: [
+                            {
+                              kind: "Field",
+                              name: { kind: "Name", value: "pageInfo" },
+                              selectionSet: {
+                                kind: "SelectionSet",
+                                selections: [
+                                  {
+                                    kind: "Field",
+                                    name: {
+                                      kind: "Name",
+                                      value: "hasNextPage",
+                                    },
+                                  },
+                                ],
+                              },
+                            },
+                            {
+                              kind: "Field",
+                              name: { kind: "Name", value: "nodes" },
+                              selectionSet: {
+                                kind: "SelectionSet",
+                                selections: [
+                                  {
+                                    kind: "Field",
+                                    name: { kind: "Name", value: "id" },
+                                  },
+                                  {
+                                    kind: "Field",
+                                    name: { kind: "Name", value: "replyId" },
+                                  },
+                                  {
+                                    kind: "Field",
+                                    name: { kind: "Name", value: "resolvable" },
+                                  },
+                                  {
+                                    kind: "Field",
+                                    name: { kind: "Name", value: "resolved" },
+                                  },
+                                  {
+                                    kind: "Field",
+                                    name: { kind: "Name", value: "notes" },
+                                    arguments: [
+                                      {
+                                        kind: "Argument",
+                                        name: { kind: "Name", value: "first" },
+                                        value: {
+                                          kind: "IntValue",
+                                          value: "50",
+                                        },
+                                      },
+                                    ],
+                                    selectionSet: {
+                                      kind: "SelectionSet",
+                                      selections: [
+                                        {
+                                          kind: "Field",
+                                          name: {
+                                            kind: "Name",
+                                            value: "pageInfo",
+                                          },
+                                          selectionSet: {
+                                            kind: "SelectionSet",
+                                            selections: [
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "hasNextPage",
+                                                },
+                                              },
+                                            ],
+                                          },
+                                        },
+                                        {
+                                          kind: "Field",
+                                          name: {
+                                            kind: "Name",
+                                            value: "nodes",
+                                          },
+                                          selectionSet: {
+                                            kind: "SelectionSet",
+                                            selections: [
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "id",
+                                                },
+                                              },
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "body",
+                                                },
+                                              },
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "system",
+                                                },
+                                              },
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "url",
+                                                },
+                                              },
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "createdAt",
+                                                },
+                                              },
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "author",
+                                                },
+                                                selectionSet: {
+                                                  kind: "SelectionSet",
+                                                  selections: [
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "name",
+                                                      },
+                                                    },
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "username",
+                                                      },
+                                                    },
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "avatarUrl",
+                                                      },
+                                                    },
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "bot",
+                                                      },
+                                                    },
+                                                  ],
+                                                },
+                                              },
+                                              {
+                                                kind: "Field",
+                                                name: {
+                                                  kind: "Name",
+                                                  value: "position",
+                                                },
+                                                selectionSet: {
+                                                  kind: "SelectionSet",
+                                                  selections: [
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "filePath",
+                                                      },
+                                                    },
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "newPath",
+                                                      },
+                                                    },
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "newLine",
+                                                      },
+                                                    },
+                                                    {
+                                                      kind: "Field",
+                                                      name: {
+                                                        kind: "Name",
+                                                        value: "oldLine",
+                                                      },
+                                                    },
+                                                  ],
+                                                },
+                                              },
+                                            ],
+                                          },
+                                        },
+                                      ],
+                                    },
+                                  },
+                                ],
+                              },
+                            },
+                          ],
+                        },
+                      },
+                    ],
+                  },
+                },
+              ],
+            },
+          },
+        ],
+      },
+    },
+  ],
+} as unknown as DocumentNode<
+  GetGitLabMergeRequestDiscussionsQuery,
+  GetGitLabMergeRequestDiscussionsQueryVariables
+>;
 export const GetGitLabPullRequestsDocument = {
   kind: "Document",
   definitions: [

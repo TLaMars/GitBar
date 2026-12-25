@@ -139,6 +139,14 @@ const transformGitLabPullRequest = ({
               sha: pr.diffHeadSha,
             }
           : undefined,
+      commentsRef: pr.targetProject.fullPath
+        ? {
+            provider: AccountType.GitLab,
+            projectPath: String(pr.targetProject.fullPath),
+            iid: pr.iid,
+            mergeRequestId: pr.id,
+          }
+        : undefined,
     };
 
     return [...acc, pullRequest];

@@ -2,9 +2,11 @@ import { AccountType } from "models/account";
 import { AzureAuth } from "models/auth";
 import { AccountState } from "models/profile";
 import { MergeRef } from "models/pull-request";
+import { CommentsRef, ReplyRef } from "models/pull-request-comment";
 import { Config } from "services/api/api-wrapper";
 import azureApi from "services/api/azure/api";
 import { AzurePullRequest } from "services/api/azure/models/pull-requests-response";
+import transformAzureCommentThreads from "transformers/azure/azure-comment-threads";
 import transformAzurePullRequest from "transformers/azure/azure-pull-request";
 import { azureConfig } from "utils/api-config";
 
@@ -220,6 +222,77 @@ class AzureProvider extends BaseProvider {
             projectId: mergeRef.projectId,
             repositoryId: mergeRef.repositoryId,
             pullRequestId: mergeRef.pullRequestId.toString(),
+          },
+          this.auth.token,
+        ),
+      )
+      .catch((error) => this.#transformApiError(error));
+  }
+
+  async getPullRequestComments(ref: CommentsRef) {
+    if (ref.provider !== AccountType.Azure) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: pull request comments cannot be loaded by this account`,
+      );
+    }
+
+    const profile = await this.getProfile();
+    const threads = await this.threads(
+      ref.projectId,
+      ref.repositoryId,
+      String(ref.pullRequestId),
+    );
+
+    return transformAzureCommentThreads(profile, ref, threads);
+  }
+
+  async replyToCommentThread(ref: ReplyRef, body: string) {
+    if (ref.provider !== AccountType.Azure) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot comment on this pull request with this account`,
+      );
+    }
+
+    await azureApi
+      .post(
+        "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId/comments",
+        // commentType 1 = text; Azure's own REST examples use the numeric form.
+        { content: body, parentCommentId: ref.parentCommentId, commentType: 1 },
+        azureConfig(
+          {
+            organization: this.auth.organization,
+            projectId: ref.projectId,
+            repositoryId: ref.repositoryId,
+            pullRequestId: String(ref.pullRequestId),
+            threadId: String(ref.threadId),
+          },
+          this.auth.token,
+        ),
+      )
+      .catch((error) => this.#transformApiError(error));
+  }
+
+  async addPullRequestComment(ref: CommentsRef, body: string) {
+    if (ref.provider !== AccountType.Azure) {
+      throw new Error(
+        `${this.accountType} ${this.userIdentifier}: cannot comment on this pull request with this account`,
+      );
+    }
+
+    await azureApi
+      .post(
+        "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads",
+        // status 1 = active, so the new thread shows up as a normal comment.
+        {
+          comments: [{ parentCommentId: 0, content: body, commentType: 1 }],
+          status: 1,
+        },
+        azureConfig(
+          {
+            organization: this.auth.organization,
+            projectId: ref.projectId,
+            repositoryId: ref.repositoryId,
+            pullRequestId: String(ref.pullRequestId),
           },
           this.auth.token,
         ),

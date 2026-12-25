@@ -64,6 +64,18 @@ describe("transformGithubPullRequest", () => {
     });
   });
 
+  it("builds a commentsRef from the PR node id", () => {
+    const [pullRequest] = transformGithubPullRequest(
+      profile,
+      makeData(rawPullRequest),
+    );
+
+    expect(pullRequest.commentsRef).toEqual({
+      provider: AccountType.GitHub,
+      pullRequestId: "PR_node_1",
+    });
+  });
+
   it("marks approval as required when a review decision applies", () => {
     const [pullRequest] = transformGithubPullRequest(
       profile,

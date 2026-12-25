@@ -96,6 +96,7 @@ const transformGithubPullRequest = (
           mergeMethod: pr.repository.viewerDefaultMergeMethod,
           expectedHeadOid: pr.headRefOid,
         },
+        commentsRef: { provider: AccountType.GitHub, pullRequestId: pr.id },
       };
 
       return [...acc, pullRequest];

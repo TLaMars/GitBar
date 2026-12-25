@@ -1,6 +1,11 @@
 import Issue from "models/issue";
 import Profile from "models/profile";
 import { MergeRef, PullRequest } from "models/pull-request";
+import {
+  CommentsRef,
+  PullRequestComments,
+  ReplyRef,
+} from "models/pull-request-comment";
 
 interface Provider {
   id: string;
@@ -11,6 +16,9 @@ interface Provider {
   getIssues(): Promise<Issue[]>;
   getValidatedProfile(): Promise<Profile>;
   mergePullRequest(mergeRef: MergeRef): Promise<void>;
+  getPullRequestComments(ref: CommentsRef): Promise<PullRequestComments>;
+  replyToCommentThread(ref: ReplyRef, body: string): Promise<void>;
+  addPullRequestComment(ref: CommentsRef, body: string): Promise<void>;
 }
 
 export default Provider;

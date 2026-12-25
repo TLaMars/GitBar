@@ -1,0 +1,175 @@
+import { RouteProp, useNavigation, useRoute } from "@react-navigation/native";
+import React, { useCallback, useMemo, useState } from "react";
+import {
+  ActivityIndicator,
+  Linking,
+  SectionList,
+  SectionListData,
+  SectionListRenderItemInfo,
+  View,
+} from "react-native";
+import { useStyles } from "react-native-unistyles";
+
+import Body from "components/body/body";
+import Button from "components/button/button";
+import CommentThread from "components/comment-thread/comment-thread";
+import ErrorContainer from "components/error-container/error-container";
+import Link from "components/link/link";
+import PageHeader from "components/page-header/page-header";
+import usePullRequestCommentsQuery from "hooks/queries/use-pull-request-comments-query";
+import useTranslation from "hooks/use-translation";
+import DefaultLayout from "layouts/default-layout/default-layout";
+import {
+  CommentThread as CommentThreadType,
+  CommentThreadStatus,
+} from "models/pull-request-comment";
+import { RootStackParamList } from "models/root-stack-param-list";
+import { Section } from "models/section";
+import groupCommentThreads from "utils/group-comment-threads";
+
+import styles from "./pull-request-comments.styles";
+
+const PullRequestComments: React.FC = () => {
+  const { styles: $ } = useStyles(styles);
+  const { t } = useTranslation();
+  const { goBack } = useNavigation();
+  const { params } =
+    useRoute<RouteProp<RootStackParamList, "PullRequestComments">>();
+  const [showResolved, setShowResolved] = useState(false);
+
+  const { data, error, isLoading, dataUpdatedAt, refetch } =
+    usePullRequestCommentsQuery({
+      accountId: params.accountId,
+      pullRequestId: params.pullRequestId,
+      commentsRef: params.commentsRef,
+    });
+
+  const sections = useMemo(
+    () =>
+      groupCommentThreads(data?.threads ?? [], showResolved, {
+        unresolved: t("PullRequestComments/Section/Unresolved"),
+        general: t("PullRequestComments/Section/General"),
+        resolved: t("PullRequestComments/Section/Resolved"),
+      }),
+    [data, showResolved, t],
+  );
+
+  const hasResolvedThreads = useMemo(
+    () =>
+      data?.threads.some(
+        (thread) => thread.status === CommentThreadStatus.Resolved,
+      ) ?? false,
+    [data],
+  );
+
+  const openPullRequest = useCallback(() => {
+    void Linking.openURL(params.url);
+  }, [params.url]);
+
+  const renderSectionHeader = useCallback(
+    (info: {
+      section: SectionListData<CommentThreadType, Section<CommentThreadType>>;
+    }) => (
+      <Body bold size="xs">
+        {info.section.title}
+      </Body>
+    ),
+    [],
+  );
+
+  const renderItem = useCallback(
+    ({
+      item,
+    }: SectionListRenderItemInfo<
+      CommentThreadType,
+      Section<CommentThreadType>
+    >) => <CommentThread thread={item} fallbackUrl={params.url} />,
+    [params.url],
+  );
+
+  return (
+    <DefaultLayout>
+      <View style={$.container}>
+        <View style={$.topRow}>
+          <Button
+            analyticsLabel="General/Button/Back"
+            boldText={false}
+            size="xs"
+            type="neutral"
+            label={t("General/Button/Back")}
+            onPress={goBack}
+          />
+          <Link
+            analyticsLabel="PullRequestComments/Action/OpenInBrowser"
+            label={t("PullRequestComments/Action/OpenInBrowser")}
+            onPress={openPullRequest}
+          />
+        </View>
+        <PageHeader
+          title={params.title}
+          titleNumberOfLines={1}
+          updatedAt={dataUpdatedAt || Date.now()}
+          selectedButtonIndex={showResolved ? 1 : 0}
+          buttonToggleOptions={[
+            {
+              label: t("PullRequestComments/Filter/Active"),
+              onPress: () => setShowResolved(false),
+            },
+            {
+              label: t("PullRequestComments/Filter/All"),
+              onPress: () => setShowResolved(true),
+            },
+          ]}
+        />
+        {isLoading && <ActivityIndicator />}
+        {!isLoading && error && (
+          <ErrorContainer
+            errors={[error]}
+            onErrorRetry={() => {
+              void refetch();
+            }}
+          />
+        )}
+        {!isLoading && !error && (
+          <SectionList
+            contentContainerStyle={$.list}
+            showsVerticalScrollIndicator={false}
+            showsHorizontalScrollIndicator={false}
+            sections={sections}
+            keyExtractor={(thread) => thread.id}
+            renderItem={renderItem}
+            renderSectionHeader={renderSectionHeader}
+            ListHeaderComponent={
+              data?.isTruncated ? (
+                <View style={$.notice}>
+                  <View style={$.noticeText}>
+                    <Body size="xs" color="textSecondary">
+                      {t("PullRequestComments/Truncated")}
+                    </Body>
+                  </View>
+                  <Link
+                    analyticsLabel="PullRequestComments/Truncated/OpenInBrowser"
+                    label={t("PullRequestComments/Action/OpenInBrowser")}
+                    onPress={openPullRequest}
+                  />
+                </View>
+              ) : undefined
+            }
+            ListEmptyComponent={
+              <View style={$.empty}>
+                <Body size="s">{t("PullRequestComments/Empty/Heading")}</Body>
+                {!showResolved && hasResolvedThreads && (
+                  <Body size="xs" color="textSecondary">
+                    {t("PullRequestComments/Empty/ResolvedHint")}
+                  </Body>
+                )}
+              </View>
+            }
+          />
+        )}
+      </View>
+    </DefaultLayout>
+  );
+};
+
+export default PullRequestComments;

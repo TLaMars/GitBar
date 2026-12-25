@@ -1,3 +1,5 @@
+import { CommentsRef } from "./pull-request-comment";
+
 export type RootStackParamList = {
   Dashboard: undefined;
   AddAccount?: {
@@ -5,6 +7,13 @@ export type RootStackParamList = {
   };
   Issues: undefined;
   Notifications: undefined;
+  PullRequestComments: {
+    accountId: string;
+    pullRequestId: string;
+    title: string;
+    url: string;
+    commentsRef: CommentsRef;
+  };
   RegisterGitHub: {
     code: string;
   };

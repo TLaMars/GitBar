@@ -30,7 +30,10 @@ export type Props = {
   underline?: boolean;
   zIndex?: number;
 } & PropsWithChildren &
-  Pick<TextProps, "testID" | "numberOfLines" | "onTextLayout" | "onPress"> &
+  Pick<
+    TextProps,
+    "testID" | "numberOfLines" | "onTextLayout" | "onPress" | "selectable"
+  > &
   StyleProps;
 
 const Body: React.FC<Props> = ({
@@ -39,6 +42,7 @@ const Body: React.FC<Props> = ({
   color: colorFromProps,
   children,
   numberOfLines,
+  selectable,
   size = "m",
   testID,
   textAlign = "left",
@@ -74,6 +78,7 @@ const Body: React.FC<Props> = ({
       }}
       onTextLayout={onTextLayout}
       numberOfLines={numberOfLines}
+      selectable={selectable}
       onPress={onPress}
     >
       {children}

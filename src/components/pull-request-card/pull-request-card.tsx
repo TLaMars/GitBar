@@ -52,6 +52,8 @@ type Props = {
   onHoverOut: () => void;
   onSnooze: () => void;
   onHide: () => void;
+  // Undefined when the provider gave us nothing to load comments with.
+  onOpenComments?: () => void;
 };
 
 const PullRequestCard: React.FC<Props> = ({
@@ -77,6 +79,7 @@ const PullRequestCard: React.FC<Props> = ({
   onHoverOut,
   onSnooze,
   onHide,
+  onOpenComments,
 }) => {
   const client = useGuavaClient();
   const { styles: $ } = useStyles(styles);
@@ -200,6 +203,23 @@ const PullRequestCard: React.FC<Props> = ({
         <View style={$.right}>
           {active ? (
             <View style={$.actions}>
+              {onOpenComments && (
+                <TouchableOpacity
+                  accessibilityRole="button"
+                  style={$.actionButton}
+                  tooltip={t("PullRequestCard/Action/CommentsTooltip")}
+                  onPress={onOpenComments}
+                >
+                  <Icon name="Comment" size={14} color="textSecondary" />
+                  <Body size="xs" color="textSecondary">
+                    {amountOfComments !== undefined
+                      ? t("PullRequestCard/Action/CommentsCount", {
+                          count: amountOfComments,
+                        })
+                      : t("PullRequestCard/Action/Comments")}
+                  </Body>
+                </TouchableOpacity>
+              )}
               <TouchableOpacity
                 accessibilityRole="button"
                 style={$.actionButton}

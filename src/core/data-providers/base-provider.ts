@@ -5,6 +5,12 @@ import { AccountType } from "models/account";
 import Issue from "models/issue";
 import Profile, { AccountState } from "models/profile";
 import { MergeRef, PullRequest } from "models/pull-request";
+import {
+  CommentsRef,
+  PullRequestComments,
+  ReplyRef,
+  ResolveRef,
+} from "models/pull-request-comment";
 
 import Provider from "./provider";
 
@@ -43,6 +49,31 @@ abstract class BaseProvider implements Provider {
     try {
       const { data } = await this.client.query<TData>({
         query,
+        fetchPolicy: "no-cache",
+      });
+
+      if (!data) {
+        throw new Error("No data returned from query");
+      }
+
+      return data;
+    } catch (e: any) {
+      throw this.#mapError(e);
+    }
+  }
+
+  protected async queryWithVariables<
+    TData,
+    TVariables extends OperationVariables,
+  >(query: TypedDocumentNode<TData, TVariables>, variables: TVariables) {
+    if (!this.client) {
+      throw new Error("GraphQL client not initialized");
+    }
+
+    try {
+      const { data } = await this.client.query<TData, TVariables>({
+        query,
+        variables,
         fetchPolicy: "no-cache",
       });
 
@@ -97,6 +128,15 @@ abstract class BaseProvider implements Provider {
   abstract getPullRequests(): Promise<PullRequest[]>;
   abstract getIssues(): Promise<Issue[]>;
   abstract mergePullRequest(mergeRef: MergeRef): Promise<void>;
+  abstract getPullRequestComments(
+    ref: CommentsRef,
+  ): Promise<PullRequestComments>;
+  abstract replyToCommentThread(ref: ReplyRef, body: string): Promise<void>;
+  abstract addPullRequestComment(ref: CommentsRef, body: string): Promise<void>;
+  abstract setCommentThreadResolved(
+    ref: ResolveRef,
+    resolved: boolean,
+  ): Promise<void>;
 
   async getValidatedProfile(): Promise<Profile> {
     try {

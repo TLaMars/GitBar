@@ -1,4 +1,5 @@
 import { useGuavaClient } from "@guava-analytics/react-native";
+import { useNavigation } from "@react-navigation/native";
 import { memo, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   SectionList,
@@ -33,6 +34,7 @@ type Props = {
 const PullRequestList: React.FC<Props> = ({ errors, sections }) => {
   const { styles: $ } = useStyles(styles);
   const client = useGuavaClient();
+  const navigation = useNavigation();
   const compact = useSelector(selectCompactCards);
   const { isSnoozed, isHidden, toggleSnooze, toggleHide } =
     usePullRequestActions();
@@ -65,6 +67,24 @@ const PullRequestList: React.FC<Props> = ({ errors, sections }) => {
       HOVER_LEAVE_DELAY_MS,
     );
   }, []);
+
+  const openComments = useCallback(
+    (pr: PullRequest) => {
+      if (!pr.commentsRef) return;
+      client.trackEvent("pull_request_comments_opened", {
+        id: pr.id,
+        provider: pr.commentsRef.provider,
+      });
+      navigation.navigate("PullRequestComments", {
+        accountId: pr.accountId,
+        pullRequestId: pr.id,
+        title: pr.title,
+        url: pr.url,
+        commentsRef: pr.commentsRef,
+      });
+    },
+    [client, navigation],
+  );
 
   const toggleSection = useCallback(
     (title: string) => {
@@ -184,6 +204,7 @@ const PullRequestList: React.FC<Props> = ({ errors, sections }) => {
         onHoverOut={() => onHoverOut(getPullRequestKey(item))}
         onSnooze={() => toggleSnooze(item)}
         onHide={() => toggleHide(item)}
+        onOpenComments={item.commentsRef ? () => openComments(item) : undefined}
       />
     ),
     [
@@ -195,6 +216,7 @@ const PullRequestList: React.FC<Props> = ({ errors, sections }) => {
       hoveredKey,
       onHoverIn,
       onHoverOut,
+      openComments,
     ],
   );
 

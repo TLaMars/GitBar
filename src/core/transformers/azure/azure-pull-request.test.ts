@@ -114,6 +114,20 @@ describe("transformAzurePullRequest", () => {
     expect(pullRequest.mergeRef).toBeUndefined();
   });
 
+  it("builds a commentsRef from the repository and project", () => {
+    const pullRequest = transformAzurePullRequest(
+      profile,
+      makeAzurePullRequest({ lastMergeSourceCommit: undefined }),
+    );
+
+    expect(pullRequest.commentsRef).toEqual({
+      provider: AccountType.Azure,
+      projectId: "project-guid-1",
+      repositoryId: "repo-guid-1",
+      pullRequestId: 7,
+    });
+  });
+
   it("treats approval as not required without a minimum-approvers policy", () => {
     const pullRequest = transformAzurePullRequest(
       profile,

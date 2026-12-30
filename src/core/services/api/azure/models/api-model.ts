@@ -8,7 +8,7 @@ import {
   AzurePullRequest,
   PullRequestsResponse,
 } from "./pull-requests-response";
-import { ThreadResponse } from "./thread-response";
+import { Comment, Thread, ThreadResponse } from "./thread-response";
 
 type AzureGetApiRequest = {
   "/:organization/_apis/projects": ProjectsResponse;
@@ -20,6 +20,12 @@ type AzureGetApiRequest = {
 
 type AzurePatchApiRequest = {
   "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId": AzurePullRequest;
+  "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId": Thread;
+};
+
+type AzurePostApiRequest = {
+  "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads": Thread;
+  "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId/comments": Comment;
 };
 
 export const azureApiEndpoints: Record<keyof AzureGetApiRequest, string> = {
@@ -37,7 +43,17 @@ export const azurePatchApiEndpoints: Record<
 > = {
   "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId":
     DOMAINS.devAzure,
+  "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId":
+    DOMAINS.devAzure,
 };
+
+export const azurePostApiEndpoints: Record<keyof AzurePostApiRequest, string> =
+  {
+    "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads":
+      DOMAINS.devAzure,
+    "/:organization/:projectId/_apis/git/repositories/:repositoryId/pullrequests/:pullRequestId/threads/:threadId/comments":
+      DOMAINS.devAzure,
+  };
 
 export type AzureApi = {
   get: <T extends keyof AzureGetApiRequest>(
@@ -54,6 +70,15 @@ export type AzureApi = {
     config?: Config,
   ) => Promise<{
     data: AzurePatchApiRequest[T];
+    status: number;
+    redirected: boolean;
+  }>;
+  post: <T extends keyof AzurePostApiRequest>(
+    path: T,
+    body: unknown,
+    config?: Config,
+  ) => Promise<{
+    data: AzurePostApiRequest[T];
     status: number;
     redirected: boolean;
   }>;

@@ -179,6 +179,12 @@ const transformAzurePullRequest = (
           lastMergeSourceCommitId: data.lastMergeSourceCommit.commitId,
         }
       : undefined,
+    commentsRef: {
+      provider: AccountType.Azure,
+      projectId: data.repository.project.id,
+      repositoryId: data.repository.id,
+      pullRequestId: data.pullRequestId,
+    },
   };
 };
 

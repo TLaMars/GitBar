@@ -20,6 +20,7 @@ Your new Pull Request tool for GitHub, GitLab and Azure.
 - [x] [Hide PRs opened by bots](docs/features/hide-and-snooze.md#filter-toggles-settings--pull-requests)
 - [x] [Merge PRs](docs/features/merge.md)
 - [x] [See Pipeline Status](docs/features/pipeline-status.md)
+- [x] [Read and reply to PR comments](docs/features/comments.md)
 - [x] [Show your GitHub issues](docs/features/issues.md)
 
 ### To Do

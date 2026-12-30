@@ -16,6 +16,7 @@ import RegisterGithub from "pages/auth/register/github";
 import RegisterGitLab from "pages/auth/register/gitlab";
 import Dashboard from "pages/dashboard/dashboard";
 import Issues from "pages/issues/issues";
+import PullRequestComments from "pages/pull-request-comments/pull-request-comments";
 import Settings from "pages/settings/settings";
 import WindowNavigator from "src/windows";
 import { selectAccounts } from "store/selectors/accounts";
@@ -113,6 +114,10 @@ const RootStack: React.FC = () => {
         <RootStackNavigator.Screen name="AddAccount" component={AddAccount} />
         <RootStackNavigator.Screen name="Settings" component={Settings} />
         <RootStackNavigator.Screen name="Issues" component={Issues} />
+        <RootStackNavigator.Screen
+          name="PullRequestComments"
+          component={PullRequestComments}
+        />
       </RootStackNavigator.Navigator>
       <WhatsNewModal visible={isWhatsNewVisible} onClose={onWhatsNewClose} />
     </>

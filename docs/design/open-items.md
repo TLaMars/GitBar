@@ -99,6 +99,20 @@ Filed as a nicety: the failure mode is mild (a stale banner that, tapped,
 still just opens the PR), but it keeps Notification Center showing only what
 is still true — consistent with the engine's notification-is-an-edge model.
 
+### 10. PR comments follow-ups
+
+Deferred from the v1 [PR comments](../features/comments.md) feature
+([spec](./pr-comments-spec.md); resolve / un-resolve, C12, shipped in v1):
+
+- Entry point on compact cards (C2) — today only full cards get the
+  **Comments** hover action.
+- Markdown rendering of comment bodies (C7) — bodies are plain text now.
+- Pagination beyond the first page (C9) — today a "not all comments shown"
+  notice links to the browser.
+
+Numbered 10 so the existing item numbers (referenced from other docs) stay
+stable.
+
 ## Decisions pending — do not build yet
 
 ### 7. GitLab sharp edge: request-changes keeps you in Blocked on you

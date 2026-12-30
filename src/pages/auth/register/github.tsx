@@ -32,8 +32,8 @@ const RegisterGithub: React.FC = () => {
   useEffect(() => {
     const fetchToken = async () => {
       setToken("");
-      const response = await githubApi
-        .post(
+      try {
+        const response = await githubApi.post(
           "/login/oauth/access_token",
           {
             client_id: process.env.EXPO_PUBLIC_GITHUB_CLIENT_ID ?? "",
@@ -45,14 +45,13 @@ const RegisterGithub: React.FC = () => {
               Accept: "application/json",
             },
           },
-        )
-        .catch((err) => {
-          setError("Failed to fetch token");
-          console.error("GitHub OAuth Api:", err.message);
-        });
-
-      setError(undefined);
-      setToken(response?.data.access_token ?? "");
+        );
+        setError(undefined);
+        setToken(response.data.access_token);
+      } catch (err: any) {
+        setError("Failed to fetch token");
+        console.error("GitHub OAuth Api:", err.message);
+      }
     };
 
     if (!token) {
